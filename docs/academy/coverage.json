@@ -25,7 +25,7 @@
       "id": "EL-L01",
       "kind": "level",
       "title": "Electricity basics",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L02",
@@ -111,7 +111,7 @@
       "title": "Charge and current",
       "level": "EL-L01",
       "prerequisitesNote": "none",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M02",
@@ -119,7 +119,7 @@
       "title": "Resistance, Ohm's law, power",
       "level": "EL-L01",
       "prerequisitesNote": "`EL-L01-M01-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M03",
@@ -127,7 +127,7 @@
       "title": "Series and parallel",
       "level": "EL-L01",
       "prerequisitesNote": "`EL-L01-M02-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M04",
@@ -135,7 +135,7 @@
       "title": "Safety floor",
       "level": "EL-L01",
       "prerequisitesNote": "`EL-L01-M01-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M05",
@@ -143,7 +143,7 @@
       "title": "Capstone",
       "level": "EL-L01",
       "prerequisitesNote": "last lesson of M01\u2013M04",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L02-M01",
@@ -775,7 +775,7 @@
       "title": "Charge and the coulomb",
       "module": "EL-L01-M01",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M01-L02",
@@ -783,7 +783,7 @@
       "title": "Current as charge in motion",
       "module": "EL-L01-M01",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M01-L03",
@@ -791,7 +791,7 @@
       "title": "Voltage as energy per charge",
       "module": "EL-L01-M01",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M01-L04",
@@ -799,7 +799,7 @@
       "title": "Conductors, insulators, and what a semiconductor is not yet",
       "module": "EL-L01-M01",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M02-L01",
@@ -807,7 +807,7 @@
       "title": "Resistance and resistivity",
       "module": "EL-L01-M02",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M02-L02",
@@ -815,7 +815,7 @@
       "title": "Ohm's law",
       "module": "EL-L01-M02",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M02-L03",
@@ -823,7 +823,7 @@
       "title": "Power and energy, watt versus watt-hour",
       "module": "EL-L01-M02",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M03-L01",
@@ -831,7 +831,7 @@
       "title": "Ideal sources and what \"ideal\" leaves out",
       "module": "EL-L01-M03",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M03-L02",
@@ -839,7 +839,7 @@
       "title": "Series circuits",
       "module": "EL-L01-M03",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M03-L03",
@@ -847,7 +847,7 @@
       "title": "Parallel circuits",
       "module": "EL-L01-M03",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M03-L04",
@@ -855,7 +855,7 @@
       "title": "Series-parallel networks",
       "module": "EL-L01-M03",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M04-L01",
@@ -863,7 +863,7 @@
       "title": "Current through the body",
       "module": "EL-L01-M04",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M04-L02",
@@ -871,7 +871,7 @@
       "title": "Stored energy, short circuits, and why a battery is not \"low voltage so it is harmless.\"",
       "module": "EL-L01-M04",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M04-L03",
@@ -879,7 +879,7 @@
       "title": "What this course will not qualify you to do: lockout, arc flash, and permits, named as later study rather than as a skill you now have",
       "module": "EL-L01-M04",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M05-L01",
@@ -887,7 +887,7 @@
       "title": "Specify and solve a small DC network, including the power each element takes, and state the hazard you are not qualified to work on",
       "module": "EL-L01-M05",
       "level": "EL-L01",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L02-M01-L01",
@@ -2487,7 +2487,7 @@
       "title": "EL-LAB-OHM",
       "serves": "1",
       "model": "V = IR, P = VI = I^2 R, with SI prefixes.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-SERIES-PARALLEL",
@@ -2495,7 +2495,7 @@
       "title": "EL-LAB-SERIES-PARALLEL",
       "serves": "1",
       "model": "Series and parallel reduction and a loaded voltage divider.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-KCL",
@@ -2503,7 +2503,7 @@
       "title": "EL-LAB-KCL",
       "serves": "2",
       "model": "A two-loop resistive network, KCL and KVL, one numeric solution.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-THEVENIN",
