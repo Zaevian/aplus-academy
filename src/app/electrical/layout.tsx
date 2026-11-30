@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { useEffect } from "react";
 import { ensureElectricalProgress } from "@/lib/electrical-progress";
+import { ThemeSwitch } from "@/components/electrical/theme-switch";
 
 export default function ElectricalLayout({ children }: { children: ReactNode }) {
   useEffect(() => {
@@ -39,6 +40,7 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
         <Link href="/electrical/notes" className="text-muted-foreground underline">
           Notes
         </Link>
+        <ThemeSwitch />
       </header>
       {children}
     </div>

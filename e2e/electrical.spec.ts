@@ -1,5 +1,13 @@
 import { expect, test } from "@playwright/test";
 
+test("Electrical theme buttons set light and dark", async ({ page }) => {
+  await page.goto("/electrical");
+  await page.getByRole("button", { name: "Dark", exact: true }).click();
+  await expect(page.locator("html")).toHaveClass(/dark/);
+  await page.getByRole("button", { name: "Light", exact: true }).click();
+  await expect(page.locator("html")).not.toHaveClass(/dark/);
+});
+
 test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ page }) => {
   await page.goto("/electrical");
   await expect(page.getByRole("heading", { name: "Electrical Academy" })).toBeVisible();
