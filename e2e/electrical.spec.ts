@@ -13,8 +13,10 @@ test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ p
   await expect(page.getByText("Per-unit conversion is not listed")).toBeVisible();
   await page.goto("/electrical/tools");
   await expect(page.getByRole("heading", { name: "Unit tools" })).toBeVisible();
-  await page.getByRole("button", { name: "Convert" }).click();
+  await page.getByRole("button", { name: "Convert", exact: true }).click();
   await expect(page.getByText("SI value of 2.2 k: 2200")).toBeVisible();
+  await page.getByRole("button", { name: "Convert peak to RMS" }).click();
+  await expect(page.getByText("Sine RMS: 7.07")).toBeVisible();
   await page.goto("/electrical/labs/coulomb");
   await expect(page.getByRole("heading", { name: "Coulomb's law" })).toBeVisible();
   await page.goto("/electrical");
