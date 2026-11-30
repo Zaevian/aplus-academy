@@ -140,6 +140,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** merge on green CI, verify `/electrical/labs/fault`, confirm a Level 13 slug returns 404, confirm A+ is unchanged, then mark these topics live. Phase 14 awards Rank 9 only when Level 13 is complete as well.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Level 13 ships.
 
+### 2026-11-30 — Phase 14 generalist breadth and Rank 9
+
+- **Shipped in this branch, pending merge and production check:** All 23 Level 13 lessons. Sampling at 8000 Hz has a Nyquist frequency of 4000 Hz, and 5000 Hz aliases to 3000 Hz. The ideal inverting gain of 20 kΩ and 2 kΩ is −10. The low-pass magnitude at ω τ = 1 is 1/√2. Computer networks stay pointed at A+ Academy. Rank 9, Senior Engineering Knowledge, is recorded only when the Level 10, 11, 12, and 13 capstones are complete and the feeder, vehicle, and fault labs are solved. Prep does not gate it. Level 14 has no route. Coverage for Level 13 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/lessons/sampling-nyquist` and `/electrical/lessons/generalist-capstone`, confirm a Level 14 slug returns 404, confirm A+ is unchanged, then mark these topics live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. The city sandbox, flashcards as their own view, and the FE, PE, and remaining CETa prep items are still unpublished. Rank 10 stays locked.
+
 ## How to resume
 
 1. Read the newest log entry.

@@ -28,7 +28,6 @@ describe("Advanced power", () => {
     const capstone = JSON.stringify(level12.at(-1));
     expect(capstone).toContain("does not award Rank 9");
     expect(capstone.toLowerCase()).toContain("relay");
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L13"))).toBe(false);
     expect(ELECTRICAL_LABS.map((lab) => lab.id)).toContain("EL-LAB-FAULT");
     expect(
       electricalSeniorEngineering(

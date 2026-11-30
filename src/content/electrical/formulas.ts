@@ -379,4 +379,32 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "ampere, a ratio",
     lessonId: "EL-L12-M05-L01",
   },
+  {
+    id: "nyquist",
+    expression: "fNyquist = fs / 2",
+    symbols: "fs sample rate. A kept tone must sit below this frequency",
+    units: "hertz",
+    lessonId: "EL-L13-M02-L01",
+  },
+  {
+    id: "alias",
+    expression: "falias = fs − f",
+    symbols: "tone strictly between the Nyquist frequency and the sample rate",
+    units: "hertz",
+    lessonId: "EL-L13-M02-L02",
+  },
+  {
+    id: "inverting-gain",
+    expression: "Av = −Rf / Rin",
+    symbols: "ideal inverting op-amp",
+    units: "ohm, a ratio",
+    lessonId: "EL-L13-M04-L03",
+  },
+  {
+    id: "lowpass-magnitude",
+    expression: "|H| = 1 / √(1 + (ω τ)²)",
+    symbols: "first-order low-pass. At ω τ = 1 the magnitude is 1/√2",
+    units: "radian per second, second",
+    lessonId: "EL-L13-M01-L03",
+  },
 ];
