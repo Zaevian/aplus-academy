@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ELECTRICAL_LABS, ELECTRICAL_LESSONS, electricalLessonHref } from "@/content/electrical";
 import { useAcademy } from "@/components/academy-provider";
 import {
+  electricalEngineeringStudent,
   electricalFundamentals,
   electricalNovice,
   electricalPowerSpecialist,
@@ -22,10 +23,10 @@ export default function ElectricalHome() {
         <h1 className="text-2xl font-semibold">Electrical Academy</h1>
         <p className="text-sm leading-6 text-muted-foreground">
           Level 1 is electricity basics. Level 2 includes DC circuits, AC steady state, and the
-          Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches meters and waveforms. Level 5 teaches generation: shafts, synchronous
-          machines, and PV, wind, and water as sources. Instrument transformers are not published.
-          Nothing here is a NABCEP credential or a dispatch license. {ELECTRICAL_LESSONS.length} lessons
-          and {ELECTRICAL_LABS.length} labs are published.
+          Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches meters and waveforms. Level 5 teaches generation. Level 6 teaches transformers and machines, and the
+          instrument-transformer lessons are published with it. Rank 4 still does not require those
+          lessons. Nothing here is a license to open a current-transformer secondary.{" "}
+          {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
           <p className="rounded-md border p-3 text-sm">
@@ -45,6 +46,17 @@ export default function ElectricalHome() {
           <p className="text-sm text-muted-foreground">
             The Level 2 capstone, passed without a hinted attempt, records the internal rank
             Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
+        {electricalEngineeringStudent(done) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Electrical Engineering Student. Not a job title, license, or certification.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            The Level 6 capstone, passed without a hinted attempt, records the internal rank
+            Electrical Engineering Student. That rank is not a job title, license, or certification,
+            and it is not permission to open a current-transformer secondary.
           </p>
         )}
         {electricalPowerSpecialist(done) ? (

@@ -206,4 +206,25 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "watt, radian",
     lessonId: "EL-L05-M02-L03",
   },
+  {
+    id: "turns-ratio",
+    expression: "V2 = V1 × N2 / N1",
+    symbols: "N1 primary turns, N2 secondary turns",
+    units: "volt",
+    lessonId: "EL-L06-M01-L01",
+  },
+  {
+    id: "referred-z",
+    expression: "Z' = a² Z, a = N1/N2",
+    symbols: "Z is the impedance on the secondary, Z' is that impedance seen from the primary",
+    units: "ohm",
+    lessonId: "EL-L06-M01-L02",
+  },
+  {
+    id: "start-collapse",
+    expression: "V_terminal = V_source × R_motor / (R_source + R_motor)",
+    symbols: "resistive starting model stated in the lesson",
+    units: "volt, ohm",
+    lessonId: "EL-L06-M05-L01",
+  },
 ];

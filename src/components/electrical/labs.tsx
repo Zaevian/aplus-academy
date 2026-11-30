@@ -16,6 +16,7 @@ import { coulombForceOnSecond, pointChargeField } from "@/lib/electrical/math";
 import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactance, sineRmsFromPeak } from "@/lib/electrical/ac";
 import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
 import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrical/generation";
+import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from "@/lib/electrical/machines";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -379,6 +380,68 @@ export function GeneratorLab({ labId }: { labId: string }) {
       <Field label="Frequency in hertz" value={frequency} onChange={setFrequency} />
       <Field label="Shaft power in watts" value={power} onChange={setPower} />
       <Field label="Power at 30 degrees in watts" value={anglePower} onChange={setAnglePower} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function TransformerLab({ labId }: { labId: string }) {
+  const [voltage, setVoltage] = useState("");
+  const [impedance, setImpedance] = useState("");
+  const [message, setMessage] = useState(
+    "120 V on 100 primary turns and 10 secondary turns. A 2 Ω resistor is on the secondary. Enter the ideal secondary voltage and the impedance referred to the primary.",
+  );
+  const expectedV = idealSecondaryVoltage(120, 100, 10);
+  const expectedZ = referredImpedance(100, 10, 2);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok = answersMatch(Number(voltage), expectedV, 0.05) && answersMatch(Number(impedance), expectedZ, 0.5);
+        if (ok) {
+          setMessage("12 V, and 200 Ω on the primary. The square of the turns ratio is required.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. V2 = V1 × N2/N1, and Z' = a² Z.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Secondary voltage in volts" value={voltage} onChange={setVoltage} />
+      <Field label="Referred impedance in ohms" value={impedance} onChange={setImpedance} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function MotorLab({ labId }: { labId: string }) {
+  const [slipValue, setSlipValue] = useState("");
+  const [frequency, setFrequency] = useState("");
+  const [message, setMessage] = useState(
+    "Synchronous speed 1800 rpm, rotor 1710 rpm, line 60 Hz. Enter the slip and the slip frequency in hertz. This lab does not connect a motor and does not open a current transformer.",
+  );
+  const expectedSlip = slip(1800, 1710);
+  const expectedFrequency = slipFrequencyHz(60, expectedSlip);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(slipValue), expectedSlip, 0.001) &&
+          answersMatch(Number(frequency), expectedFrequency, 0.05);
+        if (ok) {
+          setMessage("Slip 0.05 and 3 Hz. Nothing in this lab connects a motor or opens a current transformer.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Slip is the speed gap divided by synchronous speed. Slip frequency is slip times 60 Hz.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Slip" value={slipValue} onChange={setSlipValue} />
+      <Field label="Slip frequency in hertz" value={frequency} onChange={setFrequency} />
       <Button type="submit">Check</Button>
     </form>
   );

@@ -11,6 +11,7 @@ export const ELECTRICAL_TECHNICIAN_LESSON = "EL-L03-M07-L01";
 export const ELECTRICAL_FUNDAMENTALS_LESSON = "EL-L02-M06-L01";
 export const ELECTRICAL_SYSTEMS_TECHNICIAN_LESSON = "EL-L04-M05-L01";
 export const ELECTRICAL_POWER_SPECIALIST_LESSON = "EL-L05-M05-L01";
+export const ELECTRICAL_ENGINEERING_STUDENT_LESSON = "EL-L06-M06-L01";
 
 export function initialElectricalProgress(): ProgressSnapshot {
   const fresh = initialProgress();
@@ -141,4 +142,8 @@ export function electricalSystemsTechnician(completed: readonly string[]): boole
 
 export function electricalPowerSpecialist(completed: readonly string[]): boolean {
   return completed.includes(ELECTRICAL_POWER_SPECIALIST_LESSON);
+}
+
+export function electricalEngineeringStudent(completed: readonly string[]): boolean {
+  return completed.includes(ELECTRICAL_ENGINEERING_STUDENT_LESSON);
 }

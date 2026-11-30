@@ -26,8 +26,8 @@ export const ACADEMIES: readonly AcademyDefinition[] = [
     id: "electrical",
     name: "Electrical Academy",
     description:
-      "Levels 1 through 5 are published through generation. Instrument transformers are not published. Internal ranks are not licenses, NABCEP credentials, or dispatch authority.",
-    difficulty: "No prior study through synchronous machines and the published sources.",
+      "Levels 1 through 6 are published, including instrument transformers. Rank 4 does not require those transformer lessons. Internal ranks are not licenses, and no lab opens a current-transformer secondary.",
+    difficulty: "No prior study through machines and the published measurement lessons.",
     href: "/electrical",
     status: "open",
   },
