@@ -3,13 +3,16 @@ import { expect, test } from "@playwright/test";
 const LESSON =
   "/course/core-1/domain-1/1-1-laptop-hardware/laptop-battery-keyboard";
 
-test("the landing page lists A+ and marks Electrical in development", async ({ page }) => {
+test("the landing page links to A+ and to Electrical Level 1", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: "Academy" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "A+ Academy" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Electrical Academy" })).toBeVisible();
-  await expect(page.getByText("In development")).toBeVisible();
-  await expect(page.getByRole("link", { name: /Electrical Academy/ })).toHaveCount(0);
+  await expect(page.getByText("In development")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /Electrical Academy/ })).toHaveAttribute(
+    "href",
+    "/electrical",
+  );
   await expect(page.getByRole("link", { name: /A\+ Academy/ })).toHaveAttribute("href", "/a-plus");
 });
 

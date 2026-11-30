@@ -4,10 +4,11 @@ import Link from "next/link";
 import { ACADEMIES } from "@/academies/registry";
 import { useAcademy } from "@/components/academy-provider";
 import { DOMAINS } from "@/content/catalog";
+import { ELECTRICAL_LABS, ELECTRICAL_LESSONS } from "@/content/electrical";
 import { getLabs, getLessons } from "@/content/registry";
 
 export function AcademyLanding() {
-  const { ready, progress } = useAcademy();
+  const { ready, progress, electricalProgress } = useAcademy();
   const lessons = getLessons();
   const labs = getLabs();
   const domains = DOMAINS.filter((domain) => domain.core !== "FND");
@@ -41,7 +42,9 @@ export function AcademyLanding() {
                   Curriculum: {domains.length} exam domains, {lessons.length} lessons, {labs.length} labs.
                 </p>
               ) : (
-                <p className="text-sm">Curriculum: not published yet.</p>
+                <p className="text-sm">
+                  Curriculum: 1 level, {ELECTRICAL_LESSONS.length} lessons, {ELECTRICAL_LABS.length} labs.
+                </p>
               )}
               <p className="text-sm">
                 Your progress:{" "}
@@ -49,7 +52,7 @@ export function AcademyLanding() {
                   ? "Loading…"
                   : academy.id === "a-plus"
                     ? `${done} of ${lessons.length} lessons complete`
-                    : "No published lessons yet"}
+                    : `${electricalProgress?.completedLessons.length ?? 0} of ${ELECTRICAL_LESSONS.length} lessons complete`}
               </p>
             </>
           );

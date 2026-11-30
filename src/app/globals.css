@@ -261,3 +261,14 @@ html.reduce-motion .answer-flash-red,
 html.reduce-motion .answer-card-glow {
   animation: none;
 }
+
+[data-academy="electrical"] {
+  --primary: oklch(0.42 0.13 250);
+  --primary-foreground: oklch(0.985 0 0);
+  --ring: oklch(0.55 0.1 250);
+}
+.dark [data-academy="electrical"] {
+  --primary: oklch(0.78 0.1 250);
+  --primary-foreground: oklch(0.2 0.03 250);
+  --ring: oklch(0.62 0.08 250);
+}

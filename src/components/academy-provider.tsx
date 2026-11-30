@@ -35,6 +35,8 @@ type AcademyState = {
   notes: Note[];
   quizzes: QuizAttempt[];
   mastery: MasteryRow[];
+  /** Separate snapshot. Studying Electrical does not write the A+ row. */
+  electricalProgress?: ProgressSnapshot;
   refresh: () => Promise<void>;
 };
 
@@ -50,6 +52,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
   const [notes, setNotes] = useState<Note[]>([]);
   const [quizzes, setQuizzes] = useState<QuizAttempt[]>([]);
   const [mastery, setMastery] = useState<MasteryRow[]>([]);
+  const [electricalProgress, setElectricalProgress] = useState<ProgressSnapshot>();
 
   const refresh = useCallback(async () => {
     await ensureLocalState();
@@ -93,12 +96,16 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
       liveQuery(() => db.notes.toArray()).subscribe(setNotes),
       liveQuery(() => db.quizzes.toArray()).subscribe(setQuizzes),
       liveQuery(() => db.mastery.toArray()).subscribe(setMastery),
+      liveQuery(() => db.progress.get("electrical")).subscribe((row) => {
+        setElectricalProgress(row);
+      }),
     ];
     return () => subs.forEach((s) => s.unsubscribe());
   }, []);
 
   useEffect(() => {
     if (!ready || !pathname) return;
+    if (pathname === "/electrical" || pathname.startsWith("/electrical/")) return;
     void touchLocation(pathname);
   }, [pathname, ready]);
 
@@ -125,6 +132,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
       notes,
       quizzes,
       mastery,
+      electricalProgress,
       refresh,
     }),
     [
@@ -136,6 +144,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
       notes,
       quizzes,
       mastery,
+      electricalProgress,
       refresh,
     ],
   );

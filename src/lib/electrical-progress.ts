@@ -1,0 +1,124 @@
+import { db, initialProgress, type ProgressSnapshot } from "@/db/client";
+import {
+  ELECTRICAL_LESSONS,
+  getElectricalQuestion,
+} from "@/content/electrical";
+import { scheduleAfterAnswer } from "@/lib/review";
+
+export const ELECTRICAL_PROGRESS_ID = "electrical";
+export const ELECTRICAL_NOVICE_LESSON = "EL-L01-M05-L01";
+
+export function initialElectricalProgress(): ProgressSnapshot {
+  const fresh = initialProgress();
+  return {
+    ...fresh,
+    id: ELECTRICAL_PROGRESS_ID,
+    academyId: "electrical",
+    currentLocation: "/electrical",
+    lastContentHref: null,
+    completedBlocks: [],
+    completedLessons: [],
+    completedObjectives: [],
+    completedDomains: [],
+    completedLabs: [],
+    unlockedDomainIds: ["EL-L01"],
+  };
+}
+
+export async function readElectricalProgress(): Promise<ProgressSnapshot> {
+  return (await db.progress.get(ELECTRICAL_PROGRESS_ID)) ?? initialElectricalProgress();
+}
+
+async function writeElectrical(
+  mutator: (progress: ProgressSnapshot) => void,
+): Promise<ProgressSnapshot> {
+  const current = await readElectricalProgress();
+  mutator(current);
+  current.id = ELECTRICAL_PROGRESS_ID;
+  current.academyId = "electrical";
+  current.updatedAt = Date.now();
+  await db.progress.put(current);
+  return current;
+}
+
+export async function ensureElectricalProgress(): Promise<void> {
+  if (!(await db.progress.get(ELECTRICAL_PROGRESS_ID))) {
+    await db.progress.put(initialElectricalProgress());
+  }
+}
+
+export async function clearElectricalBlock(blockId: string): Promise<void> {
+  await writeElectrical((progress) => {
+    progress.completedBlocks = progress.completedBlocks.filter((id) => id !== blockId);
+  });
+}
+
+export async function completeElectricalBlock(blockId: string): Promise<void> {
+  await writeElectrical((progress) => {
+    if (!progress.completedBlocks.includes(blockId)) {
+      progress.completedBlocks = [...progress.completedBlocks, blockId];
+    }
+  });
+}
+
+export async function completeElectricalLesson(lessonId: string): Promise<void> {
+  await writeElectrical((progress) => {
+    if (!progress.completedLessons.includes(lessonId)) {
+      progress.completedLessons = [...progress.completedLessons, lessonId];
+    }
+  });
+}
+
+export async function completeElectricalLab(labId: string): Promise<void> {
+  await writeElectrical((progress) => {
+    if (!progress.completedLabs.includes(labId)) {
+      progress.completedLabs = [...progress.completedLabs, labId];
+    }
+  });
+}
+
+export async function recordElectricalAnswer(input: {
+  questionId: string;
+  selected: string[];
+  assisted: boolean;
+}): Promise<{ correct: boolean }> {
+  const question = getElectricalQuestion(input.questionId);
+  if (!question) return { correct: false };
+  const correct =
+    input.selected.length === question.correct.length &&
+    input.selected.every((id) => question.correct.includes(id));
+  const prior = await db.attempts.where("questionId").equals(input.questionId).count();
+  await db.attempts.add({
+    id: `${input.questionId}-${Date.now()}-${prior}`,
+    academyId: "electrical",
+    questionId: input.questionId,
+    selected: input.selected,
+    correct,
+    at: Date.now(),
+    context: "block",
+    assisted: input.assisted,
+    attemptNumber: prior + 1,
+    firstAttemptCorrect: prior === 0 ? correct : false,
+  });
+  for (const conceptId of question.conceptIds) {
+    const existing = await db.mastery.get(conceptId);
+    const next = scheduleAfterAnswer(existing, conceptId, "concept", correct, Date.now(), {
+      assisted: input.assisted,
+    });
+    await db.mastery.put({ ...next, academyId: "electrical" });
+  }
+  return { correct };
+}
+
+export function lessonUnlocked(
+  lessonId: string,
+  completed: readonly string[],
+): boolean {
+  const lesson = ELECTRICAL_LESSONS.find((item) => item.id === lessonId);
+  if (!lesson) return false;
+  return lesson.prerequisites.every((id) => completed.includes(id));
+}
+
+export function electricalNovice(completed: readonly string[]): boolean {
+  return completed.includes(ELECTRICAL_NOVICE_LESSON);
+}

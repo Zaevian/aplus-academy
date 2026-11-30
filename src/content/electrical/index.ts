@@ -1,0 +1,43 @@
+import { EL_LABS, EL_LEVEL1_LESSONS, EL_LEVEL1_QUESTIONS } from "./level1";
+import { EL_LEVEL1_REST_LESSONS, EL_LEVEL1_REST_QUESTIONS } from "./level1-rest";
+import { EL_LEVEL1_TAIL_LESSONS, EL_LEVEL1_TAIL_QUESTIONS } from "./level1-tail";
+import type { ElLab, ElLesson, ElQuestion } from "./model";
+
+export const ELECTRICAL_LESSONS: ElLesson[] = [
+  ...EL_LEVEL1_LESSONS,
+  ...EL_LEVEL1_REST_LESSONS,
+  ...EL_LEVEL1_TAIL_LESSONS,
+];
+
+export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
+  ...EL_LEVEL1_QUESTIONS,
+  ...EL_LEVEL1_REST_QUESTIONS,
+  ...EL_LEVEL1_TAIL_QUESTIONS,
+];
+
+export const ELECTRICAL_LABS: ElLab[] = EL_LABS;
+
+const lessonById = new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.id, lesson]));
+const lessonBySlug = new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.slug, lesson]));
+const questionById = new Map(ELECTRICAL_QUESTIONS.map((question) => [question.id, question]));
+const labBySlug = new Map(ELECTRICAL_LABS.map((lab) => [lab.slug, lab]));
+
+export function getElectricalLesson(id: string): ElLesson | undefined {
+  return lessonById.get(id);
+}
+
+export function getElectricalLessonBySlug(slug: string): ElLesson | undefined {
+  return lessonBySlug.get(slug);
+}
+
+export function getElectricalQuestion(id: string): ElQuestion | undefined {
+  return questionById.get(id);
+}
+
+export function getElectricalLab(slug: string): ElLab | undefined {
+  return labBySlug.get(slug);
+}
+
+export function electricalLessonHref(lesson: ElLesson): string {
+  return `/electrical/lessons/${lesson.slug}`;
+}
