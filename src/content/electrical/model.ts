@@ -43,7 +43,15 @@ export type ElLab = {
   id: string;
   slug: string;
   title: string;
-  component: "OhmLab" | "SeriesParallelLab" | "KclLab" | "TheveninLab" | "TransientLab" | "CoulombLab";
+  component:
+  | "OhmLab"
+  | "SeriesParallelLab"
+  | "KclLab"
+  | "TheveninLab"
+  | "TransientLab"
+  | "CoulombLab"
+  | "PhasorLab"
+  | "RlcLab";
   description: string;
   solution: string;
   estimatedMinutes: number;

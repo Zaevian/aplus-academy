@@ -6,7 +6,7 @@ import { lessonUnlocked } from "@/lib/electrical-progress";
 const FORBIDDEN = ["lorem ipsum", "todo add", "placeholder", "tbd", "coming soon"];
 
 describe("Electrical Level 3", () => {
-  it("publishes 18 lessons and not the AC modules", () => {
+  it("publishes 18 lessons", () => {
     const level3 = ELECTRICAL_LESSONS.filter((lesson) => lesson.id.startsWith("EL-L03"));
     expect(level3.map((lesson) => lesson.id)).toEqual([
       "EL-L03-M01-L01",
@@ -33,7 +33,6 @@ describe("Electrical Level 3", () => {
       const blob = JSON.stringify(lesson).toLowerCase();
       for (const word of FORBIDDEN) expect(blob.includes(word)).toBe(false);
     }
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L02-M04"))).toBe(false);
   });
 
   it("keeps the on-ramp, calculus, and capstone edges from the curriculum map", () => {
@@ -61,7 +60,6 @@ describe("Electrical Level 3", () => {
     const published = new Set(ELECTRICAL_LESSONS.map((lesson) => lesson.id));
     const visible = FORMULAS.filter((formula) => published.has(formula.lessonId));
     expect(visible.map((formula) => formula.id)).toContain("coulomb");
-    expect(visible.map((formula) => formula.id)).not.toContain("rms");
     expect(visible.map((formula) => formula.id)).not.toContain("per-unit");
     const coulomb = levelBody("EL-L03-M05-L01");
     expect(coulomb.toLowerCase()).toContain("zero");

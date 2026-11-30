@@ -13,6 +13,7 @@ import {
   voltageDivider,
 } from "@/lib/electrical/circuits";
 import { coulombForceOnSecond, pointChargeField } from "@/lib/electrical/math";
+import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactance } from "@/lib/electrical/ac";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -219,6 +220,69 @@ export function CoulombLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Force on charge 2 in newtons" value={force} onChange={setForce} />
       <Field label="Field of charge 1 in newtons per coulomb" value={field} onChange={setField} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function PhasorLab({ labId }: { labId: string }) {
+  const [magnitude, setMagnitude] = useState("");
+  const [angle, setAngle] = useState("");
+  const [message, setMessage] = useState(
+    "10 V RMS at angle 0 across 3 Ω in series with 4 Ω of inductive reactance. Enter the RMS current magnitude and its angle in radians. A lag is negative.",
+  );
+  const current = polarOf(phasorDivide({ re: 10, im: 0 }, seriesImpedance(3, 4, 0)));
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(magnitude), current.magnitude, 0.05) &&
+          answersMatch(Number(angle), current.angleRad, 0.02);
+        if (ok) {
+          setMessage("Magnitude 2 A, lagging. RMS is not the peak, and 3 + 4 is not the impedance magnitude.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. The impedance magnitude is 5 Ω, and the current lags.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Current magnitude in amperes RMS" value={magnitude} onChange={setMagnitude} />
+      <Field label="Current angle in radians" value={angle} onChange={setAngle} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function RlcLab({ labId }: { labId: string }) {
+  const [omega, setOmega] = useState("");
+  const [reactance, setReactance] = useState("");
+  const [message, setMessage] = useState(
+    "Ideal L = 1 H and C = 1 F. Enter the resonant ω0, then XL − XC at ω = 2 rad/s.",
+  );
+  const expectedOmega = resonantOmega(1, 1);
+  const expectedReactance = seriesNetReactance(2, 1, 1);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(omega), expectedOmega, 0.01) &&
+          answersMatch(Number(reactance), expectedReactance, 0.05);
+        if (ok) {
+          setMessage("ω0 is 1 rad/s. At twice that frequency the net reactance is 1.5 Ω. Ideal L and C are the model.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. ω0 = 1/√(LC). At ω = 2, subtract 1/(ωC) from ωL.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Resonant ω0 in radians per second" value={omega} onChange={setOmega} />
+      <Field label="Net reactance at ω = 2 in ohms" value={reactance} onChange={setReactance} />
       <Button type="submit">Check</Button>
     </form>
   );

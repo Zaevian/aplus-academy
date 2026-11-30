@@ -9,7 +9,8 @@ test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ p
   await page.goto("/electrical/formulas");
   await expect(page.getByRole("heading", { name: "Formula library" })).toBeVisible();
   await expect(page.getByText("F = k q1 q2 / r², k = 8.99×10⁹")).toBeVisible();
-  await expect(page.getByText("RMS and per-unit")).toBeVisible();
+  await expect(page.getByText("sine RMS = peak / √2")).toBeVisible();
+  await expect(page.getByText("Per-unit conversion is not listed")).toBeVisible();
   await page.goto("/electrical/tools");
   await expect(page.getByRole("heading", { name: "Unit tools" })).toBeVisible();
   await page.getByRole("button", { name: "Convert" }).click();

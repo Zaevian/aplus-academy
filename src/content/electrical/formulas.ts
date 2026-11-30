@@ -7,8 +7,7 @@ export type FormulaEntry = {
 };
 
 /**
- * Relations whose deriving lesson is published. RMS and per-unit are absent
- * until the lessons that derive them exist.
+ * Relations whose deriving lesson is published. Per-unit is absent until that lesson exists.
  */
 export const FORMULAS: readonly FormulaEntry[] = [
   {
@@ -66,6 +65,34 @@ export const FORMULAS: readonly FormulaEntry[] = [
     symbols: "v capacitor voltage, V step, R resistance, C capacitance, t time",
     units: "volt, ohm, farad, second",
     lessonId: "EL-L02-M03-L02",
+  },
+  {
+    id: "rms",
+    expression: "sine RMS = peak / √2",
+    symbols: "peak is the crest of a sine, not the RMS value",
+    units: "the same unit as the peak",
+    lessonId: "EL-L02-M04-L01",
+  },
+  {
+    id: "impedance",
+    expression: "Z = R + j(XL − XC)",
+    symbols: "R resistance, XL inductive reactance, XC capacitive reactance",
+    units: "ohm",
+    lessonId: "EL-L02-M04-L02",
+  },
+  {
+    id: "ac-power",
+    expression: "S = Vrms Irms; P = S cos θ; Q = S sin θ",
+    symbols: "S apparent power, P real power, Q reactive power, θ voltage lead over current",
+    units: "volt-ampere, watt, var",
+    lessonId: "EL-L02-M04-L04",
+  },
+  {
+    id: "resonance",
+    expression: "ω0 = 1/√(LC)",
+    symbols: "ω0 resonant frequency of ideal L and C",
+    units: "radian per second, henry, farad",
+    lessonId: "EL-L02-M05-L01",
   },
   {
     id: "rl",
