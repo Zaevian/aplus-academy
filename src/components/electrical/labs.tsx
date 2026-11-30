@@ -15,6 +15,7 @@ import {
 import { coulombForceOnSecond, pointChargeField } from "@/lib/electrical/math";
 import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactance, sineRmsFromPeak } from "@/lib/electrical/ac";
 import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
+import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrical/generation";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -342,6 +343,42 @@ export function ScopeLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Sine RMS in volts" value={sine} onChange={setSine} />
       <Field label="Square-wave RMS in volts" value={square} onChange={setSquare} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function GeneratorLab({ labId }: { labId: string }) {
+  const [frequency, setFrequency] = useState("");
+  const [power, setPower] = useState("");
+  const [anglePower, setAnglePower] = useState("");
+  const [message, setMessage] = useState(
+    "1800 rpm and 4 poles. 10 N·m at 100 rad/s. Pmax of 100 W at 30 degrees. Enter hertz, shaft watts, and the steady angle power. This curve is not a transient-stability simulator.",
+  );
+  const expectedF = frequencyFromSpeed(1800, 4);
+  const expectedP = mechanicalPower(10, 100);
+  const expectedAngle = powerAngle(100, Math.PI / 6);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(frequency), expectedF, 0.05) &&
+          answersMatch(Number(power), expectedP, 0.5) &&
+          answersMatch(Number(anglePower), expectedAngle, 0.5);
+        if (ok) {
+          setMessage("60 Hz, 1000 W, and 50 W. The sine is a steady power-angle curve, not a swing simulation.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. f = n p / 120, P = τ ω, and P = Pmax sin δ with δ in radians.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Frequency in hertz" value={frequency} onChange={setFrequency} />
+      <Field label="Shaft power in watts" value={power} onChange={setPower} />
+      <Field label="Power at 30 degrees in watts" value={anglePower} onChange={setAnglePower} />
       <Button type="submit">Check</Button>
     </form>
   );

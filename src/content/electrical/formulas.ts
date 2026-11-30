@@ -185,4 +185,25 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "watt when V is in volts and I is in amperes",
     lessonId: "EL-L04-M03-L02",
   },
+  {
+    id: "shaft-power",
+    expression: "P = τ ω",
+    symbols: "τ torque, ω angular speed",
+    units: "watt, newton-meter, radian per second",
+    lessonId: "EL-L05-M01-L01",
+  },
+  {
+    id: "sync-frequency",
+    expression: "f = n p / 120",
+    symbols: "n rotational speed, p number of poles",
+    units: "hertz, revolution per minute",
+    lessonId: "EL-L05-M02-L02",
+  },
+  {
+    id: "power-angle",
+    expression: "P = Pmax sin δ",
+    symbols: "δ rotor angle in radians. Steady relation, not a transient-stability simulation",
+    units: "watt, radian",
+    lessonId: "EL-L05-M02-L03",
+  },
 ];
