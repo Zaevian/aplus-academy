@@ -5,6 +5,7 @@ import { useAcademy } from "@/components/academy-provider";
 import { getQuestions } from "@/content/registry";
 import { ALL_OBJECTIVES } from "@/content/catalog";
 import { PORTS } from "@/content/ports";
+import { aplus } from "@/lib/aplus-path";
 
 export default function CramPage() {
   const { mastery, progress } = useAcademy();
@@ -25,32 +26,32 @@ export default function CramPage() {
       </p>
       <ul className="list-disc space-y-1 pl-5 text-sm">
         <li>
-          <Link className="underline" href="/review">
+          <Link className="underline" href={aplus("/review")}>
             Spaced review ({due.length} due)
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/practice">
+          <Link className="underline" href={aplus("/practice")}>
             Mixed questions
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/glossary">
+          <Link className="underline" href={aplus("/glossary")}>
             Acronyms
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/labs/cable-lab">
+          <Link className="underline" href={aplus("/labs/cable-lab")}>
             Connector drill
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/tools/ports">
+          <Link className="underline" href={aplus("/tools/ports")}>
             Port drill ({PORTS.length})
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/objectives">
+          <Link className="underline" href={aplus("/objectives")}>
             Objective checklist ({remainingObjectives} open)
           </Link>
         </li>

@@ -1,6 +1,7 @@
 import { ALL_OBJECTIVES, DOMAINS } from "@/content/catalog";
 import type { Domain, Objective } from "@/content/schema";
 import { getLabs, getLessons, getQuestions } from "@/content/registry";
+import { aplus } from "@/lib/aplus-path";
 
 export const CORE1_DOMAIN_ORDER = [
   "C1-D1",
@@ -26,28 +27,28 @@ export function nextDomainId(domainId: string): string | null {
 }
 
 export function domainPath(domain: Domain): string {
-  if (domain.core === "FND") return "/course/foundation";
+  if (domain.core === "FND") return aplus("/course/foundation");
   const core = domain.core === "C1" ? "core-1" : "core-2";
-  return `/course/${core}/domain-${domain.number}`;
+  return aplus(`/course/${core}/domain-${domain.number}`);
 }
 
 export function objectivePath(objective: Objective): string {
   const domain = DOMAINS.find(
     (d) => d.core === objective.core && d.number === objective.domain,
   );
-  if (!domain) return "/course";
+  if (!domain) return aplus("/course");
   if (objective.core === "FND") {
-    return `/course/foundation/${objective.slug}`;
+    return aplus(`/course/foundation/${objective.slug}`);
   }
   return `${domainPath(domain)}/${objective.officialCode.replace(".", "-")}-${objective.slug}`;
 }
 
 export function lessonPath(lessonId: string): string {
   const lesson = getLessons().find((l) => l.id === lessonId);
-  if (!lesson) return "/course";
+  if (!lesson) return aplus("/course");
   const objective = ALL_OBJECTIVES.find((o) => o.id === lesson.objectiveId);
-  if (!objective) return "/course";
-  if (objective.core === "FND") return `/course/foundation/${lesson.slug}`;
+  if (!objective) return aplus("/course");
+  if (objective.core === "FND") return aplus(`/course/foundation/${lesson.slug}`);
   return `${objectivePath(objective)}/${lesson.slug}`;
 }
 

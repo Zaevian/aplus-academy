@@ -56,7 +56,7 @@ describe("no CompTIA overview gate before lesson 1", () => {
 
   it("a learner who already finished the retired overview continues at lesson 1", () => {
     const progress = initialProgress();
-    progress.currentLocation = "/start";
+    progress.currentLocation = "/a-plus/start";
     progress.completedLessons = ["FND-D0-O1-L1"];
     progress.completedBlocks = ["FND-D0-O1-L1-kc1", "FND-D0-O1-L1-kc2"];
     expect(openingResume(progress).href).toBe(FIRST_LESSON_HREF);

@@ -10,8 +10,10 @@ import {
 } from "react";
 import { liveQuery } from "dexie";
 import {
+  APLUS_PROGRESS_ID,
   db,
   ensureLocalState,
+  readAplusProgress,
   type LearnerProfile,
   type Note,
   type ProgressSnapshot,
@@ -52,7 +54,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
   const refresh = useCallback(async () => {
     await ensureLocalState();
     setProfile(await db.profiles.get("local"));
-    setProgress(await db.progress.get("local"));
+    setProgress(await readAplusProgress());
     setSettings(await db.settings.get("local"));
     setBookmarks(await db.bookmarks.toArray());
     setNotes(await db.notes.toArray());
@@ -64,12 +66,14 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     void (async () => {
       await ensureLocalState();
-      const row = await db.progress.get("local");
+      const row = await readAplusProgress();
       if (row) {
         const unlocked = healedUnlocks(row);
-        if (!sameStringSet(row.unlockedDomainIds, unlocked)) {
+        if (!sameStringSet(row.unlockedDomainIds, unlocked) || row.id !== APLUS_PROGRESS_ID) {
           await db.progress.put({
             ...row,
+            id: APLUS_PROGRESS_ID,
+            academyId: "a-plus",
             unlockedDomainIds: unlocked,
             updatedAt: Date.now(),
           });
@@ -77,7 +81,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
       }
     })();
     const subs = [
-      liveQuery(() => db.progress.get("local")).subscribe((p) => {
+      liveQuery(() => readAplusProgress()).subscribe((p) => {
         if (p) setProgress(p);
         setReady(true);
       }),

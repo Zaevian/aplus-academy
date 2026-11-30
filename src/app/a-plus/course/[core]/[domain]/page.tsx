@@ -5,6 +5,7 @@ import { getLessons, getQuestions } from "@/content/registry";
 import { objectivePath } from "@/lib/course";
 import { Button } from "@/components/ui/button";
 import { DomainGate } from "@/components/course/domain-gate";
+import { aplus } from "@/lib/aplus-path";
 
 export default async function DomainPage({
   params,
@@ -26,10 +27,10 @@ export default async function DomainPage({
         {d.number}.0 {d.title}
       </h1>
       <p className="text-sm text-muted-foreground">{d.paraphrase}</p>
-      <Button render={<Link href={`/course/${core}/${domain}/quiz`} />}>
+      <Button render={<Link href={aplus(`/course/${core}/${domain}/quiz`)} />}>
         Domain mastery quiz (100% gate)
       </Button>
-      <Button variant="outline" render={<Link href={`/course/${core}/${domain}/review`} />}>
+      <Button variant="outline" render={<Link href={aplus(`/course/${core}/${domain}/review`)} />}>
         Domain review
       </Button>
       <ul className="space-y-3">

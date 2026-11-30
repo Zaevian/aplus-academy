@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { aplus } from "@/lib/aplus-path";
 
 export default function SessionPage() {
   const [mins, setMins] = useState<15 | 30 | 45 | 60>(30);
@@ -21,17 +22,17 @@ export default function SessionPage() {
       </div>
       <ul className="list-disc pl-5 text-sm">
         <li>
-          <Link className="underline" href="/review">
+          <Link className="underline" href={aplus("/review")}>
             Due reviews
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/course">
+          <Link className="underline" href={aplus("/course")}>
             Current lesson
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/labs/raid-builder">
+          <Link className="underline" href={aplus("/labs/raid-builder")}>
             One interaction
           </Link>
         </li>

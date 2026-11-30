@@ -8,6 +8,7 @@ import { INTERNAL_SCORING_DISCLAIMER } from "@/lib/exam-meta";
 import { masteryPercent } from "@/lib/review";
 import { Button } from "@/components/ui/button";
 import { nextStudy } from "@/lib/study-path";
+import { aplus } from "@/lib/aplus-path";
 
 export default function DashboardPage() {
   const { ready, profile, progress, mastery, quizzes } = useAcademy();
@@ -61,7 +62,7 @@ export default function DashboardPage() {
           <Button className="min-h-11" render={<Link href={next.href} />}>
             Open the next lesson
           </Button>
-          <Button variant="outline" className="min-h-11" render={<Link href="/start" />}>
+          <Button variant="outline" className="min-h-11" render={<Link href={aplus("/start")} />}>
             See the 3-step path
           </Button>
         </div>
@@ -71,7 +72,7 @@ export default function DashboardPage() {
         <p className="text-sm text-muted-foreground">{INTERNAL_SCORING_DISCLAIMER}</p>
       </header>
       <div className="flex flex-wrap gap-2">
-        <Button variant="outline" className="min-h-11" render={<Link href="/review" />}>
+        <Button variant="outline" className="min-h-11" render={<Link href={aplus("/review")} />}>
           Reviews due ({due.length})
         </Button>
       </div>

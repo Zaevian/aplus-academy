@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { AcademyLanding } from "@/components/academy-landing";
 
 export default function Home() {
-  redirect("/start");
+  return <AcademyLanding />;
 }

@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
-import { AppShell } from "@/components/layout/app-shell";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "A+ Academy — CompTIA A+ V15",
+  title: "Academy",
   description:
-    "Primary self-study academy for CompTIA A+ Core 1 (220-1201) and Core 2 (220-1202). Internal scoring only — not a guaranteed exam result.",
+    "Academy holds several self-study academies. A+ Academy covers CompTIA A+ Core 1 (220-1201) and Core 2 (220-1202). Internal scoring only — not a guaranteed exam result.",
 };
 
 export default function RootLayout({
@@ -31,9 +30,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full font-sans">
-        <Providers>
-          <AppShell>{children}</AppShell>
-        </Providers>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );

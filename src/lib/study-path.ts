@@ -1,6 +1,7 @@
 import { ALL_OBJECTIVES, DOMAINS } from "@/content/catalog";
 import { getLessons } from "@/content/registry";
 import { lessonPath } from "@/lib/course";
+import { APLUS_LESSON_ONE, aplus } from "@/lib/aplus-path";
 import type { ProgressSnapshot } from "@/db/client";
 import type { Lesson } from "@/content/schema";
 
@@ -8,23 +9,22 @@ import type { Lesson } from "@/content/schema";
  * Lesson 1 is real exam content: Core 1 (220-1201) objective 1.1, the first
  * objective in CompTIA's own order. Foundation (academy orientation, exam
  * wording, troubleshooting habits, safety/units) is optional study skills and no
- * longer sits in front of Core 1. /course/foundation/what-a-plus-is redirects
+ * longer sits in front of Core 1. The retired overview URL redirects
  * here (next.config.ts) for old bookmarks and saved locations.
  */
 export const FIRST_LESSON_ID = "C1-D1-O1-L1";
-export const FIRST_LESSON_HREF =
-  "/course/core-1/domain-1/1-1-laptop-hardware/laptop-battery-keyboard";
+export const FIRST_LESSON_HREF = APLUS_LESSON_ONE;
 export const FIRST_LESSON_TITLE = "Laptop serviceability, batteries, and keyboards";
 /** Short UI label for lesson 1 (hero, onboarding, start-over). */
 export const FIRST_LESSON_LABEL = "Core 1 lesson 1";
 /** Removed CompTIA overview lesson; kept only so old saved URLs can be recognized. */
-export const RETIRED_OVERVIEW_HREF = "/course/foundation/what-a-plus-is";
+export const RETIRED_OVERVIEW_HREF = aplus("/course/foundation/what-a-plus-is");
 /**
  * Former lesson 1 (academy orientation). Still a live, optional Foundation
  * lesson, but older onboarding wrote it into currentLocation before the
  * learner opened anything, so an untouched pointer to it means "begin".
  */
-export const FORMER_FIRST_LESSON_HREF = "/course/foundation/how-the-academy-works";
+export const FORMER_FIRST_LESSON_HREF = aplus("/course/foundation/how-the-academy-works");
 
 export type OpeningResume = {
   /** saved: last lesson URL. next: completions exist but that URL was not stored. begin: nothing to resume. */
@@ -205,7 +205,7 @@ export function nextStudy(progress?: ProgressSnapshot): NextStudy {
   const next = orderedLessons().find((l) => lessonIsOpen(l, progress));
   if (!next) {
     return {
-      href: "/exam",
+      href: aplus("/exam"),
       title: "Exam simulator",
       stepLabel: "Path complete",
       detail:
@@ -233,21 +233,21 @@ export function studySteps(progress?: ProgressSnapshot): StudyStep[] {
     {
       n: 1,
       title: "Core 1 · 220-1201",
-      href: c1Done ? "/course/core-1" : FIRST_LESSON_HREF,
+      href: c1Done ? aplus("/course/core-1") : FIRST_LESSON_HREF,
       blurb: "Starts at 1.1 laptop hardware. Mobile devices, networking, hardware, virtualization/cloud, and hardware troubleshooting.",
       status: allDone || c1Done ? "done" : "current",
     },
     {
       n: 2,
       title: "Core 2 · 220-1202",
-      href: "/course/core-2",
+      href: aplus("/course/core-2"),
       blurb: "Operating systems, security, software troubleshooting, and operational procedures.",
       status: allDone ? "done" : c1Done ? "current" : "next",
     },
     {
       n: 3,
       title: "Study skills · optional",
-      href: "/course/foundation",
+      href: aplus("/course/foundation"),
       blurb: "How the academy gates you, BEST/FIRST/NEXT exam wording, a troubleshooting habit, and safety/units. Not scored; dip in any time.",
       status: foundationComplete(progress) ? "done" : "next",
     },

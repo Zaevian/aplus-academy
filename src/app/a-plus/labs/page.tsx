@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { getLabs } from "@/content/registry";
+import { aplus } from "@/lib/aplus-path";
 
 export default function LabsPage() {
   const labs = getLabs();
@@ -59,7 +60,7 @@ export default function LabsPage() {
       <ul className="space-y-2">
         {filtered.map((lab) => (
           <li key={lab.id}>
-            <Link href={`/labs/${lab.slug}`} className="block rounded-lg border p-3">
+            <Link href={aplus(`/labs/${lab.slug}`)} className="block rounded-lg border p-3">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div className="font-medium">{lab.title}</div>
                 <span className="text-xs uppercase tracking-wide text-muted-foreground">

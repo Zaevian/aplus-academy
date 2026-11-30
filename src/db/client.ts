@@ -1,4 +1,5 @@
-import Dexie, { type EntityTable } from "dexie";
+import Dexie, { type EntityTable, type Transaction } from "dexie";
+import { progressFromLegacy, upgradeAplusProgress } from "@/lib/progress-migration";
 
 export type ExperienceLevel = "new" | "some" | "experienced";
 
@@ -15,6 +16,7 @@ export type LearnerProfile = {
 
 export type Bookmark = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   targetType: "lesson" | "block" | "lab" | "objective";
   targetId: string;
   label: string;
@@ -23,6 +25,7 @@ export type Bookmark = {
 
 export type Note = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   targetType: "lesson" | "block" | "lab" | "objective";
   targetId: string;
   body: string;
@@ -31,7 +34,9 @@ export type Note = {
 };
 
 export type ProgressSnapshot = {
-  id: "local";
+  id: string;
+  /** Set by the version-2 migration. Absent on rows written by version 1. */
+  academyId?: "a-plus" | "electrical";
   currentLocation: string;
   /**
    * Last lesson URL. Shell routes such as /start must not overwrite this.
@@ -53,6 +58,7 @@ export type ProgressSnapshot = {
 
 export type QuestionAttempt = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   questionId: string;
   selected: string[];
   correct: boolean;
@@ -78,6 +84,7 @@ export type QuestionAttempt = {
 
 export type QuizAttempt = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   kind: "domain" | "checkpoint" | "core-review" | "mock" | "diagnostic";
   targetId: string;
   score: number;
@@ -90,6 +97,7 @@ export type QuizAttempt = {
 
 export type MasteryRow = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   kind: "concept" | "objective" | "domain";
   correct: number;
   incorrect: number;
@@ -110,6 +118,7 @@ export type SettingsRow = {
 
 export type StudySession = {
   id: string;
+  academyId?: "a-plus" | "electrical";
   startedAt: number;
   endedAt: number | null;
   minutesPlanned: 15 | 30 | 45 | 60 | null;
@@ -118,9 +127,12 @@ export type StudySession = {
 
 const INITIAL_UNLOCKS = ["FND-D0", "C1-D1", "C2-D1"];
 
+export const APLUS_PROGRESS_ID = "a-plus";
+
 export const initialProgress = (): ProgressSnapshot => ({
-  id: "local",
-  currentLocation: "/start",
+  id: APLUS_PROGRESS_ID,
+  academyId: "a-plus",
+  currentLocation: "/a-plus/start",
   lastContentHref: null,
   completedBlocks: [],
   completedLessons: [],
@@ -154,8 +166,8 @@ export class AcademyDB extends Dexie {
   settings!: EntityTable<SettingsRow, "id">;
   sessions!: EntityTable<StudySession, "id">;
 
-  constructor() {
-    super("aplus-academy");
+  constructor(name = "aplus-academy") {
+    super(name);
     this.version(1).stores({
       profiles: "id, cloudUserId",
       progress: "id",
@@ -167,14 +179,39 @@ export class AcademyDB extends Dexie {
       settings: "id",
       sessions: "id, startedAt",
     });
+    this.version(2)
+      .stores({
+        profiles: "id, cloudUserId",
+        progress: "id, academyId",
+        attempts: "id, academyId, questionId, at, context",
+        quizzes: "id, academyId, kind, targetId, at",
+        mastery: "id, academyId, kind, dueAt",
+        bookmarks: "id, academyId, targetId, targetType",
+        notes: "id, academyId, targetId, updatedAt",
+        settings: "id",
+        sessions: "id, academyId, startedAt",
+      })
+      .upgrade(async (tx: Transaction) => {
+        await upgradeAplusProgress(tx);
+      });
   }
 }
 
 export const db = new AcademyDB();
 
+export async function readAplusProgress(): Promise<ProgressSnapshot | undefined> {
+  return (
+    (await db.progress.get(APLUS_PROGRESS_ID)) ??
+    (await db.progress.get("local"))
+  );
+}
+
 export async function ensureLocalState(): Promise<void> {
-  const progress = await db.progress.get("local");
-  if (!progress) await db.progress.put(initialProgress());
+  const namespaced = await db.progress.get(APLUS_PROGRESS_ID);
+  if (!namespaced) {
+    const legacy = await db.progress.get("local");
+    await db.progress.put(legacy ? progressFromLegacy(legacy) : initialProgress());
+  }
   const settings = await db.settings.get("local");
   if (!settings) await db.settings.put(initialSettings());
 }

@@ -23,15 +23,18 @@ Recorded 2026-11-30 from Zae:
 
 - **Shipped:** `docs/academy/audit.md`, `architecture.md`, `electrical-curriculum-map.md`, `roadmap.md`. Then, in the same pull request, the roadmap was rewritten so every phase has objectives, required features, curriculum modules, implementation tasks, testing requirements, educational accuracy checks, acceptance criteria, and dependencies. Rank names were set to the list above. `coverage.json` lists 14 levels, 83 modules, 213 lessons, and 22 labs, all `planned`.
 - **Pull request:** https://github.com/Zaevian/aplus-academy/pull/32
-- **Commits on the branch:** `4deb7b0`, then `7c1f394`. The squash-merge commit on `master` is recorded after merge.
-- **Baseline:** at `343a490`, `pnpm test` passed 161 tests in 23 files. CI on the first plan commit was green. Playwright was not run. No application code changed.
-- **Next:** merge this pull request, then Phase 1 (platform restructure) on a new branch. Do not start Electrical lessons in Phase 1.
-- **Open issues:**
-  - README still claims sign-in merges progress. Phase 1 corrects it.
-  - Foundation lesson text also claims a merge. Phase 1 corrects that sentence.
-  - Redirects are specified as 307 and are not implemented yet.
-  - Dexie is still version 1 with a single `local` progress row. The version 2 copy is specified and not implemented.
-  - Cloud sync is unimplemented on purpose. Do not build it unless Zae asks.
+- **Merge commit:** `aef4081228de0afe6c542dc30c901887748ad446` on `master` (squash of PR 32).
+- **Baseline:** at `343a490`, `pnpm test` passed 161 tests in 23 files. CI on the plan pull request was green. Playwright was not run. No application code changed in that pull request.
+- **Next at the time of that merge:** Phase 1, the platform restructure.
+- **Open issues left by Phase 0:** the README and Foundation lesson still claimed a cloud merge; redirects and the Dexie version 2 copy were specified and not implemented. Cloud sync stays unimplemented on purpose.
+
+### 2026-11-30 — Phase 1 platform restructure (this branch)
+
+- **Shipped in code, not yet merged:** `/` is the Academy landing page. A+ routes live under `/a-plus`. Old A+ URLs 307 to the new paths. Dexie stays named `aplus-academy` and bumps to version 2, copying the `local` progress row to `a-plus` without changing content ids. The Electrical card is visible and marked "In development", with no link. The README and the Foundation lesson no longer claim that sign-in merges progress. No auth was added. A+ content files stayed in `src/content/`.
+- **Branch:** `cursor/academy-platform-phase-1-2d68`.
+- **Checks before the pull request:** `pnpm test` (171 tests), `pnpm typecheck`, `pnpm verify:content`, and `pnpm test:e2e` (Playwright, including the landing page, a 307 deep link, and `POST /api/tts` with a null body).
+- **Next:** merge on green CI, then verify production at https://aplus-academy-gules.vercel.app. If production fails, revert. Do not start Level 1 until that check passes. Coverage rows stay `planned`.
+- **Open issues:** 308 redirects are intentionally not in this phase. Rank names are documented and not shown in the UI until Electrical mastery ships. Cloud sync is still absent on purpose.
 
 ## How to resume
 

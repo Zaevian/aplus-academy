@@ -3,6 +3,7 @@
 import { Suspense, useMemo } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { aplus } from "@/lib/aplus-path";
 import { searchCourse } from "@/lib/search";
 
 function SearchInner() {
@@ -25,7 +26,7 @@ function SearchInner() {
         onChange={(e) => {
           const value = e.target.value;
           const qs = value.trim() ? `?q=${encodeURIComponent(value)}` : "";
-          router.replace(`/search${qs}`);
+          router.replace(`${aplus("/search")}${qs}`);
         }}
       />
       <ul className="space-y-2">
