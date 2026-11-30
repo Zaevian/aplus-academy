@@ -14,7 +14,7 @@ export default function FormulaLibraryPage() {
         <h1 className="text-2xl font-semibold">Formula library</h1>
         <p className="text-sm leading-6 text-muted-foreground">
           These are the relations whose deriving lessons are published. Per-unit conversion is
-          not listed, because that lesson is not published.
+          listed with the bases lesson.
         </p>
       </header>
       <ul className="space-y-4">

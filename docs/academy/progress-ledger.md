@@ -101,6 +101,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 9, transmission and distribution: all 16 Level 7 lessons, `EL-LAB-LINE`, Rank 7 on the Level 7 capstone, and encyclopedia entries for concepts whose lessons are published.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Wye and delta remain wiring, not a protection credential. Per-unit is still unpublished until Phase 9.
 
+### 2026-11-30 — Phase 9 transmission
+
+- **Shipped in this branch, pending merge and production check:** All 15 Level 7 lessons that the curriculum map and coverage file reserve, lab `EL-LAB-LINE`, per-unit in the formula library and unit tools, a knowledge tree of published prerequisites, and an encyclopedia entry for every published concept taken from that lesson's definitions part. The worked short-line magnitude and the per-unit repeat agree. Rank 7, Advanced Engineering Learner, only after a clean pass of `EL-L07-M06-L01`. The NESC lesson is not a lineworker or operator qualification. Coverage for Level 7 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/line`, `/electrical/tree`, and `/electrical/encyclopedia`, confirm A+ is unchanged, then Phase 10 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. The roadmap text says 16 Level 7 lessons; the map and coverage reserve 15, and those 15 are the ones published.
+
 ## How to resume
 
 1. Read the newest log entry.

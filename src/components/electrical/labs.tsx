@@ -17,6 +17,7 @@ import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactan
 import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
 import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrical/generation";
 import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from "@/lib/electrical/machines";
+import { shortLineDrop } from "@/lib/electrical/lines";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -442,6 +443,38 @@ export function MotorLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Slip" value={slipValue} onChange={setSlipValue} />
       <Field label="Slip frequency in hertz" value={frequency} onChange={setFrequency} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function LineLab({ labId }: { labId: string }) {
+  const [magnitude, setMagnitude] = useState("");
+  const [message, setMessage] = useState(
+    "Receiving voltage 100 V, 10 A at 0.8 lag, R = 0.5 Ω, X = 0.5 Ω. Enter the sending-end magnitude. Use the exact series model, not the 7 V approximation.",
+  );
+  const expected = shortLineDrop({
+    receivingV: 100,
+    currentA: 10,
+    resistanceOhm: 0.5,
+    reactanceOhm: 0.5,
+    lagRad: Math.acos(0.8),
+  });
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (answersMatch(Number(magnitude), expected.sendingMagnitude, 0.05)) {
+          setMessage("That matches the magnitude of 107 + j1 volts. The 7 V figure is the approximation.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Add IZ to 100 V and take the magnitude. 7 V is the approximation.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Sending magnitude in volts" value={magnitude} onChange={setMagnitude} />
       <Button type="submit">Check</Button>
     </form>
   );

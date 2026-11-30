@@ -55,12 +55,12 @@ describe("Electrical Level 3", () => {
     expect(lessonUnlocked("EL-L02-M04-L01", [...level1Only, "EL-L03-M03-L02"])).toBe(false);
   });
 
-  it("publishes Coulomb's lab and withholds RMS and per-unit formulas", () => {
+  it("publishes Coulomb's lab and the formulas whose lessons exist", () => {
     expect(ELECTRICAL_LABS.map((lab) => lab.id)).toEqual(expect.arrayContaining(["EL-LAB-COULOMB"]));
     const published = new Set(ELECTRICAL_LESSONS.map((lesson) => lesson.id));
     const visible = FORMULAS.filter((formula) => published.has(formula.lessonId));
     expect(visible.map((formula) => formula.id)).toContain("coulomb");
-    expect(visible.map((formula) => formula.id)).not.toContain("per-unit");
+    expect(visible.map((formula) => formula.id)).toContain("per-unit");
     const coulomb = levelBody("EL-L03-M05-L01");
     expect(coulomb.toLowerCase()).toContain("zero");
     const normal = levelBody("EL-L03-M06-L02");

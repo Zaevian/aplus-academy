@@ -41,6 +41,6 @@ describe("Electrical AC slice", () => {
     const published = new Set(ELECTRICAL_LESSONS.map((lesson) => lesson.id));
     const visible = FORMULAS.filter((formula) => published.has(formula.lessonId)).map((formula) => formula.id);
     expect(visible).toContain("rms");
-    expect(visible).not.toContain("per-unit");
+    expect(visible).toContain("per-unit");
   });
 });

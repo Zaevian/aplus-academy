@@ -24,6 +24,12 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
         <Link href="/electrical/tools" className="text-muted-foreground underline">
           Unit tools
         </Link>
+        <Link href="/electrical/tree" className="text-muted-foreground underline">
+          Tree
+        </Link>
+        <Link href="/electrical/encyclopedia" className="text-muted-foreground underline">
+          Encyclopedia
+        </Link>
       </header>
       {children}
     </div>
