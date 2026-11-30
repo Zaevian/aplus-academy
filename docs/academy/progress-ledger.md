@@ -164,6 +164,11 @@ Recorded 2026-11-30 from Zae:
 - **Next:** The reserved curriculum is live. Cloud sync stays out of scope. Electrical notes still use the A+ note actions.
 - **Open issues:** Cloud sync is still absent, by the decision not to add auth. Note and bookmark actions still stamp `academyId: "a-plus"`. There is no separate electrical note writer.
 
+### 2026-11-30 — Electrical notes and bookmarks
+
+- **Shipped in this branch, pending merge and production check:** Electrical lesson notes and bookmarks stamp `academyId: "electrical"`. A+ writers still stamp `a-plus`. An existing A+ note, including one with no academy field, is not rewritten when an electrical note is added. `/electrical/notes` lists only electrical rows. The A+ notes page lists only A+ rows.
+- **Next:** verify `/electrical/notes` and a lesson bookmark control, confirm A+ notes page still renders, then the remaining study-surface gaps.
+
 ## How to resume
 
 1. Read the newest log entry.

@@ -1,5 +1,6 @@
 import { nanoid } from "nanoid";
 import {
+  AcademyDB,
   APLUS_PROGRESS_ID,
   db,
   ensureLocalState,
@@ -245,17 +246,18 @@ export async function deleteBookmark(id: string): Promise<void> {
 export async function toggleLessonBookmark(
   lessonId: string,
   label: string,
+  academyId: "a-plus" | "electrical" = "a-plus",
 ): Promise<boolean> {
   const existing = await db.bookmarks
     .where("targetId")
     .equals(lessonId)
-    .filter((b) => b.targetType === "lesson")
+    .filter((b) => b.targetType === "lesson" && (b.academyId ?? "a-plus") === academyId)
     .first();
   if (existing) {
     await db.bookmarks.delete(existing.id);
     return false;
   }
-  await addBookmark("lesson", lessonId, label);
+  await addBookmark("lesson", lessonId, label, academyId);
   return true;
 }
 
@@ -264,6 +266,7 @@ export async function upsertNote(input: {
   targetType: "lesson" | "block" | "lab" | "objective";
   targetId: string;
   body: string;
+  academyId?: "a-plus" | "electrical";
 }): Promise<void> {
   const now = Date.now();
   const body = input.body.trim();
@@ -276,7 +279,7 @@ export async function upsertNote(input: {
   }
   await db.notes.add({
     id: nanoid(),
-    academyId: "a-plus",
+    academyId: input.academyId ?? "a-plus",
     targetType: input.targetType,
     targetId: input.targetId,
     body,
@@ -293,11 +296,13 @@ export async function addNote(
   targetType: "lesson" | "block" | "lab" | "objective",
   targetId: string,
   body: string,
+  academyId: "a-plus" | "electrical" = "a-plus",
+  database: AcademyDB = db,
 ): Promise<void> {
   const now = Date.now();
-  await db.notes.add({
+  await database.notes.add({
     id: nanoid(),
-    academyId: "a-plus",
+    academyId,
     targetType,
     targetId,
     body,
@@ -310,15 +315,24 @@ export async function addBookmark(
   targetType: "lesson" | "block" | "lab" | "objective",
   targetId: string,
   label: string,
+  academyId: "a-plus" | "electrical" = "a-plus",
+  database: AcademyDB = db,
 ): Promise<void> {
-  await db.bookmarks.add({
+  await database.bookmarks.add({
     id: nanoid(),
-    academyId: "a-plus",
+    academyId,
     targetType,
     targetId,
     label,
     createdAt: Date.now(),
   });
+}
+
+export function belongsToAcademy(
+  row: { academyId?: "a-plus" | "electrical" },
+  academyId: "a-plus" | "electrical",
+): boolean {
+  return (row.academyId ?? "a-plus") === academyId;
 }
 
 export async function addStudyTime(ms: number): Promise<void> {

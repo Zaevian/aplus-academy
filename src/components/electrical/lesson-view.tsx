@@ -12,6 +12,7 @@ import {
   completeElectricalLesson,
   recordElectricalAnswer,
 } from "@/lib/electrical-progress";
+import { addNote, toggleLessonBookmark } from "@/lib/progress-actions";
 import { Button } from "@/components/ui/button";
 
 function salt(id: string): number {
@@ -35,12 +36,19 @@ function visibleCount(parts: ElLesson["parts"], completed: Set<string>): number 
 }
 
 export function ElectricalLessonView({ lesson }: { lesson: ElLesson }) {
-  const { electricalProgress } = useAcademy();
+  const { electricalProgress, bookmarks } = useAcademy();
   const completed = useMemo(
     () => new Set(electricalProgress?.completedBlocks ?? []),
     [electricalProgress],
   );
+  const [noteBody, setNoteBody] = useState("");
   const lessonsDone = electricalProgress?.completedLessons ?? [];
+  const bookmarked = bookmarks.some(
+    (bookmark) =>
+      bookmark.targetType === "lesson" &&
+      bookmark.targetId === lesson.id &&
+      (bookmark.academyId ?? "a-plus") === "electrical",
+  );
   const locked = lesson.prerequisites.some((id) => !lessonsDone.includes(id));
   const count = visibleCount(lesson.parts, completed);
 
@@ -67,6 +75,36 @@ export function ElectricalLessonView({ lesson }: { lesson: ElLesson }) {
           Parts 1–12 are open. The conceptual check unlocks the calculations. The graded check
           counts toward completion only when every item is right on the first try.
         </p>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            variant={bookmarked ? "default" : "outline"}
+            size="sm"
+            className="min-h-11"
+            onClick={() => void toggleLessonBookmark(lesson.id, lesson.title, "electrical")}
+          >
+            {bookmarked ? "Bookmarked" : "Bookmark"}
+          </Button>
+          <Link className="self-center text-sm underline" href="/electrical/notes">Notes</Link>
+        </div>
+        <form
+          className="flex flex-col gap-2 sm:flex-row"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (!noteBody.trim()) return;
+            void addNote("lesson", lesson.id, noteBody, "electrical");
+            setNoteBody("");
+          }}
+        >
+          <textarea
+            className="min-h-11 flex-1 rounded-md border bg-background px-3 py-2 text-sm"
+            placeholder="Write a note about this lesson. It stays on this device."
+            value={noteBody}
+            onChange={(event) => setNoteBody(event.target.value)}
+          />
+          <Button type="submit" size="sm" className="min-h-11" disabled={!noteBody.trim()}>
+            Save note
+          </Button>
+        </form>
       </header>
       {lesson.parts.slice(0, count).map((part) => {
         if (part.kind === "prose" || part.kind === "lab") {

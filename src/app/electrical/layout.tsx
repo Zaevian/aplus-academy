@@ -36,6 +36,9 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
         <Link href="/electrical/flashcards" className="text-muted-foreground underline">
           Flashcards
         </Link>
+        <Link href="/electrical/notes" className="text-muted-foreground underline">
+          Notes
+        </Link>
       </header>
       {children}
     </div>

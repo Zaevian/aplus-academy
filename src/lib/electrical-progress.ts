@@ -1,5 +1,6 @@
 import { db, initialProgress, type ProgressSnapshot } from "@/db/client";
 import {
+  ELECTRICAL_LABS,
   ELECTRICAL_LESSONS,
   getElectricalQuestion,
 } from "@/content/electrical";
@@ -205,4 +206,19 @@ export function electricalSystemsMastery(
     lessons.includes(ELECTRICAL_CITY_DEFENSE) &&
     labs.includes(ELECTRICAL_CITY_LAB)
   );
+}
+
+export function electricalBookmarkHref(bookmark: {
+  targetType: "lesson" | "block" | "lab" | "objective";
+  targetId: string;
+}): string {
+  if (bookmark.targetType === "lesson") {
+    const lesson = ELECTRICAL_LESSONS.find((item) => item.id === bookmark.targetId);
+    return lesson ? `/electrical/lessons/${lesson.slug}` : "/electrical";
+  }
+  if (bookmark.targetType === "lab") {
+    const lab = ELECTRICAL_LABS.find((item) => item.id === bookmark.targetId);
+    return lab ? `/electrical/labs/${lab.slug}` : "/electrical";
+  }
+  return "/electrical/notes";
 }
