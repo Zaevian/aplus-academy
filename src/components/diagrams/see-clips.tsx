@@ -545,8 +545,8 @@ export function EsdStrapDiagram() {
   return (
     <MotionClip
       title="ESD wrist strap"
-      alt="Wrist strap clip on unpainted chassis metal."
-      caption="Clip on unpainted chassis metal or a grounded mat. Painted metal is not a ground."
+      alt="Wrist strap clipped to a grounded mat or to unpainted chassis metal on a grounded PC."
+      caption="Clip to a grounded mat, or to unpainted chassis metal only when the PC is plugged into a grounded outlet and switched off. Painted metal is not earth ground."
     >
       <div className="flex items-center gap-3">
         <div className="rounded-full border px-3 py-4 text-[10px]">Wrist</div>

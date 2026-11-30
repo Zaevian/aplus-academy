@@ -11,7 +11,7 @@ export const C2_D4_LESSONS: Lesson[] = [
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O1-TICKET", "C2-D4-O1-SLA"],
     prerequisites: [],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -35,7 +35,7 @@ export const C2_D4_LESSONS: Lesson[] = [
 - **Description in the user's words**, then **reproduction steps** in yours.
 - **Severity / priority**: impact × urgency. One executive laptop is not automatically Sev-1 if a warehouse scanner outage has stopped shipping.
 - **Escalation**: when it leaves tier 1, to whom, with what already tried.
-- **Technician notes**: commands, error text, screenshots, times. Write for a stranger on the night shift.
+- **Progress notes**: commands, error text, screenshots, times. Write for a stranger on the night shift.
 - **Resolution**: what fixed it, what did not, and the **knowledge base** article to attach.
 
 **Incident reports** are the longer form after a major outage: timeline, impact, root cause, actions. They are not a substitute for the ticket; they cite it.
@@ -63,7 +63,7 @@ Close with a resolution a stranger could follow: "Cleared Print Spooler on WH-PA
         title: "SLA is a clock, not a feeling",
         markdown: `A **service-level agreement (SLA)** states measurable targets: time to **respond**, time to **resolve** or restore, uptime, and sometimes a penalty. Priority maps to those clocks. P1 might be 15-minute response and 4-hour restore; P4 might be next business day. Your job is to set the priority honestly and to timestamp every status change. Leaving a P2 in "awaiting user" without a note is how you burn the clock and then argue with a manager.
 
-If the user is unavailable, document the attempts. SLA pause rules (waiting on vendor, waiting on customer) only work if the ticket says so. **Knowledge base** articles that match the resolution shrink the next SLA because the next tech does not rediscover the same spooler bug.`,
+If the user is unavailable, document the attempts. SLA pause rules (waiting on vendor, waiting on customer) only work if the ticket says so. An **internal SLA** is the help desk's own response and restore targets. An **external / third-party SLA** is the clock in a vendor contract. Both are real, and they are not the same number. **Knowledge base** articles that match the resolution shrink the next SLA because the next tech does not rediscover the same spooler bug.`,
       },
       {
         type: "table",
@@ -115,7 +115,7 @@ If the user is unavailable, document the attempts. SLA pause rules (waiting on v
     estimatedMinutes: 20,
     conceptIds: ["C2-D4-O1-CMDB", "C2-D4-O1-SOP"],
     prerequisites: ["C2-D4-O1-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -216,7 +216,7 @@ Licensing belongs here because the onboarding checklist is where you consume a s
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O2-CAB", "C2-D4-O2-ROLLBACK", "C2-D4-O2-FREEZE", "C2-D4-O2-EMERGENCY"],
     prerequisites: ["C2-D4-O1-L2"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -334,7 +334,7 @@ The **change advisory board (CAB)** is the people who can see blast radius you c
     estimatedMinutes: 24,
     conceptIds: ["C2-D4-O3-FULL", "C2-D4-O3-INCR", "C2-D4-O3-DIFF"],
     prerequisites: ["C2-D4-O2-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -435,7 +435,7 @@ Say the since-when out loud before you pick tapes. "Since the last job of any ty
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O3-GFS", "C2-D4-O3-321"],
     prerequisites: ["C2-D4-O3-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -543,7 +543,7 @@ If the only copy is a NAS in the same rack as the host, you have an onsite disk-
     estimatedMinutes: 20,
     conceptIds: ["C2-D4-O4-ESD", "C2-D4-O4-GROUND", "C2-D4-O4-PPE", "C2-D4-O4-LIFT"],
     prerequisites: ["C2-D4-O3-L2"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -561,7 +561,7 @@ If the only copy is a NAS in the same rack as the host, you have an onsite disk-
         title: "ESD is a circuit, not a bracelet fashion",
         markdown: `**Electrostatic discharge (ESD)** is a sudden charge moving through a component. You prevent it by keeping you, the bench, and the part at the **same potential**, preferably earth **ground**.
 
-An **ESD wrist strap** connects you to ground through a resistor (typically 1 MΩ) so you drain slowly. Clip it to the **grounded mat** or a known earth point — not to the chassis of a PSU that is sitting on a wooden table unplugged from the wall, and not to the orange prong you invented. The **ESD mat** grounds the tools and the board. **Antistatic bags** (shielding bags) store parts; a pink bubble bag is a weaker dissipative bag, not a license to throw a GPU in a backpack with keys.
+An **ESD wrist strap** connects you to ground through a resistor (typically 1 MΩ) so you drain slowly. Clip it to the **grounded mat** or another known earth point. **Unpainted chassis metal** is a valid clip point only when that chassis is plugged into a grounded outlet and the power supply is switched off. A chassis sitting unplugged on a wooden table is not earth ground, and neither is painted metal or an orange prong you invented. The **ESD mat** grounds the tools and the board. **Antistatic bags** (shielding bags) store parts; a pink bubble bag is a weaker dissipative bag, not a license to throw a GPU in a backpack with keys.
 
 **Component handling**: edges, no pins, no gold fingers, no stacking bare boards. **Cable management** is safety too — a snag on a CPU lever is an expensive lesson. **Disconnect power**: unplug, then hold the case power button for several seconds to drain residual charge. Do not open a PSU or a CRT; both store lethal energy. Laptops: remove the battery if it is designed to come out; if not, disconnect the internal battery connector after the main plug.
 
@@ -573,10 +573,10 @@ Make the bench safe **before** the case screws come out. Strap on, mat down, bag
         type: "video",
         id: "C2-D4-O4-L1-see1",
         assetId: "esd-strap",
-        title: "SEE: strap on unpainted chassis metal",
-        caption: "Painted metal is not a ground.",
+        title: "SEE: strap to a real ground",
+        caption: "Painted metal is not a ground. An unplugged chassis is not earth.",
         transcript:
-          "An ESD wrist strap connects you to ground through a resistor. Clip it to unpainted chassis metal or a grounded mat. Painted metal is not a ground.",
+          "An ESD wrist strap connects you to ground through a resistor, typically 1 megohm. Clip it to a grounded mat, or to unpainted chassis metal only when the PC is plugged into a grounded outlet and switched off. An unplugged chassis on a wood bench is not earth ground. Painted metal is not a ground.",
       },
       {
         type: "table",
@@ -666,7 +666,7 @@ Make the bench safe **before** you open the case. That order is the whole object
     estimatedMinutes: 20,
     conceptIds: ["C2-D4-O5-MSDS", "C2-D4-O5-UPS", "C2-D4-O5-BROWNOUT", "C2-D4-O5-HUMIDITY"],
     prerequisites: ["C2-D4-O4-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -682,7 +682,7 @@ Make the bench safe **before** you open the case. That order is the whole object
         type: "reading",
         id: "C2-D4-O5-L1-r1",
         title: "SDS, disposal, dust, and climate",
-        markdown: `A **Safety Data Sheet (SDS)**, still called **MSDS** in older materials, is the manufacturer's document for a chemical: toner, isopropyl, battery electrolyte, freeze spray. It tells you hazards, PPE, first aid, and disposal. You do not invent a toner cleanup procedure when the SDS says do not use a household vacuum (fine particles, static, airborne toner).
+        markdown: `A **Safety Data Sheet (SDS)** is the manufacturer's document for a chemical: toner, isopropyl, battery electrolyte, freeze spray. Objective 4.5 still prints the older name **material safety data sheet (MSDS)**. The V4.0 acronym list prints **SDS** and does not print MSDS. They are the same document: hazards, PPE, first aid, and disposal. You do not invent a toner cleanup procedure when the SDS says do not use a household vacuum (fine particles, static, airborne toner).
 
 **Battery disposal** is recycling, not the municipal trash — lithium packs fire in trucks. **Toner** goes back through the vendor or a hazardous-waste stream. **Asset disposal** of electronics follows 2.9 (wipe/destroy) plus environmental rules; they are the same job on the last day of the procurement life cycle.
 
@@ -786,8 +786,8 @@ Place the UPS where it can breathe, replace batteries on the vendor's calendar (
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O6-COC", "C2-D4-O6-VOLATILITY", "C2-D4-O6-PII", "C2-D4-O6-EULA", "C2-D4-O6-AUP"],
     prerequisites: ["C2-D4-O5-L1"],
-    lastVerified: "2026-09-01",
-    sources: ["c2-obj-3.0", "cisa-phishing"],
+    lastVerified: "2026-11-30",
+    sources: ["c2-obj-3.0"],
     blocks: [
       {
         type: "callout",
@@ -907,7 +907,7 @@ Customer materials on a desk, a printer output tray, or an unlocked desktop are 
     estimatedMinutes: 20,
     conceptIds: ["C2-D4-O7-LISTEN", "C2-D4-O7-DIFFICULT"],
     prerequisites: ["C2-D4-O6-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -923,9 +923,9 @@ Customer materials on a desk, a printer output tray, or an unlocked desktop are 
         type: "reading",
         id: "C2-D4-O7-L1-r1",
         title: "Professional, not theatrical",
-        markdown: `**Professional communication** on A+ is operational: **attire** that matches the site (a warehouse is not a hoodie argument; a bank lobby is not a graphic tee argument), **punctuality**, **language** the customer can use, **listening**, **cultural sensitivity**, and **no distractions** (phone, side chat, talking over the user).
+        markdown: `**Professional communication** on A+ is operational. **Attire** matches the site: **formal** in a bank lobby, **business casual** on a typical office or warehouse visit — not a graphic tee in the lobby and not a tuxedo on the warehouse floor. Also on the list: **punctuality** (if you will be late, contact the customer), **language** the customer can use, **listening**, a **positive attitude** that still **projects confidence**, **cultural sensitivity** (including professional titles), and **no distractions** (phone, side chat, talking over the user).
 
-**Listening** is not silence while you type. It is letting the user finish, **restating** the problem ("so invoices from today will not print, and it started after the paper jam"), asking one useful clarifying question, and only then proposing a plan. Jargon is a tool for other technicians. "Your spooler service terminated unexpectedly" is a note. To the user: "The print queue crashed; I'm clearing it and I'll stay until a test label works."
+**Listening** is not silence while you type. It is letting the user finish, **restating** the problem ("so invoices from today will not print, and it started after the paper jam"), asking an **open-ended** question to narrow the scope, and only then proposing a plan. Do not **dismiss** the issue because the user is upset or vague. Jargon is a tool for other technicians. "Your spooler service terminated unexpectedly" is a note. To the user: "The print queue crashed; I'm clearing it and I'll stay until a test label works."
 
 **Set expectations** with a time you can keep: "I can be there in 40 minutes; if I need a part it will be tomorrow morning." Do not say "five minutes" when you mean "after this other P1." If you will miss the window, call before the window expires. That is punctuality.
 
@@ -997,7 +997,7 @@ If the customer is technically expert, do not play dumb and do not play alpha. M
     estimatedMinutes: 18,
     conceptIds: ["C2-D4-O7-CONFIDENTIAL", "C2-D4-O7-LISTEN"],
     prerequisites: ["C2-D4-O7-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -1092,7 +1092,7 @@ Document in the ticket, not in a private chat that vanishes. If the user was dif
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O8-PS1", "C2-D4-O8-BAT", "C2-D4-O8-PY", "C2-D4-O8-SCRIPTRISK"],
     prerequisites: ["C2-D4-O7-L2"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0", "ms-windows", "debian-ref"],
     blocks: [
       {
@@ -1117,7 +1117,7 @@ Document in the ticket, not in a private chat that vanishes. If the user was dif
 - **.js** — **JavaScript**. In browsers it is a web page; via Node or Windows Script Host it is a local program. Context matters.
 - **.py** — **Python**. Cross-platform automation, inventory, APIs. Requires an interpreter.
 
-**Use cases**: restart a service on a schedule, map drives, install a package, kick a backup, inventory hardware, patch, create users. That is the help-desk side. You read a script before you deploy it. You test it on one PC. You put it in change management if it touches more than your lab.
+**Use cases** on 4.8: basic automation, restarting machines, **remapping network drives**, installing applications, automated backups, gathering information, and initiating updates. That is the help-desk side. You read a script before you deploy it. You test it on one PC. You put it in change management if it touches more than your lab.
 
 This academy **does not execute learner-supplied code**. Not in the browser lab, not on a server. You will look at examples and predicted results. That is deliberate. A course that runs arbitrary \`.ps1\` from the internet is a malware dropper with a quiz at the end.
 
@@ -1149,7 +1149,7 @@ Read the extension, then the runtime, then the privileges. A \`.js\` in a browse
         markdown: `**Risks** CompTIA wants named:
 
 - **Malware**: email \`.js\` / \`.vbs\` / \`.ps1\` as "invoice." PowerShell encoded commands, living-off-the-land. Do not disable execution policy globally to "make the script work."
-- **Unexpected settings change / configuration drift**: a one-liner that sets a registry key on every PC, forever. Inventory first; target an OU; have a rollback.
+- **Inadvertently changing system settings** (configuration drift): a one-liner that sets a registry key on every PC, forever. Inventory first; target an OU; have a rollback.
 - **Crashes and resource exhaustion**: a loop that never yields, a query that pulls every event from every log, a recursive copy that fills C:. Test with a small set. Watch Task Manager / \`top\`.
 - **Unintended execution**: double-click, logon script, scheduled task left behind, \`curl | sh\` from a blog.
 
@@ -1221,7 +1221,7 @@ Read-only viewing, code review, and running as a least-privilege account in a sa
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O9-RDP", "C2-D4-O9-VNC", "C2-D4-O9-RMM", "C2-D4-O9-WINRM", "C2-D4-O9-SPICE"],
     prerequisites: ["C2-D4-O8-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0", "ms-windows"],
     blocks: [
       {
@@ -1251,7 +1251,7 @@ A **virtual private network (VPN)** is the encrypted tunnel *to* the network. Af
 
 **Remote monitoring and management (RMM)** is an **agent** on the fleet: patch, inventory, unattended remote, scripting, alerts. It is how MSPs work at scale. The security trade is: that agent is a privileged back door — protect the RMM console like a domain admin, MFA everything, and offboard techs.
 
-**Third-party screen share** (Quick Assist, commercial tools) is convenient for attended support, file transfer, and video. Require consent, logging, and a vendor your security team listed. Unattended access without MFA is how a stolen laptop becomes every customer's laptop.`,
+**Third-party tools** on 4.9 are four categories: **screen-sharing software**, **videoconferencing software**, **file-transfer software**, and **desktop-management software**. Microsoft Quick Assist is a first-party attended screen-share tool, not a third-party product. V4.0 does not list Microsoft Remote Assistance (MSRA). Attended help is screen share, videoconferencing, or an RMM session, with consent, logging, and a tool security has allowed. Unattended access without MFA is how a stolen laptop becomes every customer's laptop.`,
       },
       {
         type: "table",
@@ -1339,7 +1339,7 @@ If the user is on a hotel network, VPN first, then RDP. If the user cannot insta
     estimatedMinutes: 22,
     conceptIds: ["C2-D4-O10-AIPOLICY", "C2-D4-O10-PRIVATEAI"],
     prerequisites: ["C2-D4-O9-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0"],
     blocks: [
       {
@@ -1359,7 +1359,7 @@ If the user is on a hotel network, VPN first, then RDP. If the user cannot insta
 
 **Public tools** (consumer chat sites, unapproved extensions) are other companies' computers. Prompts may be retained, used to train, viewed by vendors' staff under their terms, or leaked in a breach. **Private / internal models** (enterprise tenants with a contract, no-training clauses, data residency, SSO) are still not magic — they are a better legal and technical box.
 
-**Data security / source / privacy**: do not paste **personally identifiable information (PII)**, health data, payment data, credentials, customer dumps, or unpublished source into a public model. Do not paste them into a private model either unless the policy says that classification is allowed. "The chatbot asked for the log" is not a classification decision.
+**Data security**, **data source**, and **data privacy** are the private-versus-public checks. Data source means both where the prompt's contents came from and where the model's facts came from — open the cited page. Do not paste **personally identifiable information (PII)**, health data, payment data, credentials, customer dumps, or unpublished source into a public model. Do not paste them into a private model either unless the policy says that classification is allowed. "The chatbot asked for the log" is not a classification decision.
 
 **Plagiarism** at work looks like shipping AI text as your RCA without checking facts, or dropping AI-generated code into production as if a human reviewed it. The policy will say you remain the author of record.
 
@@ -1384,7 +1384,7 @@ Treat every prompt as a data-classification decision. If you would not put the t
         type: "reading",
         id: "C2-D4-O10-L1-r2",
         title: "The five scenarios you will be asked to judge",
-        markdown: `Memorize the shape of these five, because the exam will dress them in new stories:
+        markdown: `These five patterns are practice for the 4.10 bullets. CompTIA does not publish them as a numbered exam list:
 
 1. **Employee pastes customer PII into a public model** — never appropriate. Stop, report per privacy policy, treat as a possible incident (4.6).
 2. **Technician receives an AI-generated command that would delete or destroy** — do not run it. Read it. Compare to vendor docs. Run a safe equivalent in a lab. Treat \`rm -rf\`, \`Remove-Item -Recurse\`, \`diskpart clean\`, and \`mkfs\` as hostile until proven.
@@ -1430,7 +1430,7 @@ Treat every prompt as a data-classification decision. If you would not put the t
     estimatedMinutes: 20,
     conceptIds: ["C2-D4-O10-HALLUCINATION", "C2-D4-O10-AIPOLICY"],
     prerequisites: ["C2-D4-O10-L1"],
-    lastVerified: "2026-09-01",
+    lastVerified: "2026-11-30",
     sources: ["c2-obj-3.0", "ms-windows"],
     blocks: [
       {
