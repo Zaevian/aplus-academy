@@ -23,7 +23,7 @@ Recorded 2026-11-30 from Zae:
 
 - **Shipped:** `docs/academy/audit.md`, `architecture.md`, `electrical-curriculum-map.md`, `roadmap.md`. Then, in the same pull request, the roadmap was rewritten so every phase has objectives, required features, curriculum modules, implementation tasks, testing requirements, educational accuracy checks, acceptance criteria, and dependencies. Rank names were set to the list above. `coverage.json` lists 14 levels, 83 modules, 213 lessons, and 22 labs, all `planned`.
 - **Pull request:** https://github.com/Zaevian/aplus-academy/pull/32
-- **Commit:** filled in when this documentation update is committed. The first plan commit on the branch was `4deb7b0`.
+- **Commits on the branch:** `4deb7b0`, then `7c1f394`. The squash-merge commit on `master` is recorded after merge.
 - **Baseline:** at `343a490`, `pnpm test` passed 161 tests in 23 files. CI on the first plan commit was green. Playwright was not run. No application code changed.
 - **Next:** merge this pull request, then Phase 1 (platform restructure) on a new branch. Do not start Electrical lessons in Phase 1.
 - **Open issues:**
