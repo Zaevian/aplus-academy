@@ -407,4 +407,32 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "radian per second, second",
     lessonId: "EL-L13-M01-L03",
   },
+  {
+    id: "present-worth",
+    expression: "P = F / (1 + i)^n",
+    symbols: "F future amount, i teaching rate per period, n periods",
+    units: "same currency as F",
+    lessonId: "EL-L14-M02-L01",
+  },
+  {
+    id: "annual-worth",
+    expression: "AW = P · i(1+i)^n / ((1+i)^n − 1)",
+    symbols: "P present cost, equal lives are not required",
+    units: "currency per period",
+    lessonId: "EL-L14-M02-L02",
+  },
+  {
+    id: "city-energy",
+    expression: "E = N · e",
+    symbols: "N population, e kWh per person per day",
+    units: "kilowatt-hour per day",
+    lessonId: "EL-L14-M05-L01",
+  },
+  {
+    id: "city-peak",
+    expression: "Ppeak = (E / 24) / L",
+    symbols: "L load factor, average over peak. Not a substation recommendation",
+    units: "kilowatt",
+    lessonId: "EL-L14-M05-L01",
+  },
 ];

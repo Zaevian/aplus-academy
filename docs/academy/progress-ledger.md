@@ -8,7 +8,7 @@ Statuses in `coverage.json`: `planned`, `authored`, `reviewed`, `live`. A topic 
 
 Recorded 2026-11-30 from Zae:
 
-1. Redirects start as 307. Switch to 308 in a later pull request, after production has been verified.
+1. Redirects start as 307. Switch to 308 in a later pull request, after production has been verified. Phase 15 makes that switch.
 2. The Electrical card is visible and marked "In development" until Level 1 is real. Then it links through.
 3. Internal achievement ranks, in order: Electrical Novice, Electrical Fundamentals Student, Electronics Technician, Electrical Systems Technician, Power Systems Specialist, Electrical Engineering Student, Advanced Engineering Learner, Power Systems Engineering Specialist, Senior Engineering Knowledge, Electrical Systems Mastery. The UI must say they are internal achievement ranks, not titles or licenses.
 4. Level 13 stays.
@@ -154,6 +154,12 @@ Recorded 2026-11-30 from Zae:
 - **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` names Level 13 and Senior Engineering Knowledge. `/electrical/lessons/sampling-nyquist` returns 200 and names 4000 Hz. `/electrical/lessons/generalist-capstone` returns 200. `/electrical/lessons/present-worth` returns 404. `/electrical/labs/fault` still returns 200. The formula page lists the Nyquist relation. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson URL returns 307. `POST /api/tts` with a JSON null body returns 400.
 - **Next:** Phase 15, the city sandbox, Rank 10, flashcards, and the remaining certification-prep items.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 10 stays locked. The sandbox does not exist yet.
+
+### 2026-11-30 — Phase 15 judgment, sandbox, and permanent redirects
+
+- **Shipped in this branch, pending merge and production check:** All 10 Level 14 lessons, lab `EL-LAB-CITY`, flashcards over every published retrieval seed, and original CETa, FE, and PE prep items alongside the existing PVA and ESIP items. The default city of 200,000 people at 10 kWh per person per day and load factor 0.5 uses 2,000,000 kWh/day and peaks near 166,667 kW. The sandbox does not recommend a substation. Rank 10, Electrical Systems Mastery, requires the city-plan lesson, the written defense, and the city lab. The sandbox number alone does not award it, and prep does not gate it. The rank is not a PE and not a senior job title. Old A+ URLs now redirect with HTTP 308. Coverage for Level 14 is `reviewed`. No curriculum row remains `planned`.
+- **Next:** merge on green CI, verify `/electrical/labs/city`, `/electrical/flashcards`, `/electrical/prep`, and `/electrical/lessons/city-defense`, confirm an old A+ URL returns 308, confirm A+ still renders, then mark these topics live.
+- **Open issues:** Cloud sync is still absent. Rank 10 is not yet recorded on production until this slice is live.
 
 ## How to resume
 

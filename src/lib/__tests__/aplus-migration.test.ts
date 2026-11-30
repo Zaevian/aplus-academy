@@ -79,14 +79,14 @@ describe("A+ href migration", () => {
 });
 
 describe("redirect map", () => {
-  it("publishes every rule as a temporary redirect", async () => {
+  it("publishes every rule as a permanent redirect", async () => {
     const live = (await nextConfig.redirects?.()) ?? [];
     expect(live).toHaveLength(APLUS_REDIRECTS.length);
     for (const rule of APLUS_REDIRECTS) {
       expect(live).toContainEqual({
         source: rule.source,
         destination: rule.destination,
-        permanent: false,
+        permanent: true,
       });
     }
     const sources = live.map((rule) => rule.source);

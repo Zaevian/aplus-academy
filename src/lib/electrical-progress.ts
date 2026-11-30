@@ -22,6 +22,9 @@ export const ELECTRICAL_GENERALIST_CAPSTONE = "EL-L13-M09-L01";
 export const ELECTRICAL_FEEDER_LAB = "EL-LAB-FEEDER";
 export const ELECTRICAL_VEHICLE_LAB = "EL-LAB-EV";
 export const ELECTRICAL_FAULT_LAB = "EL-LAB-FAULT";
+export const ELECTRICAL_CITY_PLAN = "EL-L14-M05-L01";
+export const ELECTRICAL_CITY_DEFENSE = "EL-L14-M05-L02";
+export const ELECTRICAL_CITY_LAB = "EL-LAB-CITY";
 
 export function initialElectricalProgress(): ProgressSnapshot {
   const fresh = initialProgress();
@@ -186,5 +189,20 @@ export function electricalSeniorEngineering(
     labs.includes(ELECTRICAL_FEEDER_LAB) &&
     labs.includes(ELECTRICAL_VEHICLE_LAB) &&
     labs.includes(ELECTRICAL_FAULT_LAB)
+  );
+}
+
+/**
+ * Rank 10. The city-plan lesson, the written defense, and the city lab.
+ * The prep center is not an input. The sandbox number alone is not enough.
+ */
+export function electricalSystemsMastery(
+  lessons: readonly string[],
+  labs: readonly string[],
+): boolean {
+  return (
+    lessons.includes(ELECTRICAL_CITY_PLAN) &&
+    lessons.includes(ELECTRICAL_CITY_DEFENSE) &&
+    labs.includes(ELECTRICAL_CITY_LAB)
   );
 }
