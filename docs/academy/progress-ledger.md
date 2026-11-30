@@ -64,6 +64,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 5, AC circuits: `EL-L02-M04` through `EL-L02-M06`, labs `EL-LAB-PHASOR` and `EL-LAB-RLC`, Rank 2 only after the Level 2 capstone. Gate the first AC lesson on `EL-L03-M03-L02`.
 - **Open issues:** 308 redirects still wait. Rank 2 stays locked until that capstone is published. Cloud sync is still absent.
 
+### 2026-11-30 — Phase 5 AC circuits
+
+- **Shipped in this branch, pending merge and production check:** `EL-L02-M04` through `EL-L02-M06`, eight lessons, labs `EL-LAB-PHASOR` and `EL-LAB-RLC`. The first AC lesson requires `EL-L02-M03-L04` and `EL-L03-M03-L02`. Rank 2, Electrical Fundamentals Student, is recorded only after a clean pass of `EL-L02-M06-L01`. RMS is in the formula library and the unit tools. Per-unit is not. Coverage for these topics is `reviewed` until production is checked.
+- **Next:** merge on green CI, verify `/electrical/labs/phasor` and `/electrical/labs/rlc`, confirm A+ is unchanged, then Phase 6 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+
 ## How to resume
 
 1. Read the newest log entry.

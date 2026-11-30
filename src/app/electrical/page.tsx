@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ELECTRICAL_LABS, ELECTRICAL_LESSONS, electricalLessonHref } from "@/content/electrical";
 import { useAcademy } from "@/components/academy-provider";
-import { electricalNovice, electricalTechnician, lessonUnlocked } from "@/lib/electrical-progress";
+import { electricalFundamentals, electricalNovice, electricalTechnician, lessonUnlocked } from "@/lib/electrical-progress";
 
 export default function ElectricalHome() {
   const { electricalProgress } = useAcademy();
@@ -14,12 +14,12 @@ export default function ElectricalHome() {
       <header className="space-y-2">
         <h1 className="text-2xl font-semibold">Electrical Academy</h1>
         <p className="text-sm leading-6 text-muted-foreground">
-          Level 1 is electricity basics. The DC slice of Level 2 adds Kirchhoff&apos;s laws,
-          equivalents, and first-order transients. Level 3 adds the algebra on-ramp, vectors,
-          complex numbers, the RC derivative, fields, and a first look at samples. The algebra
-          on-ramp opens from the resistance lesson without Level 2. AC lessons are not published,
-          and Rank 2 is not awarded. {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length}{" "}
-          labs are published.
+          Level 1 is electricity basics. Level 2 now includes the DC slice and AC steady state,
+          resonance, and the Level 2 capstone. Level 3 adds the algebra on-ramp, vectors, complex
+          numbers, the RC derivative, fields, and a first look at samples. The algebra on-ramp
+          opens from the resistance lesson without Level 2. The first AC lesson stays locked until
+          complex multiplication is complete. {ELECTRICAL_LESSONS.length} lessons and{" "}
+          {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
           <p className="rounded-md border p-3 text-sm">
@@ -31,6 +31,16 @@ export default function ElectricalHome() {
             Electrical Novice. That rank is not a job title, license, or certification.
           </p>
         )}
+        {electricalFundamentals(done) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Electrical Fundamentals Student. Not a job title, license, or certification.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            The Level 2 capstone, passed without a hinted attempt, records the internal rank
+            Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
         {electricalTechnician(done) ? (
           <p className="rounded-md border p-3 text-sm">
             Internal achievement rank: Electronics Technician. Not a job title, license, or certification.
@@ -38,7 +48,7 @@ export default function ElectricalHome() {
         ) : (
           <p className="text-sm text-muted-foreground">
             The Level 3 capstone, passed without a hinted attempt, records the internal rank
-            Electronics Technician. Rank 2 stays locked until the unpublished Level 2 capstone.
+            Electronics Technician. That rank is not a job title, license, or certification.
           </p>
         )}
       </header>
@@ -82,8 +92,7 @@ export default function ElectricalHome() {
           ))}
         </ul>
         <p className="text-sm leading-6 text-muted-foreground">
-          The formula library lists only relations whose lessons are published. RMS and per-unit
-          tools are not published.
+          The formula library lists only relations whose lessons are published. Per-unit is not published.
         </p>
       </section>
     </main>

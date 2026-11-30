@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { sineRmsFromPeak } from "@/lib/electrical/ac";
 import { energyJoules, powerFromVoltageAndCurrent } from "@/lib/electrical/circuits";
 import { sampleMean, sampleSpread, slope, toSi, type Prefix } from "@/lib/electrical/math";
 import { Button } from "@/components/ui/button";
@@ -18,6 +19,7 @@ export function UnitTools() {
   const [x2, setX2] = useState("2");
   const [y2, setY2] = useState("10");
   const [readings, setReadings] = useState("9.8, 10, 10.2");
+  const [peak, setPeak] = useState("10");
   const [note, setNote] = useState("Results come from the same functions as the lessons.");
 
   function show(label: string, value: number) {
@@ -98,8 +100,24 @@ export function UnitTools() {
         <input className="min-h-11 w-full rounded-md border px-3" aria-label="Readings" value={readings} onChange={(event) => setReadings(event.target.value)} />
         <Button type="submit">Summarize</Button>
       </form>
+      <form
+        className="space-y-3 rounded-lg border p-3"
+        onSubmit={(event) => {
+          event.preventDefault();
+          try {
+            show("Sine RMS", sineRmsFromPeak(Number(peak)));
+          } catch (error) {
+            setNote(error instanceof Error ? error.message : "The RMS value could not be computed.");
+          }
+        }}
+      >
+        <h2 className="font-semibold">Sine RMS</h2>
+        <p className="text-muted-foreground">Peak of a sine, in the same unit you want back. RMS is peak / √2, not the peak itself.</p>
+        <input className="min-h-11 w-full rounded-md border px-3" aria-label="Sine peak" value={peak} onChange={(event) => setPeak(event.target.value)} />
+        <Button type="submit">Convert peak to RMS</Button>
+      </form>
       <p className="text-muted-foreground">
-        RMS and per-unit tools are not on this page. The lessons that derive them are not published.
+        Per-unit is not on this page. The lesson that derives it is not published.
       </p>
     </div>
   );

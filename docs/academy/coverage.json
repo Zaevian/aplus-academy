@@ -31,7 +31,7 @@
       "id": "EL-L02",
       "kind": "level",
       "title": "Circuits",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L03",
@@ -175,7 +175,7 @@
       "title": "AC steady state",
       "level": "EL-L02",
       "prerequisitesNote": "`EL-L02-M03-L04` and `EL-L03-M03-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M05",
@@ -183,7 +183,7 @@
       "title": "Resonance and first filters",
       "level": "EL-L02",
       "prerequisitesNote": "`EL-L02-M04-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M06",
@@ -191,7 +191,7 @@
       "title": "Capstone",
       "level": "EL-L02",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L03-M01",
@@ -983,7 +983,7 @@
       "title": "Sine, RMS, frequency, phase",
       "module": "EL-L02-M04",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M04-L02",
@@ -991,7 +991,7 @@
       "title": "Impedance",
       "module": "EL-L02-M04",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M04-L03",
@@ -999,7 +999,7 @@
       "title": "Phasors",
       "module": "EL-L02-M04",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M04-L04",
@@ -1007,7 +1007,7 @@
       "title": "AC power: real, reactive, apparent, power factor",
       "module": "EL-L02-M04",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M05-L01",
@@ -1015,7 +1015,7 @@
       "title": "Series resonance",
       "module": "EL-L02-M05",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M05-L02",
@@ -1023,7 +1023,7 @@
       "title": "Parallel resonance and Q",
       "module": "EL-L02-M05",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M05-L03",
@@ -1031,7 +1031,7 @@
       "title": "First-order filters as a circuit, not as a signal-processing course",
       "module": "EL-L02-M05",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M06-L01",
@@ -1039,7 +1039,7 @@
       "title": "Reduce, solve, and check a mixed DC-or-AC network, and say which model you refused to use",
       "module": "EL-L02-M06",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L03-M01-L01",
@@ -2527,7 +2527,7 @@
       "title": "EL-LAB-PHASOR",
       "serves": "2",
       "model": "Impedance of R, L, and C at one frequency; current magnitude and angle.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-RLC",
@@ -2535,7 +2535,7 @@
       "title": "EL-LAB-RLC",
       "serves": "2",
       "model": "Series resonance \u03c90 = 1/sqrt(LC) and the current at two off-tune frequencies.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-METER",
