@@ -25,6 +25,7 @@ import { CITY_DEFAULTS, cityModel } from "@/lib/electrical/city";
 import { stateOfCharge } from "@/lib/electrical/storage";
 import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
+import { SECOND } from "@/lib/electrical/second-cases";
 import { Button } from "@/components/ui/button";
 
 function Field({
@@ -49,12 +50,26 @@ function Field({
   );
 }
 
+function CaseSwitch({ alt, onChange }: { alt: boolean; onChange: (value: boolean) => void }) {
+  return (
+    <div className="flex flex-wrap gap-2" role="group" aria-label="Lab case">
+      <button type="button" className="min-h-11 rounded-md border px-3" aria-pressed={!alt} onClick={() => onChange(false)}>
+        First case
+      </button>
+      <button type="button" className="min-h-11 rounded-md border px-3" aria-pressed={alt} onClick={() => onChange(true)}>
+        Second case
+      </button>
+    </div>
+  );
+}
+
 export function OhmLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [voltage, setVoltage] = useState("");
   const [power, setPower] = useState("");
   const [message, setMessage] = useState("2 A through 5 Ω. Enter the voltage and the power.");
-  const expectedV = ohmsVoltage(2, 5);
-  const expectedP = powerFromCurrentAndResistance(2, 5);
+  const expectedV = ohmsVoltage(alt ? SECOND.ohm.amps : 2, alt ? SECOND.ohm.ohms : 5);
+  const expectedP = powerFromCurrentAndResistance(alt ? SECOND.ohm.amps : 2, alt ? SECOND.ohm.ohms : 5);
   return (
     <form
       className="space-y-3"
@@ -71,6 +86,7 @@ export function OhmLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setVoltage(""); setPower(""); setMessage(next ? SECOND.ohm.prompt : "2 A through 5 Ω. Enter the voltage and the power."); }} />
       <Field label="Voltage in volts" value={voltage} onChange={setVoltage} />
       <Field label="Power in watts" value={power} onChange={setPower} />
       <Button type="submit">Check</Button>
@@ -79,13 +95,15 @@ export function OhmLab({ labId }: { labId: string }) {
 }
 
 export function SeriesParallelLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [series, setSeries] = useState("");
   const [bottom, setBottom] = useState("");
-  const [message, setMessage] = useState(
-    "Add 2 Ω and 4 Ω. Then put that pair across 12 V as top 2 Ω and bottom 4 Ω, and enter the bottom voltage.",
-  );
-  const expectedR = seriesResistance([2, 4]);
-  const expectedV = voltageDivider(12, 2, 4).acrossBottomV;
+  const first = "Add 2 Ω and 4 Ω. Then put that pair across 12 V as top 2 Ω and bottom 4 Ω, and enter the bottom voltage.";
+  const [message, setMessage] = useState(first);
+  const pair = alt ? SECOND.series.resistors : ([2, 4] as const);
+  const source = alt ? SECOND.series.source : 12;
+  const expectedR = seriesResistance([...pair]);
+  const expectedV = voltageDivider(source, pair[0], pair[1]).acrossBottomV;
   return (
     <form
       className="space-y-3"
@@ -102,6 +120,7 @@ export function SeriesParallelLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setSeries(""); setBottom(""); setMessage(next ? SECOND.series.prompt : first); }} />
       <Field label="Series total in ohms" value={series} onChange={setSeries} />
       <Field label="Bottom voltage in volts" value={bottom} onChange={setBottom} />
       <Button type="submit">Check</Button>
@@ -110,12 +129,12 @@ export function SeriesParallelLab({ labId }: { labId: string }) {
 }
 
 export function TheveninLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [vth, setVth] = useState("");
   const [rth, setRth] = useState("");
-  const [message, setMessage] = useState(
-    "12 V, 6 Ω in series with the source, 3 Ω from the output node to ground. Load removed. Enter Vth and Rth.",
-  );
-  const expected = theveninDivider(12, 6, 3);
+  const first = "12 V, 6 Ω in series with the source, 3 Ω from the output node to ground. Load removed. Enter Vth and Rth.";
+  const [message, setMessage] = useState(first);
+  const expected = theveninDivider(alt ? SECOND.thevenin.source : 12, alt ? SECOND.thevenin.series : 6, alt ? SECOND.thevenin.shunt : 3);
   return (
     <form
       className="space-y-3"
@@ -133,6 +152,7 @@ export function TheveninLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setVth(""); setRth(""); setMessage(next ? SECOND.thevenin.prompt : first); }} />
       <Field label="Vth in volts" value={vth} onChange={setVth} />
       <Field label="Rth in ohms" value={rth} onChange={setRth} />
       <Button type="submit">Check</Button>
@@ -455,13 +475,13 @@ export function MotorLab({ labId }: { labId: string }) {
 }
 
 export function LineLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [magnitude, setMagnitude] = useState("");
-  const [message, setMessage] = useState(
-    "Receiving voltage 100 V, 10 A at 0.8 lag, R = 0.5 Ω, X = 0.5 Ω. Enter the sending-end magnitude. Use the exact series model, not the 7 V approximation.",
-  );
+  const first = "Receiving voltage 100 V, 10 A at 0.8 lag, R = 0.5 Ω, X = 0.5 Ω. Enter the sending-end magnitude. Use the exact series model, not the 7 V approximation.";
+  const [message, setMessage] = useState(first);
   const expected = shortLineDrop({
     receivingV: 100,
-    currentA: 10,
+    currentA: alt ? SECOND.line.current : 10,
     resistanceOhm: 0.5,
     reactanceOhm: 0.5,
     lagRad: Math.acos(0.8),
@@ -480,6 +500,7 @@ export function LineLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setMagnitude(""); setMessage(next ? SECOND.line.prompt : first); }} />
       <Field label="Sending magnitude in volts" value={magnitude} onChange={setMagnitude} />
       <Button type="submit">Check</Button>
     </form>
@@ -595,12 +616,13 @@ export function PvLab({ labId }: { labId: string }) {
 }
 
 export function FeederLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [current, setCurrent] = useState("");
   const [drop, setDrop] = useState("");
-  const [message, setMessage] = useState(
-    "2400 W at 240 V through 0.2 Ω. Enter the resistive current and the drop. This is not a code verdict and it does not build a feeder.",
-  );
-  const expectedI = resistiveCurrent(2400, 240);
+  const first = "2400 W at 240 V through 0.2 Ω. Enter the resistive current and the drop. This is not a code verdict and it does not build a feeder.";
+  const [message, setMessage] = useState(first);
+  const watts = alt ? SECOND.feeder.watts : 2400;
+  const expectedI = resistiveCurrent(watts, 240);
   const expectedV = resistiveDrop(expectedI, 0.2);
   return (
     <form
@@ -617,6 +639,7 @@ export function FeederLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setCurrent(""); setDrop(""); setMessage(next ? SECOND.feeder.prompt : first); }} />
       <Field label="Current in amperes" value={current} onChange={setCurrent} />
       <Field label="Drop in volts" value={drop} onChange={setDrop} />
       <Button type="submit">Check</Button>
@@ -625,15 +648,18 @@ export function FeederLab({ labId }: { labId: string }) {
 }
 
 export function EvLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [energy, setEnergy] = useState("");
   const [hours, setHours] = useState("");
   const [current, setCurrent] = useState("");
-  const [message, setMessage] = useState(
-    "20 kW for 1.5 hours, then a 10 kW charger, on a 240 V feeder at unity power factor. Enter energy in kWh, charge time in hours, and feeder current in amperes. This lab does not connect a vehicle.",
-  );
-  const expectedKwh = tripEnergyWh(20000, 1.5) / 1000;
-  const expectedHours = chargeHours(tripEnergyWh(20000, 1.5), 10000);
-  const expectedCurrent = chargerFeederCurrent(10000, 240, 1);
+  const first = "20 kW for 1.5 hours, then a 10 kW charger, on a 240 V feeder at unity power factor. Enter energy in kWh, charge time in hours, and feeder current in amperes. This lab does not connect a vehicle.";
+  const [message, setMessage] = useState(first);
+  const trip = alt ? SECOND.ev.tripW : 20000;
+  const duration = alt ? SECOND.ev.hours : 1.5;
+  const charger = alt ? SECOND.ev.chargerW : 10000;
+  const expectedKwh = tripEnergyWh(trip, duration) / 1000;
+  const expectedHours = chargeHours(tripEnergyWh(trip, duration), charger);
+  const expectedCurrent = chargerFeederCurrent(charger, 240, 1);
   return (
     <form
       className="space-y-3"
@@ -652,6 +678,7 @@ export function EvLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setEnergy(""); setHours(""); setCurrent(""); setMessage(next ? SECOND.ev.prompt : first); }} />
       <Field label="Trip energy in kilowatt-hours" value={energy} onChange={setEnergy} />
       <Field label="Charge time in hours" value={hours} onChange={setHours} />
       <Field label="Feeder current in amperes" value={current} onChange={setCurrent} />
@@ -661,12 +688,12 @@ export function EvLab({ labId }: { labId: string }) {
 }
 
 export function FaultLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [pu, setPu] = useState("");
   const [kiloamperes, setKiloamperes] = useState("");
-  const [message, setMessage] = useState(
-    "1.0 pu voltage, 0.2 pu impedance, 100 MVA, 13.8 kV line-to-line. Enter the per-unit current and the kiloamperes. Bolted fault, infinite bus. This lab does not apply a fault.",
-  );
-  const expectedPu = boltedFaultPu(1, 0.2);
+  const first = "1.0 pu voltage, 0.2 pu impedance, 100 MVA, 13.8 kV line-to-line. Enter the per-unit current and the kiloamperes. Bolted fault, infinite bus. This lab does not apply a fault.";
+  const [message, setMessage] = useState(first);
+  const expectedPu = boltedFaultPu(1, alt ? SECOND.fault.z : 0.2);
   const expectedKa = faultAmperes(expectedPu, threePhaseCurrentBase(100e6, 13800)) / 1000;
   return (
     <form
@@ -683,6 +710,7 @@ export function FaultLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setPu(""); setKiloamperes(""); setMessage(next ? SECOND.fault.prompt : first); }} />
       <Field label="Fault current in per-unit" value={pu} onChange={setPu} />
       <Field label="Fault current in kiloamperes" value={kiloamperes} onChange={setKiloamperes} />
       <Button type="submit">Check</Button>
@@ -691,12 +719,12 @@ export function FaultLab({ labId }: { labId: string }) {
 }
 
 export function CityLab({ labId }: { labId: string }) {
+  const [alt, setAlt] = useState(false);
   const [energy, setEnergy] = useState("");
   const [peak, setPeak] = useState("");
-  const city = cityModel(CITY_DEFAULTS);
-  const [message, setMessage] = useState(
-    "Defaults: 200,000 people, 10 kWh per person per day, load factor 0.5, unity power factor, 13.8 kV, 0.05 Ω. Enter daily energy in kWh and peak power in kW. This model does not recommend a substation.",
-  );
+  const city = cityModel(alt ? { ...CITY_DEFAULTS, population: SECOND.cityPopulation } : CITY_DEFAULTS);
+  const first = "Defaults: 200,000 people, 10 kWh per person per day, load factor 0.5, unity power factor, 13.8 kV, 0.05 Ω. Enter daily energy in kWh and peak power in kW. This model does not recommend a substation.";
+  const [message, setMessage] = useState(first);
   return (
     <form
       className="space-y-3"
@@ -714,6 +742,7 @@ export function CityLab({ labId }: { labId: string }) {
       }}
     >
       <p className="text-sm">{message}</p>
+      <CaseSwitch alt={alt} onChange={(next) => { setAlt(next); setEnergy(""); setPeak(""); setMessage(next ? SECOND.cityPrompt : first); }} />
       <Field label="Daily energy in kilowatt-hours" value={energy} onChange={setEnergy} />
       <Field label="Peak power in kilowatts" value={peak} onChange={setPeak} />
       <Button type="submit">Check</Button>

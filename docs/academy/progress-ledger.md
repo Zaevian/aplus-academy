@@ -200,6 +200,12 @@ Recorded 2026-11-30 from Zae:
 - **Shipped:** Lesson checks, retrieval, the competency exam, and the prep list share `displayedChoices`. It shuffles with `saltFromId`, the same salt A+ practice and the mock exam use. Stored keys stay `a`. The key is strictly the longest choice on 870 of 2130 questions (40.8%), so no distractor text was lengthened.
 - **Pull request:** https://github.com/Zaevian/aplus-academy/pull/67
 - **Next:** Production check that the exam's first option is not always the keyed text.
+- **Production:** the merge commit's Vercel build was refused: "Deployment rate limited — retry in 24 hours." Production `/electrical/exam` still lists stored order, so the Level 1 key is the first option.
+
+### 2026-11-30 — Capstone depth and the short-line magnitude
+
+- **Shipped in this branch, not yet a production build:** Each level capstone gains a second worked example, one more conceptual question, and two more graded questions. Ohm, series-parallel, Thévenin, line, feeder, vehicle, fault, and city labs gain a second case on the same functions. The short-line magnitude of 107 + j1 V is about 107.005 V, not 106.96 V. Coverage ids are unchanged.
+- **Next:** Open the pull request only after Vercel accepts a production build, so the exam shuffle can be verified before this depth is merged.
 
 ## How to resume
 

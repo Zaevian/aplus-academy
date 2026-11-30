@@ -22,8 +22,9 @@ import { EL_LEVEL12_LABS, EL_LEVEL12_LESSONS, EL_LEVEL12_QUESTIONS } from "./lev
 import { EL_LEVEL13_LESSONS, EL_LEVEL13_QUESTIONS } from "./level13";
 import { EL_LEVEL14_LABS, EL_LEVEL14_LESSONS, EL_LEVEL14_QUESTIONS } from "./level14";
 import type { ElLab, ElLesson, ElQuestion } from "./model";
+import { applyDepth } from "./depth";
 
-export const ELECTRICAL_LESSONS: ElLesson[] = [
+const LESSONS: ElLesson[] = [
   ...EL_LEVEL1_LESSONS,
   ...EL_LEVEL1_REST_LESSONS,
   ...EL_LEVEL1_TAIL_LESSONS,
@@ -44,7 +45,7 @@ export const ELECTRICAL_LESSONS: ElLesson[] = [
   ...EL_LEVEL14_LESSONS,
 ];
 
-export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
+const QUESTIONS: ElQuestion[] = [
   ...EL_LEVEL1_QUESTIONS,
   ...EL_LEVEL1_REST_QUESTIONS,
   ...EL_LEVEL1_TAIL_QUESTIONS,
@@ -64,6 +65,10 @@ export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
   ...EL_LEVEL13_QUESTIONS,
   ...EL_LEVEL14_QUESTIONS,
 ];
+
+const depth = applyDepth(LESSONS, QUESTIONS);
+export const ELECTRICAL_LESSONS: ElLesson[] = depth.lessons;
+export const ELECTRICAL_QUESTIONS: ElQuestion[] = depth.questions;
 
 export const ELECTRICAL_LABS: ElLab[] = [
   ...EL_LABS,
