@@ -198,6 +198,7 @@ Recorded 2026-11-30 from Zae:
 ### 2026-11-30 — Electrical choice display
 
 - **Shipped:** Lesson checks, retrieval, the competency exam, and the prep list share `displayedChoices`. It shuffles with `saltFromId`, the same salt A+ practice and the mock exam use. Stored keys stay `a`. The key is strictly the longest choice on 870 of 2130 questions (40.8%), so no distractor text was lengthened.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/67
 - **Next:** Production check that the exam's first option is not always the keyed text.
 
 ## How to resume

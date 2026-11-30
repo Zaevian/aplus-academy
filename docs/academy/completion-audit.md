@@ -45,6 +45,7 @@ Checked on 2026-11-30 against production https://aplus-academy-gules.vercel.app 
 | Light, dark, and system controls on Electrical | https://github.com/Zaevian/aplus-academy/pull/64 | `2b4a860e11486fc23f0c78e24c515c52cd9e66f2` |
 | Electrical review queue and per-level competency exam | https://github.com/Zaevian/aplus-academy/pull/65 | `a171585afe7fc4b02d90e2003a1c63c96ada1feb` |
 | This audit | https://github.com/Zaevian/aplus-academy/pull/66 | docs only; coverage rows stay `live` |
+| Shared `saltFromId` shuffle for Electrical lesson, exam, and prep | https://github.com/Zaevian/aplus-academy/pull/67 | display only; stored keys and correct text stay the same |
 
 ## Left unfinished on purpose
 
