@@ -97,7 +97,7 @@
       "id": "EL-L13",
       "kind": "level",
       "title": "Advanced electrical engineering",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L14",
@@ -663,7 +663,7 @@
       "title": "Signals and linear systems",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L03-M07-L01` and `EL-L02-M06-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M02",
@@ -671,7 +671,7 @@
       "title": "Signal processing",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L13-M01-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M03",
@@ -679,7 +679,7 @@
       "title": "Electromagnetics",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L03-M05-L02` and `EL-L03-M02-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M04",
@@ -687,7 +687,7 @@
       "title": "Analog electronics",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L09-M01-L01` and `EL-L02-M02-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M05",
@@ -695,7 +695,7 @@
       "title": "Digital systems",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L03-M01-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M06",
@@ -703,7 +703,7 @@
       "title": "Control",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L13-M01-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M07",
@@ -711,7 +711,7 @@
       "title": "Communications",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L13-M02-L01` and `EL-L13-M03-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M08",
@@ -719,7 +719,7 @@
       "title": "Materials, computers, and software",
       "level": "EL-L13",
       "prerequisitesNote": "`EL-L13-M04-L01` and `EL-L13-M05-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M09",
@@ -727,7 +727,7 @@
       "title": "Capstone",
       "level": "EL-L13",
       "prerequisitesNote": "last lesson of M01\u2013M08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L14-M01",
@@ -2215,7 +2215,7 @@
       "title": "Impulse, step, and convolution as an idea",
       "module": "EL-L13-M01",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M01-L02",
@@ -2223,7 +2223,7 @@
       "title": "Laplace transforms and transfer functions",
       "module": "EL-L13-M01",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M01-L03",
@@ -2231,7 +2231,7 @@
       "title": "Frequency response and resonance already seen in Level 2, now as a system",
       "module": "EL-L13-M01",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M02-L01",
@@ -2239,7 +2239,7 @@
       "title": "Sampling and the Nyquist rate",
       "module": "EL-L13-M02",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M02-L02",
@@ -2247,7 +2247,7 @@
       "title": "Alias",
       "module": "EL-L13-M02",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M02-L03",
@@ -2255,7 +2255,7 @@
       "title": "A first digital filter as a difference equation",
       "module": "EL-L13-M02",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M03-L01",
@@ -2263,7 +2263,7 @@
       "title": "Electrostatics and capacitance revisited with fields",
       "module": "EL-L13-M03",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M03-L02",
@@ -2271,7 +2271,7 @@
       "title": "Magnetostatics and inductance",
       "module": "EL-L13-M03",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M03-L03",
@@ -2279,7 +2279,7 @@
       "title": "A wave on a line, and how this differs from the power-line model in Level 7",
       "module": "EL-L13-M03",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M04-L01",
@@ -2287,7 +2287,7 @@
       "title": "Diode and transistor biasing",
       "module": "EL-L13-M04",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M04-L02",
@@ -2295,7 +2295,7 @@
       "title": "A single-stage amplifier and its gain",
       "module": "EL-L13-M04",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M04-L03",
@@ -2303,7 +2303,7 @@
       "title": "The ideal op-amp and two circuits it actually is",
       "module": "EL-L13-M04",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M05-L01",
@@ -2311,7 +2311,7 @@
       "title": "Number systems and Boolean algebra",
       "module": "EL-L13-M05",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M05-L02",
@@ -2319,7 +2319,7 @@
       "title": "Gates, K-maps, flip-flops",
       "module": "EL-L13-M05",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M05-L03",
@@ -2327,7 +2327,7 @@
       "title": "A state machine",
       "module": "EL-L13-M05",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M06-L01",
@@ -2335,7 +2335,7 @@
       "title": "Feedback and block diagrams",
       "module": "EL-L13-M06",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M06-L02",
@@ -2343,7 +2343,7 @@
       "title": "Stability in words and in a root or a Bode plot",
       "module": "EL-L13-M06",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M06-L03",
@@ -2351,7 +2351,7 @@
       "title": "Steady-state error, settling, overshoot",
       "module": "EL-L13-M06",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M07-L01",
@@ -2359,7 +2359,7 @@
       "title": "AM and FM as modulation, not as a license",
       "module": "EL-L13-M07",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M07-L02",
@@ -2367,7 +2367,7 @@
       "title": "Multiplexing and a digital link at the level of bandwidth and noise",
       "module": "EL-L13-M07",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M08-L01",
@@ -2375,7 +2375,7 @@
       "title": "Conductivity, permittivity, permeability, and a semiconductor band diagram you can use",
       "module": "EL-L13-M08",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M08-L02",
@@ -2383,7 +2383,7 @@
       "title": "Processor, memory, and an algorithm's cost. Enough software engineering to read a complexity claim",
       "module": "EL-L13-M08",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L13-M09-L01",
@@ -2391,7 +2391,7 @@
       "title": "Take one physical system from Level 9 or 12 and name the Level 13 model that would replace the simple one, and the data you would need",
       "module": "EL-L13-M09",
       "level": "EL-L13",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L14-M01-L01",

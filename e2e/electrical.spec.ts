@@ -71,6 +71,8 @@ test("Storage labs, the feeder lab, and prep are published", async ({ page }) =>
   await page.getByLabel("Fault current in kiloamperes").fill("20.9");
   await page.getByRole("button", { name: "Check" }).click();
   await expect(page.locator("main")).toContainText("5 pu and about 20.9 kA");
-  const missing = await page.goto("/electrical/lessons/sampling-nyquist");
+  await page.goto("/electrical/lessons/sampling-nyquist");
+  await expect(page.getByRole("heading", { name: "Sampling and the Nyquist rate" })).toBeVisible();
+  const missing = await page.goto("/electrical/lessons/present-worth");
   expect(missing?.status()).toBe(404);
 });

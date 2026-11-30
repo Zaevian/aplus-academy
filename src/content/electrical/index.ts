@@ -19,6 +19,7 @@ import { EL_LEVEL9_LESSONS, EL_LEVEL9_QUESTIONS, EL_STORAGE_LABS } from "./level
 import { EL_LEVEL10_LABS, EL_LEVEL10_LESSONS, EL_LEVEL10_QUESTIONS } from "./level10";
 import { EL_LEVEL11_LABS, EL_LEVEL11_LESSONS, EL_LEVEL11_QUESTIONS } from "./level11";
 import { EL_LEVEL12_LABS, EL_LEVEL12_LESSONS, EL_LEVEL12_QUESTIONS } from "./level12";
+import { EL_LEVEL13_LESSONS, EL_LEVEL13_QUESTIONS } from "./level13";
 import type { ElLab, ElLesson, ElQuestion } from "./model";
 
 export const ELECTRICAL_LESSONS: ElLesson[] = [
@@ -38,6 +39,7 @@ export const ELECTRICAL_LESSONS: ElLesson[] = [
   ...EL_LEVEL10_LESSONS,
   ...EL_LEVEL11_LESSONS,
   ...EL_LEVEL12_LESSONS,
+  ...EL_LEVEL13_LESSONS,
 ];
 
 export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
@@ -57,6 +59,7 @@ export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
   ...EL_LEVEL10_QUESTIONS,
   ...EL_LEVEL11_QUESTIONS,
   ...EL_LEVEL12_QUESTIONS,
+  ...EL_LEVEL13_QUESTIONS,
 ];
 
 export const ELECTRICAL_LABS: ElLab[] = [

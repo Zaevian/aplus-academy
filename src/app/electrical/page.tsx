@@ -36,7 +36,10 @@ export default function ElectricalHome() {
           teaches vehicle power, charging as watts and amperes, and feeder current. It is not an
           automotive or installer credential. Level 12 teaches symmetrical components, a bolted
           fault, a steady power angle, and protection comparisons. Its capstone does not award Rank 9
-          and is not a relay-technician credential.{" "}
+          by itself and is not a relay-technician credential. Level 13 is the generalist breadth.
+          Rank 9, Senior Engineering Knowledge, is recorded only when the Level 10, 11, 12, and 13
+          capstones are complete and the feeder, vehicle, and fault labs are solved. Level 14 has
+          no route.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
