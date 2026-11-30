@@ -13,6 +13,7 @@ import {
   EL_LEVEL6_LESSONS,
   EL_LEVEL6_QUESTIONS,
 } from "./level6";
+import { EL_LEVEL7_LABS, EL_LEVEL7_LESSONS, EL_LEVEL7_QUESTIONS } from "./level7";
 import type { ElLab, ElLesson, ElQuestion } from "./model";
 
 export const ELECTRICAL_LESSONS: ElLesson[] = [
@@ -26,6 +27,7 @@ export const ELECTRICAL_LESSONS: ElLesson[] = [
   ...EL_LEVEL4_CT_LESSONS,
   ...EL_LEVEL5_LESSONS,
   ...EL_LEVEL6_LESSONS,
+  ...EL_LEVEL7_LESSONS,
 ];
 
 export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
@@ -39,6 +41,7 @@ export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
   ...EL_LEVEL4_CT_QUESTIONS,
   ...EL_LEVEL5_QUESTIONS,
   ...EL_LEVEL6_QUESTIONS,
+  ...EL_LEVEL7_QUESTIONS,
 ];
 
 export const ELECTRICAL_LABS: ElLab[] = [
@@ -49,6 +52,7 @@ export const ELECTRICAL_LABS: ElLab[] = [
   ...EL_LEVEL4_LABS,
   ...EL_LEVEL5_LABS,
   ...EL_LEVEL6_LABS,
+  ...EL_LEVEL7_LABS,
 ];
 
 const lessonById = new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.id, lesson]));

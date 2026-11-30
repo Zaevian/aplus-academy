@@ -10,7 +10,7 @@ export default function UnitToolsPage() {
       <h1 className="text-2xl font-semibold">Unit tools</h1>
       <p className="text-sm leading-6 text-muted-foreground">
         Each result calls the same function as the lesson checks. Prefix conversion, DC power and
-        energy, slope, a sample summary, and sine RMS are published. Per-unit is not.
+        energy, slope, a sample summary, sine RMS, and per-unit impedance are published.
       </p>
       <UnitTools />
     </main>

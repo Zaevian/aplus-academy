@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { CoulombLab, GeneratorLab, KclLab, MeterLab, MotorLab, OhmLab, PhasorLab, RlcLab, ScopeLab, SeriesParallelLab, TheveninLab, TransformerLab, TransientLab } from "@/components/electrical/labs";
+import { CoulombLab, GeneratorLab, KclLab, LineLab, MeterLab, MotorLab, OhmLab, PhasorLab, RlcLab, ScopeLab, SeriesParallelLab, TheveninLab, TransformerLab, TransientLab } from "@/components/electrical/labs";
 import { getElectricalLab } from "@/content/electrical";
 
 export default async function ElectricalLabPage({
@@ -27,6 +27,7 @@ export default async function ElectricalLabPage({
       {lab.component === "GeneratorLab" ? <GeneratorLab labId={lab.id} /> : null}
       {lab.component === "TransformerLab" ? <TransformerLab labId={lab.id} /> : null}
       {lab.component === "MotorLab" ? <MotorLab labId={lab.id} /> : null}
+      {lab.component === "LineLab" ? <LineLab labId={lab.id} /> : null}
     </main>
   );
 }

@@ -227,4 +227,18 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "volt, ohm",
     lessonId: "EL-L06-M05-L01",
   },
+  {
+    id: "short-line",
+    expression: "Vs = Vr + I Z, magnitudes from the phasor sum",
+    symbols: "lagging current, series R and X, shunt C omitted",
+    units: "volt, ampere, ohm",
+    lessonId: "EL-L07-M01-L02",
+  },
+  {
+    id: "per-unit",
+    expression: "Zbase = Vbase² / Sbase",
+    symbols: "per-unit impedance is ohms divided by Zbase",
+    units: "ohm, volt, voltampere",
+    lessonId: "EL-L07-M02-L01",
+  },
 ];

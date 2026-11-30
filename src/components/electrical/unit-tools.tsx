@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { sineRmsFromPeak } from "@/lib/electrical/ac";
+import { ohmsToPerUnit } from "@/lib/electrical/lines";
 import { energyJoules, powerFromVoltageAndCurrent } from "@/lib/electrical/circuits";
 import { sampleMean, sampleSpread, slope, toSi, type Prefix } from "@/lib/electrical/math";
 import { Button } from "@/components/ui/button";
@@ -20,6 +21,7 @@ export function UnitTools() {
   const [y2, setY2] = useState("10");
   const [readings, setReadings] = useState("9.8, 10, 10.2");
   const [peak, setPeak] = useState("10");
+  const [ohms, setOhms] = useState("0.5");
   const [note, setNote] = useState("Results come from the same functions as the lessons.");
 
   function show(label: string, value: number) {
@@ -116,9 +118,22 @@ export function UnitTools() {
         <input className="min-h-11 w-full rounded-md border px-3" aria-label="Sine peak" value={peak} onChange={(event) => setPeak(event.target.value)} />
         <Button type="submit">Convert peak to RMS</Button>
       </form>
-      <p className="text-muted-foreground">
-        Per-unit is not on this page. The lesson that derives it is not published.
-      </p>
+      <form
+        className="space-y-3 rounded-lg border p-3"
+        onSubmit={(event) => {
+          event.preventDefault();
+          try {
+            show("Per-unit on a 100 V, 1000 VA base", ohmsToPerUnit(Number(ohms), 100, 1000));
+          } catch (error) {
+            setNote(error instanceof Error ? error.message : "The per-unit value could not be computed.");
+          }
+        }}
+      >
+        <h2 className="font-semibold">Per-unit impedance</h2>
+        <p className="text-muted-foreground">Ohms on the worked 100 V, 1000 VA base. Zbase is V²/S.</p>
+        <input className="min-h-11 w-full rounded-md border px-3" aria-label="Ohms" value={ohms} onChange={(event) => setOhms(event.target.value)} />
+        <Button type="submit">Convert ohms to per-unit</Button>
+      </form>
     </div>
   );
 }

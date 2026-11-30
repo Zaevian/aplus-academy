@@ -26,8 +26,8 @@ export const ACADEMIES: readonly AcademyDefinition[] = [
     id: "electrical",
     name: "Electrical Academy",
     description:
-      "Levels 1 through 6 are published, including instrument transformers. Rank 4 does not require those transformer lessons. Internal ranks are not licenses, and no lab opens a current-transformer secondary.",
-    difficulty: "No prior study through machines and the published measurement lessons.",
+      "Levels 1 through 7 are published, through short lines and per-unit. Internal ranks are not licenses, lineworker cards, or operator qualifications.",
+    difficulty: "No prior study through the published line and machine lessons.",
     href: "/electrical",
     status: "open",
   },
