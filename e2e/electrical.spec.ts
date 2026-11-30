@@ -66,6 +66,11 @@ test("Storage labs, the feeder lab, and prep are published", async ({ page }) =>
   await page.getByLabel("Feeder current in amperes").fill("41.7");
   await page.getByRole("button", { name: "Check" }).click();
   await expect(page.locator("main")).toContainText("30 kWh, 3 hours");
-  const missing = await page.goto("/electrical/lessons/bolted-three-phase-fault");
+  await page.goto("/electrical/labs/fault");
+  await page.getByLabel("Fault current in per-unit").fill("5");
+  await page.getByLabel("Fault current in kiloamperes").fill("20.9");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("5 pu and about 20.9 kA");
+  const missing = await page.goto("/electrical/lessons/sampling-nyquist");
   expect(missing?.status()).toBe(404);
 });

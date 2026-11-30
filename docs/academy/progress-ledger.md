@@ -134,6 +134,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** merge on green CI, verify `/electrical/labs/ev` and `/electrical/lessons/tractive-force`, confirm a Level 12 slug returns 404, confirm A+ is unchanged, then mark these topics live.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Levels 12 and 13 ship. The fault lab is still unpublished.
 
+### 2026-11-30 — Phase 13 advanced power
+
+- **Shipped in this branch, pending merge and production check:** All 16 Level 12 lessons and lab `EL-LAB-FAULT`. A bolted fault of 1.0 pu on 0.2 pu is 5 pu, about 20.9 kA on a 100 MVA, 13.8 kV base. The infinite bus and the bolted fault are named assumptions. Overcurrent, differential, and distance compare different quantities. The capstone stores the assumption in the graded answer and does not award Rank 9, because Level 13 is still unpublished. It is not a relay-technician credential. Level 13 has no route. Coverage for Level 12 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/fault`, confirm a Level 13 slug returns 404, confirm A+ is unchanged, then mark these topics live. Phase 14 awards Rank 9 only when Level 13 is complete as well.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Level 13 ships.
+
 ## How to resume
 
 1. Read the newest log entry.

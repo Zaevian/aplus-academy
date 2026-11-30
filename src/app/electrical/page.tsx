@@ -34,7 +34,9 @@ export default function ElectricalHome() {
           Level 10 teaches building electrical as code literacy. Its capstone does not award Rank 9
           and does not qualify the learner to install or to classify a hazardous location. Level 11
           teaches vehicle power, charging as watts and amperes, and feeder current. It is not an
-          automotive or installer credential.{" "}
+          automotive or installer credential. Level 12 teaches symmetrical components, a bolted
+          fault, a steady power angle, and protection comparisons. Its capstone does not award Rank 9
+          and is not a relay-technician credential.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (

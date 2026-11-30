@@ -29,7 +29,6 @@ describe("Electrical vehicles", () => {
     const capstone = JSON.stringify(level11.at(-1));
     expect(capstone).toContain("Rank 9");
     expect(capstone.toLowerCase()).toContain("does not award rank 9");
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L12"))).toBe(false);
     expect(ELECTRICAL_LABS.map((lab) => lab.id)).toContain("EL-LAB-EV");
     expect(
       electricalSeniorEngineering(

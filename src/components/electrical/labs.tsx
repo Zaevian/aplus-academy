@@ -20,6 +20,7 @@ import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from 
 import { shortLineDrop } from "@/lib/electrical/lines";
 import { resistiveCurrent, resistiveDrop } from "@/lib/electrical/building";
 import { chargeHours, chargerFeederCurrent, tripEnergyWh } from "@/lib/electrical/vehicle";
+import { boltedFaultPu, faultAmperes, threePhaseCurrentBase } from "@/lib/electrical/faults";
 import { stateOfCharge } from "@/lib/electrical/storage";
 import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
@@ -653,6 +654,36 @@ export function EvLab({ labId }: { labId: string }) {
       <Field label="Trip energy in kilowatt-hours" value={energy} onChange={setEnergy} />
       <Field label="Charge time in hours" value={hours} onChange={setHours} />
       <Field label="Feeder current in amperes" value={current} onChange={setCurrent} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function FaultLab({ labId }: { labId: string }) {
+  const [pu, setPu] = useState("");
+  const [kiloamperes, setKiloamperes] = useState("");
+  const [message, setMessage] = useState(
+    "1.0 pu voltage, 0.2 pu impedance, 100 MVA, 13.8 kV line-to-line. Enter the per-unit current and the kiloamperes. Bolted fault, infinite bus. This lab does not apply a fault.",
+  );
+  const expectedPu = boltedFaultPu(1, 0.2);
+  const expectedKa = faultAmperes(expectedPu, threePhaseCurrentBase(100e6, 13800)) / 1000;
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok = answersMatch(Number(pu), expectedPu, 0.05) && answersMatch(Number(kiloamperes), expectedKa, 0.1);
+        if (ok) {
+          setMessage("5 pu and about 20.9 kA. The fault was bolted and the bus was infinite. Nothing here applies a fault.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Per-unit current is voltage over impedance. Kiloamperes are that current times the three-phase base.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Fault current in per-unit" value={pu} onChange={setPu} />
+      <Field label="Fault current in kiloamperes" value={kiloamperes} onChange={setKiloamperes} />
       <Button type="submit">Check</Button>
     </form>
   );
