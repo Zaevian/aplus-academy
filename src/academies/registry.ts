@@ -26,8 +26,8 @@ export const ACADEMIES: readonly AcademyDefinition[] = [
     id: "electrical",
     name: "Electrical Academy",
     description:
-      "Level 1, Level 2 through AC and the capstone, and Level 3 math and physics are published. Internal ranks are not licenses. Nothing here is a license to do electrical work.",
-    difficulty: "No prior study through AC steady state and the published mathematics.",
+      "Levels 1 through 4 are published through measurement, except instrument transformers. Internal ranks are not licenses. Nothing here is a license to do electrical work.",
+    difficulty: "No prior study through meters, waveforms, and the published mathematics.",
     href: "/electrical",
     status: "open",
   },

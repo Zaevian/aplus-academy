@@ -73,6 +73,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 6, measurement: `EL-L04-M01`, `EL-L04-M02`, `EL-L04-M03`, and `EL-L04-M05`, labs `EL-LAB-METER` and `EL-LAB-SCOPE`, Rank 4 on the Level 4 capstone. Leave `EL-L04-M04` unpublished.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. `EL-L04-M04` waits on the transformer lesson in Level 6.
 
+### 2026-11-30 — Phase 6 measurement
+
+- **Shipped in this branch, pending merge and production check:** Nine Level 4 lessons in `EL-L04-M01`, `EL-L04-M02`, `EL-L04-M03`, and `EL-L04-M05`. Labs `EL-LAB-METER` and `EL-LAB-SCOPE`. Rank 4, Electrical Systems Technician, only after a clean pass of `EL-L04-M05-L01`. `EL-L04-M04` has no route and is not required for the rank. Coverage for these topics is `reviewed`. The Level 4 row stays `planned` because instrument transformers are unpublished.
+- **Next:** merge on green CI, verify `/electrical/labs/meter` and `/electrical/labs/scope`, confirm A+ is unchanged, then Phase 7 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+
 ## How to resume
 
 1. Read the newest log entry.
