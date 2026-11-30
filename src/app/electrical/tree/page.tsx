@@ -6,6 +6,7 @@ const NOTES = [
   "The first AC lesson, EL-L02-M04-L01, waits on the RL transient and on complex multiplication, EL-L03-M03-L02.",
   "Instrument transformers, EL-L04-M04-L01, wait on meter placement and on referred impedance. They are not a prerequisite of the Level 4 capstone.",
   "Rank 8 waits on both EL-L08-M06-L01 and EL-L09-M06-L01. The prep center is not a prerequisite of either capstone.",
+  "Rank 9 waits on the Level 10, 11, 12, and 13 capstones and on the feeder, vehicle, and fault labs. The vehicle capstone does not award it alone.",
 ];
 
 export default function KnowledgeTreePage() {

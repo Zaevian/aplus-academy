@@ -85,7 +85,7 @@
       "id": "EL-L11",
       "kind": "level",
       "title": "Electric vehicles",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L12",
@@ -575,7 +575,7 @@
       "title": "Power flow",
       "level": "EL-L11",
       "prerequisitesNote": "`EL-L06-M06-L01` and `EL-L08-M06-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M02",
@@ -583,7 +583,7 @@
       "title": "The traction drive",
       "level": "EL-L11",
       "prerequisitesNote": "`EL-L11-M01-L01` and `EL-L09-M04-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M03",
@@ -591,7 +591,7 @@
       "title": "Charging",
       "level": "EL-L11",
       "prerequisitesNote": "`EL-L11-M01-L03` and `EL-L09-M01-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M04",
@@ -599,7 +599,7 @@
       "title": "The grid side",
       "level": "EL-L11",
       "prerequisitesNote": "`EL-L11-M03-L01` and `EL-L07-M03-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M05",
@@ -607,7 +607,7 @@
       "title": "Capstone",
       "level": "EL-L11",
       "prerequisitesNote": "last lesson of M01\u2013M04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L12-M01",
@@ -1999,7 +1999,7 @@
       "title": "Tractive force, speed, and power at the wheel",
       "module": "EL-L11-M01",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M01-L02",
@@ -2007,7 +2007,7 @@
       "title": "Where the energy goes: aero, rolling, acceleration, auxiliary",
       "module": "EL-L11-M01",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M01-L03",
@@ -2015,7 +2015,7 @@
       "title": "Regenerative braking as negative torque and a battery current limit",
       "module": "EL-L11-M01",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M02-L01",
@@ -2023,7 +2023,7 @@
       "title": "Inverter plus machine as one actuator",
       "module": "EL-L11-M02",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M02-L02",
@@ -2031,7 +2031,7 @@
       "title": "Why the DC link voltage sets a speed limit in the simple model",
       "module": "EL-L11-M02",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M03-L01",
@@ -2039,7 +2039,7 @@
       "title": "AC charging levels as power and current",
       "module": "EL-L11-M03",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M03-L02",
@@ -2047,7 +2047,7 @@
       "title": "DC charging as a current the vehicle accepts",
       "module": "EL-L11-M03",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M03-L03",
@@ -2055,7 +2055,7 @@
       "title": "Onboard charger topology at block-diagram depth",
       "module": "EL-L11-M03",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M04-L01",
@@ -2063,7 +2063,7 @@
       "title": "A feeder that gains many chargers",
       "module": "EL-L11-M04",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M04-L02",
@@ -2071,7 +2071,7 @@
       "title": "Vehicle-to-grid as an inverter already covered in Level 9, plus the reasons a utility might refuse it",
       "module": "EL-L11-M04",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L11-M05-L01",
@@ -2079,7 +2079,7 @@
       "title": "Given a trip and a charger, compute energy, time, and the feeder current, and name the constraint that binds",
       "module": "EL-L11-M05",
       "level": "EL-L11",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L12-M01-L01",
@@ -2639,7 +2639,7 @@
       "title": "EL-LAB-EV",
       "serves": "11",
       "model": "Trip energy from a constant tractive power and a time, charge time at a stated charger power, feeder current I = P / (V \u00b7 pf).",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-CITY",

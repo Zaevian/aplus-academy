@@ -10,6 +10,7 @@ import {
   electricalFundamentals,
   electricalNovice,
   electricalPowerSpecialist,
+  electricalSeniorEngineering,
   electricalSystemsTechnician,
   electricalTechnician,
   lessonUnlocked,
@@ -18,6 +19,7 @@ import {
 export default function ElectricalHome() {
   const { electricalProgress } = useAcademy();
   const done = electricalProgress?.completedLessons ?? [];
+  const labs = electricalProgress?.completedLabs ?? [];
   const modules = [...new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.moduleId, lesson.moduleTitle]))];
   return (
     <main className="mx-auto max-w-3xl space-y-8 px-4 py-8">
@@ -30,7 +32,9 @@ export default function ElectricalHome() {
           teaches cells and storage jobs. Level 9 teaches rectifiers, converters, inverters, and
           a photovoltaic curve. Rank 8 waits on both capstones. The prep center does not gate it.
           Level 10 teaches building electrical as code literacy. Its capstone does not award Rank 9
-          and does not qualify the learner to install or to classify a hazardous location.{" "}
+          and does not qualify the learner to install or to classify a hazardous location. Level 11
+          teaches vehicle power, charging as watts and amperes, and feeder current. It is not an
+          automotive or installer credential.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
@@ -51,6 +55,17 @@ export default function ElectricalHome() {
           <p className="text-sm text-muted-foreground">
             The Level 2 capstone, passed without a hinted attempt, records the internal rank
             Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
+        {electricalSeniorEngineering(done, labs) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Senior Engineering Knowledge. Not a job title, license, or certification.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            Rank 9, Senior Engineering Knowledge, waits on the Level 10, 11, 12, and 13 capstones
+            and on the feeder, vehicle, and fault labs. The vehicle capstone does not award it.
+            That rank is not a job title, license, or certification.
           </p>
         )}
         {electricalPowerSystemsSpecialist(done) ? (

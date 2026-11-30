@@ -60,6 +60,12 @@ test("Storage labs, the feeder lab, and prep are published", async ({ page }) =>
   await page.getByLabel("Drop in volts").fill("2");
   await page.getByRole("button", { name: "Check" }).click();
   await expect(page.locator("main")).toContainText("10 A and 2 V");
-  const missing = await page.goto("/electrical/lessons/tractive-force");
+  await page.goto("/electrical/labs/ev");
+  await page.getByLabel("Trip energy in kilowatt-hours").fill("30");
+  await page.getByLabel("Charge time in hours").fill("3");
+  await page.getByLabel("Feeder current in amperes").fill("41.7");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("30 kWh, 3 hours");
+  const missing = await page.goto("/electrical/lessons/bolted-three-phase-fault");
   expect(missing?.status()).toBe(404);
 });
