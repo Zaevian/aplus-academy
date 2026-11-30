@@ -57,9 +57,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 4 math and physics
 
-- **Shipped in this branch, pending merge and production check:** All 18 Level 3 lessons, lab `EL-LAB-COULOMB`, a formula library, and unit tools for prefix conversion, DC power and energy, slope, and sample mean and spread. RMS and per-unit tools are not published. Rank 3, Electronics Technician, is recorded only after a clean pass of `EL-L03-M07-L01`. The algebra on-ramp prerequisite is `EL-L01-M02-L01` alone. AC modules stay unpublished. Rank 2 is not awarded. Coverage for Level 3 is `reviewed` until production is checked.
-- **Next:** merge on green CI, verify `/electrical`, `/electrical/labs/coulomb`, `/electrical/formulas`, and `/electrical/tools`, confirm A+ is unchanged, then Phase 5 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+- **Shipped:** All 18 Level 3 lessons, lab `EL-LAB-COULOMB`, the formula library, and unit tools for prefix conversion, DC power and energy, slope, and sample mean and spread. RMS and per-unit tools are not published. Rank 3, Electronics Technician, is recorded only after a clean pass of `EL-L03-M07-L01`. The algebra on-ramp prerequisite is `EL-L01-M02-L01` alone. AC modules stay unpublished. Rank 2 is not awarded. Coverage for Level 3, its seven modules, 18 lessons, and the Coulomb lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/39
+- **Merge commit:** `c410dd8d33ad54691c9bbfc8a59d17584957559d`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical`, `/electrical/formulas`, `/electrical/tools`, `/electrical/labs/coulomb`, and `/electrical/lessons/solving-for-one-variable` return 200. The formula page names Coulomb's law and says RMS and per-unit are not published. A guessed AC lesson URL returns 404. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 5, AC circuits: `EL-L02-M04` through `EL-L02-M06`, labs `EL-LAB-PHASOR` and `EL-LAB-RLC`, Rank 2 only after the Level 2 capstone. Gate the first AC lesson on `EL-L03-M03-L02`.
+- **Open issues:** 308 redirects still wait. Rank 2 stays locked until that capstone is published. Cloud sync is still absent.
 
 ## How to resume
 
