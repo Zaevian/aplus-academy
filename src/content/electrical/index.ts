@@ -2,6 +2,7 @@ import { EL_LABS, EL_LEVEL1_LESSONS, EL_LEVEL1_QUESTIONS } from "./level1";
 import { EL_LEVEL1_REST_LESSONS, EL_LEVEL1_REST_QUESTIONS } from "./level1-rest";
 import { EL_LEVEL1_TAIL_LESSONS, EL_LEVEL1_TAIL_QUESTIONS } from "./level1-tail";
 import { EL_LEVEL2_LABS, EL_LEVEL2_LESSONS, EL_LEVEL2_QUESTIONS } from "./level2";
+import { EL_LEVEL3_LABS, EL_LEVEL3_LESSONS, EL_LEVEL3_QUESTIONS } from "./level3";
 import type { ElLab, ElLesson, ElQuestion } from "./model";
 
 export const ELECTRICAL_LESSONS: ElLesson[] = [
@@ -9,6 +10,7 @@ export const ELECTRICAL_LESSONS: ElLesson[] = [
   ...EL_LEVEL1_REST_LESSONS,
   ...EL_LEVEL1_TAIL_LESSONS,
   ...EL_LEVEL2_LESSONS,
+  ...EL_LEVEL3_LESSONS,
 ];
 
 export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
@@ -16,9 +18,10 @@ export const ELECTRICAL_QUESTIONS: ElQuestion[] = [
   ...EL_LEVEL1_REST_QUESTIONS,
   ...EL_LEVEL1_TAIL_QUESTIONS,
   ...EL_LEVEL2_QUESTIONS,
+  ...EL_LEVEL3_QUESTIONS,
 ];
 
-export const ELECTRICAL_LABS: ElLab[] = [...EL_LABS, ...EL_LEVEL2_LABS];
+export const ELECTRICAL_LABS: ElLab[] = [...EL_LABS, ...EL_LEVEL2_LABS, ...EL_LEVEL3_LABS];
 
 const lessonById = new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.id, lesson]));
 const lessonBySlug = new Map(ELECTRICAL_LESSONS.map((lesson) => [lesson.slug, lesson]));

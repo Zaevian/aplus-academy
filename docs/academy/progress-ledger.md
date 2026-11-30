@@ -55,6 +55,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 4, all 18 Level 3 lessons, `EL-LAB-COULOMB`, formula and unit tools only for published relations, Rank 3 on `EL-L03-M07-L01`. The algebra on-ramp stays reachable from `EL-L01-M02-L01` without Level 2. Do not publish AC.
 - **Open issues:** 308 redirects still wait. Rank 2 stays locked until the Level 2 capstone. Cloud sync is still absent.
 
+### 2026-11-30 — Phase 4 math and physics
+
+- **Shipped in this branch, pending merge and production check:** All 18 Level 3 lessons, lab `EL-LAB-COULOMB`, a formula library, and unit tools for prefix conversion, DC power and energy, slope, and sample mean and spread. RMS and per-unit tools are not published. Rank 3, Electronics Technician, is recorded only after a clean pass of `EL-L03-M07-L01`. The algebra on-ramp prerequisite is `EL-L01-M02-L01` alone. AC modules stay unpublished. Rank 2 is not awarded. Coverage for Level 3 is `reviewed` until production is checked.
+- **Next:** merge on green CI, verify `/electrical`, `/electrical/labs/coulomb`, `/electrical/formulas`, and `/electrical/tools`, confirm A+ is unchanged, then Phase 5 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+
 ## How to resume
 
 1. Read the newest log entry.

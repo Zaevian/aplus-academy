@@ -12,6 +12,7 @@ import {
   twoLoopMeshCurrents,
   voltageDivider,
 } from "@/lib/electrical/circuits";
+import { coulombForceOnSecond, pointChargeField } from "@/lib/electrical/math";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -186,6 +187,38 @@ export function KclLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="I1 in amperes" value={i1} onChange={setI1} />
       <Field label="I2 in amperes" value={i2} onChange={setI2} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function CoulombLab({ labId }: { labId: string }) {
+  const [force, setForce] = useState("");
+  const [field, setField] = useState("");
+  const [message, setMessage] = useState(
+    "Charge 1 and charge 2 are each 1 µC. Charge 2 sits 1 m to the right of charge 1. Enter the force on charge 2 in newtons (positive means repulsion) and the field of charge 1 at that point in newtons per coulomb (positive means outward).",
+  );
+  const expectedForce = coulombForceOnSecond(1e-6, 1e-6, 1);
+  const expectedField = pointChargeField(1e-6, 1);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(force), expectedForce.newtonX, 0.0002) &&
+          answersMatch(Number(field), expectedField, 20);
+        if (ok) {
+          setMessage("Those match k q1 q2 / r² and k q / r² with k = 8.99×10⁹. Zero separation would have been refused.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Each charge is 10⁻⁶ C, and the separation is squared.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Force on charge 2 in newtons" value={force} onChange={setForce} />
+      <Field label="Field of charge 1 in newtons per coulomb" value={field} onChange={setField} />
       <Button type="submit">Check</Button>
     </form>
   );
