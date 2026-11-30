@@ -56,7 +56,7 @@ describe("answer letter balance", () => {
       path.join(root, "src/components/lesson/knowledge-check.tsx"),
       "utf8",
     );
-    const mock = readFileSync(path.join(root, "src/app/exam/[core]/page.tsx"), "utf8");
+    const mock = readFileSync(path.join(root, "src/app/a-plus/exam/[core]/page.tsx"), "utf8");
     const lab = readFileSync(
       path.join(root, "src/components/labs/ticket-shift-lab.tsx"),
       "utf8",

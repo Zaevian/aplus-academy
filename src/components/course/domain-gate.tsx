@@ -6,6 +6,7 @@ import { getLabs, getLessons, getQuestions } from "@/content/registry";
 import { useAcademy } from "@/components/academy-provider";
 import { isDomainUnlocked, previousDomainInCore } from "@/lib/domain-unlock";
 import { domainPath } from "@/lib/course";
+import { aplus } from "@/lib/aplus-path";
 
 /**
  * Hard progression gate: mastery 100% on the previous domain unlocks the next.
@@ -59,7 +60,7 @@ export function DomainGate({
         </p>
       ) : (
         <p className="text-sm">
-          <Link className="underline" href="/course/foundation">
+          <Link className="underline" href={aplus("/course/foundation")}>
             Start in Foundation
           </Link>
         </p>

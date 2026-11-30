@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { aplus } from "@/lib/aplus-path";
 
 export default function ExamIndex() {
   return (
@@ -10,12 +11,12 @@ export default function ExamIndex() {
       </p>
       <ul className="space-y-2">
         <li>
-          <Link className="underline" href="/exam/core-1">
+          <Link className="underline" href={aplus("/exam/core-1")}>
             Core 1 mock (220-1201)
           </Link>
         </li>
         <li>
-          <Link className="underline" href="/exam/core-2">
+          <Link className="underline" href={aplus("/exam/core-2")}>
             Core 2 mock (220-1202)
           </Link>
         </li>

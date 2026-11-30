@@ -81,9 +81,10 @@ export async function applyAttemptToMastery(
 ): Promise<void> {
   for (const id of conceptIds) {
     const existing = await db.mastery.get(id);
-    await db.mastery.put(
-      scheduleAfterAnswer(existing, id, "concept", correct, Date.now(), options),
-    );
+    await db.mastery.put({
+      ...scheduleAfterAnswer(existing, id, "concept", correct, Date.now(), options),
+      academyId: existing?.academyId ?? "a-plus",
+    });
   }
 }
 

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { initialProgress } from "@/db/client";
 import { lessonPath } from "@/lib/course";
+import { aplus } from "@/lib/aplus-path";
 import {
   FIRST_LESSON_HREF,
   FIRST_LESSON_TITLE,
@@ -23,15 +24,15 @@ describe("opening resume", () => {
     const progress = initialProgress();
     progress.currentLocation = FIRST_LESSON_HREF;
     expect(openingResume(progress).source).toBe("begin");
-    const remembered = rememberContentHref(progress, "/start");
+    const remembered = rememberContentHref(progress, aplus("/start"));
     expect(remembered.lastContentHref).toBeNull();
-    expect(remembered.currentLocation).toBe("/start");
+    expect(remembered.currentLocation).toBe(aplus("/start"));
   });
 
   it("resumes the saved lesson when the shell page is current", () => {
     const href = lessonPath(CORE_LESSON);
     const progress = initialProgress();
-    progress.currentLocation = "/start";
+    progress.currentLocation = aplus("/start");
     progress.lastContentHref = href;
     const resume = openingResume(progress);
     expect(resume.source).toBe("saved");
@@ -48,9 +49,9 @@ describe("opening resume", () => {
     const progress = initialProgress();
     progress.currentLocation = visited.currentLocation;
     progress.lastContentHref = visited.lastContentHref;
-    const shelled = rememberContentHref(progress, "/settings");
+    const shelled = rememberContentHref(progress, aplus("/settings"));
     expect(shelled.lastContentHref).toBe(href);
-    expect(shelled.currentLocation).toBe("/settings");
+    expect(shelled.currentLocation).toBe(aplus("/settings"));
     expect(openingResume({ ...progress, ...shelled }).href).toBe(href);
   });
 
@@ -60,19 +61,19 @@ describe("opening resume", () => {
     progress.currentLocation = href;
     progress.lastStudyDay = "2026-10-01";
     progress.lastContentHref = null;
-    const remembered = rememberContentHref(progress, "/start");
+    const remembered = rememberContentHref(progress, aplus("/start"));
     expect(remembered.lastContentHref).toBe(href);
-    expect(remembered.currentLocation).toBe("/start");
+    expect(remembered.currentLocation).toBe(aplus("/start"));
     expect(openingResume({ ...progress, ...remembered }).source).toBe("saved");
   });
 
   it("falls back to the next open lesson when completions exist without a url", () => {
     const progress = initialProgress();
-    progress.currentLocation = "/settings";
+    progress.currentLocation = aplus("/settings");
     progress.completedLessons = ["C1-D1-O1-L1"];
     const resume = openingResume(progress);
     expect(resume.source).toBe("next");
-    expect(resume.href.startsWith("/course/")).toBe(true);
+    expect(resume.href.startsWith("/a-plus/course/")).toBe(true);
     expect(resume.href).not.toBe(FIRST_LESSON_HREF);
     expect(resume.title.length).toBeGreaterThan(0);
     expect(resume.objectiveTitle.length).toBeGreaterThan(0);

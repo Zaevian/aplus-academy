@@ -1,4 +1,4 @@
-# A+ Academy
+# Academy
 
 Production self-study web application for **CompTIA A+ V15**:
 
@@ -45,10 +45,7 @@ Without keys: diagrams, lessons, quizzes, labs, and progress still work. Live vo
 
 ## Optional Supabase
 
-1. Create a project.
-2. Run `supabase/migrations/0001_progress.sql`.
-3. Set the URL and anon key. RLS allows each user to read/write only `learner_progress` rows where `user_id = auth.uid()`.
-4. Sign-in merges local IndexedDB progress with cloud JSON rather than overwriting.
+A SQL migration for `learner_progress` is in the repo. The app does not sign anyone in and does not read or write that table. Progress stays in this browser's IndexedDB. Do not tell learners that an account merge exists.
 
 ## Optional media generation
 
@@ -96,4 +93,4 @@ Add `q({...})` items in `src/content/questions/c1/*.ts` or `c2/*.ts` using `src/
 
 ## Database backups
 
-Guest data lives in the browser. Cloud JSON lives in `learner_progress.payload`. Export that table if you run Supabase in production.
+Guest data lives in the browser, in the IndexedDB database `aplus-academy`. There is no cloud copy to export.

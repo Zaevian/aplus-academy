@@ -56,7 +56,7 @@ This is intentional friction. The real exams will not let you flip back to the p
         type: "reading",
         id: "FND-D0-O2-L1-r2",
         title: "Progress, guest mode, and review",
-        markdown: `You can study as a **guest**. Progress lives in this browser (IndexedDB) and saves after meaningful actions: finishing a block, submitting a quiz, completing a lab. If you later sign in, local and cloud progress **merge**; the app will not silently destroy the longer history.
+        markdown: `You can study as a **guest**. Progress lives in this browser (IndexedDB) and saves after meaningful actions: finishing a block, submitting a quiz, completing a lab. There is no account sync in this version, so another device does not receive this history. Nothing is uploaded when you finish a lesson.
 
 The **Review Queue** uses spaced retrieval. Missed or shaky concepts return the same session, then roughly the next day, then 3, 7, 14, and 30 days, adjusted by how you perform. Reviews are interleaved so you must distinguish RAID from backup, not answer ten RAID items in a row.
 
@@ -83,7 +83,7 @@ Search will not reveal locked assessment answers. Glossary hover/tap is always a
         bullets: [
           "Required MC checks after reading blocks; you must be correct to continue.",
           "Domain mastery quizzes are 100% gates with new items on retake.",
-          "Guest progress saves locally; sign-in merges rather than overwrites.",
+          "Guest progress saves in this browser. There is no account sync yet.",
           "Spaced review is interleaved on purpose.",
         ],
       },

@@ -4,7 +4,7 @@ import { lessonPath } from "../src/lib/course";
 // Lesson 1 is now Core 1 objective 1.1, so "latest" must be a different lesson.
 const LATEST_HREF = lessonPath("C1-D1-O1-L2");
 const LATEST_TITLE = "Laptop RAM, storage, and wireless cards";
-const FIRST_HREF = "/course/core-1/domain-1/1-1-laptop-hardware/laptop-battery-keyboard";
+const FIRST_HREF = "/a-plus/course/core-1/domain-1/1-1-laptop-hardware/laptop-battery-keyboard";
 const FIRST_TITLE = "Laptop serviceability, batteries, and keyboards";
 
 test.describe.configure({ timeout: 90_000 });
@@ -90,14 +90,14 @@ async function seedOpening(
               diagnosticOffered: true,
               diagnosticComplete: false,
             });
-            const get = tx.objectStore("progress").get("local");
+            const get = tx.objectStore("progress").get("a-plus");
             get.onerror = () => finish(get.error ?? new Error("progress read failed"));
             get.onsuccess = () => {
               try {
                 tx.objectStore("progress").put({
                   ...(get.result ?? {}),
                   ...patch,
-                  id: "local",
+                  id: "a-plus",
                   updatedAt: Date.now(),
                 });
                 if (quiz) {
@@ -135,7 +135,7 @@ async function seedOpening(
     { progress, quiz: Boolean(options?.quiz) },
   );
 
-  await page.goto("/start");
+  await page.goto("/a-plus/start");
   await expect(page.getByRole("heading", { level: 1, name: /Start here, Avery/ })).toBeVisible();
   // Re-apply after the opening page records its own visit, then reload so the hero reads the settled row.
   await page.evaluate(
@@ -154,12 +154,12 @@ async function seedOpening(
           const db = open.result;
           try {
             const tx = db.transaction(["progress", "quizzes"], "readwrite");
-            const get = tx.objectStore("progress").get("local");
+            const get = tx.objectStore("progress").get("a-plus");
             get.onsuccess = () => {
               tx.objectStore("progress").put({
                 ...(get.result ?? {}),
                 ...patch,
-                id: "local",
+                id: "a-plus",
                 updatedAt: Date.now(),
               });
               if (quiz) {
@@ -199,7 +199,7 @@ async function seedOpening(
 
 test("new learner can begin lesson 1 from the opening hero", async ({ page }) => {
   await seedOpening(page, {
-    currentLocation: "/start",
+    currentLocation: "/a-plus/start",
     lastContentHref: null,
     completedBlocks: [],
     completedLessons: [],
@@ -230,7 +230,7 @@ test("returning learner continues the saved lesson or confirms start over", asyn
   await seedOpening(
     page,
     {
-      currentLocation: "/start",
+      currentLocation: "/a-plus/start",
       lastContentHref: LATEST_HREF,
       completedBlocks: [],
       completedLessons: ["C1-D1-O1-L1"],
@@ -250,7 +250,7 @@ test("returning learner continues the saved lesson or confirms start over", asyn
   await expect(page).toHaveURL(new RegExp(`${LATEST_HREF}$`));
   await expect(page.getByRole("heading", { name: LATEST_TITLE })).toBeVisible();
 
-  await page.goto("/start");
+  await page.goto("/a-plus/start");
   const again = page.getByRole("region", { name: LATEST_TITLE });
   const startOver = again.getByRole("button", { name: /Start over from Core 1 lesson 1/ });
   await startOver.focus();
@@ -259,7 +259,7 @@ test("returning learner continues the saved lesson or confirms start over", asyn
   await expect(dialog).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
-  await expect(page).toHaveURL(/\/start$/);
+  await expect(page).toHaveURL(/\/a-plus\/start$/);
 
   await startOver.click();
   await dialog.getByRole("button", { name: "Cancel" }).click();
@@ -285,7 +285,7 @@ test("returning learner continues the saved lesson or confirms start over", asyn
 test("hero actions stay tappable on a phone", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await seedOpening(page, {
-    currentLocation: "/start",
+    currentLocation: "/a-plus/start",
     lastContentHref: LATEST_HREF,
     completedLessons: ["C1-D1-O1-L1"],
     lastStudyDay: "2026-09-30",

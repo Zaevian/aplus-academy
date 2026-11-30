@@ -13,6 +13,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { aplus } from "@/lib/aplus-path";
 import { restartCourse } from "@/lib/progress-actions";
 import {
   FIRST_LESSON_HREF,
@@ -36,7 +37,7 @@ function primaryCopy(resume: OpeningResume): { label: string; aria: string } {
       aria: `Continue this lesson, ${title}`,
     };
   }
-  if (resume.href === "/exam") {
+  if (resume.href === aplus("/exam")) {
     return {
       label: "Continue to the exam simulator",
       aria: "Continue to the exam simulator",

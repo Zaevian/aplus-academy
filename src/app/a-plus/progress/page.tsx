@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import { getQuestions } from "@/content/registry";
 import { ALL_OBJECTIVES } from "@/content/catalog";
 import { FIRST_LESSON_HREF } from "@/lib/study-path";
+import { aplus } from "@/lib/aplus-path";
 
 export default function ProgressPage() {
   const { progress, quizzes, mastery } = useAcademy();
@@ -81,7 +82,7 @@ export default function ProgressPage() {
         </div>
       </dl>
       <p className="text-sm">
-        <Link className="underline" href="/cram">
+        <Link className="underline" href={aplus("/cram")}>
           Exam-week cram ({cramDue.length} due)
         </Link>
       </p>

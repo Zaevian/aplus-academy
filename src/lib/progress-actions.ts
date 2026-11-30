@@ -1,13 +1,16 @@
 import { nanoid } from "nanoid";
 import {
+  APLUS_PROGRESS_ID,
   db,
   ensureLocalState,
   initialProgress,
+  readAplusProgress,
   type ExperienceLevel,
   type LearnerProfile,
   type ProgressSnapshot,
   type QuestionAttempt,
 } from "@/db/client";
+import { aplus } from "@/lib/aplus-path";
 import { applyAttemptToMastery } from "@/lib/review";
 import { healedUnlocks, nextDomainInCore, sameStringSet } from "@/lib/domain-unlock";
 import { getLabs, getQuestions } from "@/content/registry";
@@ -22,13 +25,15 @@ async function updateProgress(
 ): Promise<void> {
   await ensureLocalState();
   await db.transaction("rw", db.progress, async () => {
-    const progress = await db.progress.get("local");
+    const progress = await readAplusProgress();
     if (!progress) return;
     mutator(progress);
     const unlocked = healedUnlocks(progress);
     if (!sameStringSet(progress.unlockedDomainIds, unlocked)) {
       progress.unlockedDomainIds = unlocked;
     }
+    progress.id = APLUS_PROGRESS_ID;
+    progress.academyId = "a-plus";
     progress.updatedAt = Date.now();
     await db.progress.put(progress);
   });
@@ -44,7 +49,7 @@ export async function bootstrap(): Promise<{
 }> {
   await ensureLocalState();
   const profile = await db.profiles.get("local");
-  const progress = (await db.progress.get("local")) ?? initialProgress();
+  const progress = (await readAplusProgress()) ?? initialProgress();
   return { profile, progress };
 }
 
@@ -92,13 +97,16 @@ export async function touchLocation(pathname: string): Promise<void> {
 export async function restartCourse(): Promise<void> {
   await ensureLocalState();
   await db.transaction("rw", [db.progress, db.attempts, db.quizzes, db.mastery], async () => {
-    await db.attempts.clear();
-    await db.quizzes.clear();
-    await db.mastery.clear();
+    await db.attempts.filter((row) => (row.academyId ?? "a-plus") === "a-plus").delete();
+    await db.quizzes.filter((row) => (row.academyId ?? "a-plus") === "a-plus").delete();
+    await db.mastery.filter((row) => (row.academyId ?? "a-plus") === "a-plus").delete();
     const fresh = initialProgress();
     fresh.currentLocation = FIRST_LESSON_HREF;
     fresh.lastContentHref = null;
     await db.progress.put(fresh);
+    if (await db.progress.get("local")) {
+      await db.progress.put({ ...fresh, id: "local" });
+    }
   });
 }
 
@@ -150,6 +158,7 @@ export async function recordAnswer(input: {
   const firstAttemptCorrect = attemptNumber === 1 ? correct : false;
   await db.attempts.add({
     id: nanoid(),
+    academyId: "a-plus",
     questionId: input.questionId,
     selected: input.selected,
     correct,
@@ -181,6 +190,7 @@ export async function recordQuiz(input: {
       : input.score / input.total >= 0.8);
   await db.quizzes.add({
     id: nanoid(),
+    academyId: "a-plus",
     kind: input.kind,
     targetId: input.targetId,
     score: input.score,
@@ -219,13 +229,13 @@ export function bookmarkHref(bookmark: {
   if (bookmark.targetType === "lesson") return lessonPath(bookmark.targetId);
   if (bookmark.targetType === "lab") {
     const lab = getLabs().find((l) => l.id === bookmark.targetId);
-    return lab ? `/labs/${lab.slug}` : "/labs";
+    return lab ? aplus(`/labs/${lab.slug}`) : aplus("/labs");
   }
   if (bookmark.targetType === "objective") {
     const objective = ALL_OBJECTIVES.find((o) => o.id === bookmark.targetId);
-    return objective ? objectivePath(objective) : "/objectives";
+    return objective ? objectivePath(objective) : aplus("/objectives");
   }
-  return "/notes";
+  return aplus("/notes");
 }
 
 export async function deleteBookmark(id: string): Promise<void> {
@@ -266,6 +276,7 @@ export async function upsertNote(input: {
   }
   await db.notes.add({
     id: nanoid(),
+    academyId: "a-plus",
     targetType: input.targetType,
     targetId: input.targetId,
     body,
@@ -286,6 +297,7 @@ export async function addNote(
   const now = Date.now();
   await db.notes.add({
     id: nanoid(),
+    academyId: "a-plus",
     targetType,
     targetId,
     body,
@@ -301,6 +313,7 @@ export async function addBookmark(
 ): Promise<void> {
   await db.bookmarks.add({
     id: nanoid(),
+    academyId: "a-plus",
     targetType,
     targetId,
     label,

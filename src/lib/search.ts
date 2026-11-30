@@ -2,6 +2,7 @@ import { ALL_OBJECTIVES } from "@/content/catalog";
 import { ACRONYMS } from "@/content/glossary/acronyms";
 import { getLabs, getLessons } from "@/content/registry";
 import { lessonPath } from "@/lib/course";
+import { aplus } from "@/lib/aplus-path";
 
 export type SearchHit = {
   type: "lesson" | "glossary" | "lab" | "objective";
@@ -69,7 +70,7 @@ export function searchCourse(query: string): SearchHit[] {
       hits.push({
         type: "glossary",
         title: `${a.acronym} — ${a.expansion}`,
-        href: "/glossary",
+        href: aplus("/glossary"),
         snippet: a.blurb,
       });
     }
@@ -80,7 +81,7 @@ export function searchCourse(query: string): SearchHit[] {
       hits.push({
         type: "lab",
         title: lab.title,
-        href: `/labs/${lab.slug}`,
+        href: aplus(`/labs/${lab.slug}`),
         snippet: lab.description,
       });
     }
@@ -91,7 +92,7 @@ export function searchCourse(query: string): SearchHit[] {
       hits.push({
         type: "objective",
         title: `${o.officialCode} ${o.title}`,
-        href: "/objectives",
+        href: aplus("/objectives"),
         snippet: o.paraphrase,
       });
     }

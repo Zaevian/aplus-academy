@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu } from "lucide-react";
 import { useAcademy } from "@/components/academy-provider";
+import { aplus } from "@/lib/aplus-path";
 import { MOBILE_TAB_HREFS, PRIMARY_NAV } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
@@ -17,7 +18,7 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
       {PRIMARY_NAV.map((item) => {
         const active =
           pathname === item.href ||
-          (item.href !== "/start" && pathname.startsWith(item.href));
+          (item.href !== aplus("/start") && pathname.startsWith(item.href));
         const Icon = item.icon;
         return (
           <Link
@@ -44,13 +45,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const { ready, profile } = useAcademy();
   const pathname = usePathname();
   const router = useRouter();
-  const isOnboarding = pathname.startsWith("/onboarding");
+  const isOnboarding = pathname.startsWith(aplus("/onboarding"));
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     if (!ready) return;
     if (!profile?.onboardingComplete && !isOnboarding) {
-      router.replace("/onboarding");
+      router.replace(aplus("/onboarding"));
     }
   }, [ready, profile, isOnboarding, router]);
 
@@ -66,7 +67,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="flex min-h-svh bg-background">
       <aside className="hidden w-56 shrink-0 border-r bg-sidebar text-sidebar-foreground md:flex md:flex-col">
         <div className="px-3 py-3">
-          <Link href="/start" className="block">
+          <Link href="/" className="block text-xs text-muted-foreground hover:text-foreground">
+            Academy
+          </Link>
+          <Link href={aplus("/start")} className="mt-1 block">
             <div className="text-sm font-semibold tracking-tight">A+ Academy</div>
             <div className="text-xs text-muted-foreground">Start here · A+ V15</div>
           </Link>
@@ -103,7 +107,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             const Icon = item.icon;
             const active =
               pathname === item.href ||
-              (item.href !== "/start" && pathname.startsWith(item.href));
+              (item.href !== aplus("/start") && pathname.startsWith(item.href));
             return (
               <Link
                 key={item.href}

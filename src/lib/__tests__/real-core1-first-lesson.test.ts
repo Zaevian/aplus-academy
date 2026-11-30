@@ -42,7 +42,7 @@ describe("lesson 1 is real Core 1 exam content", () => {
     const steps = studySteps(fresh);
     expect(steps[0]?.href).toBe(FIRST_LESSON_HREF);
     expect(steps[0]?.status).toBe("current");
-    expect(steps.find((s) => s.href === "/course/foundation")?.status).toBe("next");
+    expect(steps.find((s) => s.href === "/a-plus/course/foundation")?.status).toBe("next");
     const resume = openingResume(fresh);
     expect(resume.source).toBe("begin");
     expect(resume.href).toBe(FIRST_LESSON_HREF);
@@ -52,7 +52,7 @@ describe("lesson 1 is real Core 1 exam content", () => {
     const progress = initialProgress();
     progress.completedLessons = [FIRST_LESSON_ID];
     const next = nextStudy(progress);
-    expect(next.href.startsWith("/course/core-1/")).toBe(true);
+    expect(next.href.startsWith("/a-plus/course/core-1/")).toBe(true);
   });
 
   it("the former orientation lesson is still reachable and optional", () => {
@@ -80,7 +80,7 @@ describe("lesson 1 is real Core 1 exam content", () => {
     expect(nextLessonAfter(last.id)?.href).toBe(FIRST_LESSON_HREF);
     expect(nextLessonAfter(fnd[0]!.id)?.href).toBe(lessonPath(fnd[1]!.id));
     // Core lessons never detour into Foundation.
-    expect(nextLessonAfter(FIRST_LESSON_ID)?.href.startsWith("/course/core-1/")).toBe(true);
+    expect(nextLessonAfter(FIRST_LESSON_ID)?.href.startsWith("/a-plus/course/core-1/")).toBe(true);
   });
 
   it("the retired overview URL redirects to lesson 1", async () => {
