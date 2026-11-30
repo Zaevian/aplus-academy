@@ -191,6 +191,7 @@ Recorded 2026-11-30 from Zae:
 ### 2026-11-30 — Completion audit
 
 - **Shipped:** `docs/academy/completion-audit.md`. The reserved curriculum stays 332 of 332 `live`. No coverage row changed in this entry.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/66
 - **Open issues:** Cloud sync and auth stay unimplemented on purpose. Progress remains in IndexedDB on this origin.
 
 ## How to resume

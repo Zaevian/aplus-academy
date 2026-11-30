@@ -43,6 +43,7 @@ Checked on 2026-11-30 against production https://aplus-academy-gules.vercel.app 
 | Stamp Electrical notes and bookmarks `electrical`, and leave A+ rows unchanged | https://github.com/Zaevian/aplus-academy/pull/63 | `5116e2bc2bbd4a13280f87f5ac2b5105bbcefe1a` |
 | Light, dark, and system controls on Electrical | https://github.com/Zaevian/aplus-academy/pull/64 | `2b4a860e11486fc23f0c78e24c515c52cd9e66f2` |
 | Electrical review queue and per-level competency exam | https://github.com/Zaevian/aplus-academy/pull/65 | `a171585afe7fc4b02d90e2003a1c63c96ada1feb` |
+| This audit | https://github.com/Zaevian/aplus-academy/pull/66 | docs only; coverage rows stay `live` |
 
 ## Left unfinished on purpose
 
