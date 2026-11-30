@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useParams } from "next/navigation";
 import { getQuestions } from "@/content/registry";
 import { ALL_OBJECTIVES } from "@/content/catalog";
-import { isCorrect, shuffle, domainWeightedSample } from "@/lib/questions";
+import { isCorrect, shuffle, saltFromId, domainWeightedSample } from "@/lib/questions";
 import { exposedQuestionIds, recordQuiz } from "@/lib/progress-actions";
 import { Button } from "@/components/ui/button";
 import { AnswerChoice, bigCheckClass } from "@/components/quiz/answer-choice";
@@ -352,7 +352,7 @@ export default function MockExamPage() {
             />
           </div>
           <ul className="space-y-3">
-            {shuffle(q.choices, q.id.length / 100).map((c, choiceIndex) => (
+            {shuffle(q.choices, saltFromId(q.id)).map((c, choiceIndex) => (
               <li key={c.id}>
                 <AnswerChoice
                   letter={choiceLetter(choiceIndex)}

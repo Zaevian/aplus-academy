@@ -7,16 +7,10 @@ import { Button } from "@/components/ui/button";
 import { AnswerChoice, bigCheckClass } from "@/components/quiz/answer-choice";
 import { MISS_LINE, choiceLetter, successLine } from "@/lib/answer-feedback";
 import { vibrateFail, vibrateSuccess } from "@/lib/haptics";
-import { shuffle, isCorrect } from "@/lib/questions";
+import { shuffle, isCorrect, saltFromId } from "@/lib/questions";
 import { completeBlock, recordAnswer } from "@/lib/progress-actions";
 import { useAcademy } from "@/components/academy-provider";
 import { ListenButton } from "@/components/voice/listen-button";
-
-function saltFromId(id: string): number {
-  let n = 0;
-  for (let i = 0; i < id.length; i++) n = (n * 31 + id.charCodeAt(i)) >>> 0;
-  return (n % 1_000_000) / 1_000_000;
-}
 
 export function KnowledgeCheck({
   blockId,

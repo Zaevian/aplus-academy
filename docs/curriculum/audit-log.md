@@ -7,6 +7,83 @@ Work path (2026-09-28 onward): **local clone** at `/tmp/aplus-academy` (Cloud Ag
 
 ---
 
+## 2026-11-30 — Answer-key rebalance and choice shuffle
+
+**Auditor/Implementer:** Miyuki
+**Branch:** `miyuki/answer-key-rebalance-2026-11-30` from `master` @ 343a490. Owner approval: push the held answer-key rebalance and the practice/mock shuffle. No other content or features.
+**Scope:** 1,862 single-answer, four-choice items (the whole bank of that shape, including 12 foundation items). 194 multi-select items were not reordered.
+
+### What changed
+- `saltFromId` moved to `src/lib/questions.ts`. Practice (`knowledge-check.tsx`), the mock exam (`exam/[core]/page.tsx`), and the ticket-shift lab now share it. The mock no longer salts with `id.length / 100`, and the lab no longer salts with `id.length / 50`.
+- `scripts/rebalance-answer-keys.ts` rotates each single-answer item so the correct text lands on a target letter. The target is a pure function of the question id and that shared shuffle, so a second run is a no-op. Question ids, stems, explanations, choice text, rationales, holdout membership, and Exam Ready gating were not changed by the rotation. Correct answer text is the same string as before. A scan for positional letter references (`option B`, `A is wrong`, and the same shapes) found none, so none were rewritten. DNS record names and drive-letter stems were left as content.
+- `scripts/reduce-longest-choice-tell.ts` plus `scripts/longest-choice-edits.json` append one reviewed clause to a single distractor on 679 items where the key was strictly the longest choice and the gap was at most 30 characters. No correct-answer text was edited, including holdout keys.
+
+### Stored keys, single-answer (a/b/c/d counts)
+
+Before, the letter was the choice id in source order.
+
+| Domain | n | Before a/b/c/d | After a/b/c/d |
+| --- | ---: | --- | --- |
+| C1-D1 | 97 | 74/23/0/0 (76.3/23.7/0/0%) | 25/24/24/24 (25.8/24.7/24.7/24.7%) |
+| C1-D2 | 221 | 176/42/3/0 (79.6/19.0/1.4/0%) | 56/55/55/55 (25.3/24.9/24.9/24.9%) |
+| C1-D3 | 243 | 64/63/57/59 (26.3/25.9/23.5/24.3%) | 61/61/61/60 (25.1/25.1/25.1/24.7%) |
+| C1-D4 | 82 | 19/20/21/22 (23.2/24.4/25.6/26.8%) | 21/21/20/20 (25.6/25.6/24.4/24.4%) |
+| C1-D5 | 177 | 39/46/46/46 (22.0/26.0/26.0/26.0%) | 45/44/44/44 (25.4/24.9/24.9/24.9%) |
+| C2-D1 | 350 | 258/72/15/5 (73.7/20.6/4.3/1.4%) | 88/88/87/87 (25.1/25.1/24.9/24.9%) |
+| C2-D2 | 328 | 312/5/5/6 (95.1/1.5/1.5/1.8%) | 82/82/83/81 (25.0/25.0/25.3/24.7%) |
+| C2-D3 | 105 | 98/5/1/1 (93.3/4.8/1.0/1.0%) | 27/26/26/26 (25.7/24.8/24.8/24.8%) |
+| C2-D4 | 247 | 242/2/1/2 (98.0/0.8/0.4/0.8%) | 62/62/62/61 (25.1/25.1/25.1/24.7%) |
+| FND-D0 | 12 | 0/10/2/0 (0/83.3/16.7/0%) | 3/3/3/3 (25/25/25/25%) |
+| All | 1862 | 1282/288/151/141 (68.9/15.5/8.1/7.6%) | 470/466/465/461 (25.2/25.0/25.0/24.8%) |
+
+Every domain is within 3 points of 25% for each letter.
+
+### Displayed key position
+
+Practice was already `saltFromId`. The mock was `id.length / 100`. After this change both use `saltFromId`, so the after column is the practice display and the mock display.
+
+| Domain | Practice before a/b/c/d | Mock before a/b/c/d | Practice and mock after a/b/c/d |
+| --- | --- | --- | --- |
+| C1-D1 | 21/28/21/27 | 24/27/23/23 | 24/24/25/24 |
+| C1-D2 | 59/59/50/53 | 61/56/62/42 | 55/56/55/55 |
+| C1-D3 | 61/52/65/65 | 65/53/62/63 | 60/61/61/61 |
+| C1-D4 | 23/21/19/19 | 19/22/21/20 | 21/21/20/20 |
+| C1-D5 | 43/47/44/43 | 46/44/42/45 | 44/45/44/44 |
+| C2-D1 | 72/93/88/97 | 60/160/58/72 | 88/87/88/87 |
+| C2-D2 | 90/80/75/83 | 73/164/86/5 | 82/82/82/82 |
+| C2-D3 | 24/31/25/25 | 1/85/14/5 | 26/26/27/26 |
+| C2-D4 | 64/59/57/67 | 84/100/61/2 | 62/62/61/62 |
+| FND-D0 | 2/4/4/2 | 1/0/1/10 | 3/3/3/3 |
+| All | 459/474/448/481 | 434/711/430/287 | 465/467/466/464 |
+
+Each letter is between 20% and 30% in every domain for both practice and the mock. The old mock put D at 5/328 in C2-D2 and 2/247 in C2-D4, and B at 85/105 in C2-D3.
+
+### Longest choice is the key
+
+Strictly longer correct text than every distractor. Before: 1,441/1,862 (77.4%). After: 762/1,862 (40.9%).
+
+| Domain | Before | After |
+| --- | ---: | ---: |
+| C1-D1 | 83/97 (85.6%) | 44/97 (45.4%) |
+| C1-D2 | 137/221 (62.0%) | 55/221 (24.9%) |
+| C1-D3 | 198/243 (81.5%) | 106/243 (43.6%) |
+| C1-D4 | 45/82 (54.9%) | 9/82 (11.0%) |
+| C1-D5 | 156/177 (88.1%) | 83/177 (46.9%) |
+| C2-D1 | 231/350 (66.0%) | 79/350 (22.6%) |
+| C2-D2 | 261/328 (79.6%) | 176/328 (53.7%) |
+| C2-D3 | 96/105 (91.4%) | 61/105 (58.1%) |
+| C2-D4 | 224/247 (90.7%) | 146/247 (59.1%) |
+| FND-D0 | 10/12 (83.3%) | 3/12 (25.0%) |
+
+**Distractors edited:** 679. **Keys edited:** 0. One candidate inside the 30-character gap, `C2-D1-O8-FILEVAULT-Q005`, was skipped: every distractor already named something FileVault does not replace, and a longer accurate clause would have become a second correct answer. Items whose key was longer by more than 30 characters were left alone. Closing that gap would have meant a long new sentence, and accuracy mattered more than pushing those domains under 45%. The overall rate is under 45%.
+
+### Left unchanged
+- Multi-select choice order and keys.
+- Question ids, holdout ids, practice-pool membership, lessons, labs, and Exam Ready gating.
+- Correct-answer strings, including every holdout key.
+
+---
+
 ## 2026-11-30 — C2-D4 Operational Procedures (220-1202 obj 4.1–4.10)
 
 **Auditor/Implementer:** Miyuki

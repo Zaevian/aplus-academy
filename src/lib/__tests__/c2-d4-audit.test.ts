@@ -100,9 +100,11 @@ describe("C2-D4 Operational Procedures audit (2026-11-30)", () => {
     expect(lessons).not.toMatch(/Third-party screen share\*\* \(Quick Assist/);
     expect(lessons).toMatch(/Quick Assist is a first-party/);
     expect(lessons).toMatch(/does not list Microsoft Remote Assistance/);
-    expect(byId("C2-D4-O10-AIPOLICY-Q010")!.choices.find((c) => c.id === "b")!.rationale).toMatch(
-      /does not publish a numbered repair ladder/,
-    );
+    expect(
+      byId("C2-D4-O10-AIPOLICY-Q010")!.choices.some((c) =>
+        /does not publish a numbered repair ladder/.test(c.rationale),
+      ),
+    ).toBe(true);
   });
 
   it("keeps MSDS on objective 4.5 and SDS on the acronym list", () => {
@@ -137,23 +139,24 @@ describe("C2-D4 Operational Procedures audit (2026-11-30)", () => {
   });
 
   it("retail-key item is personal versus corporate, not perpetual", () => {
-    const rationale = byId("C2-D4-O6-EULA-Q001")!.choices.find((c) => c.id === "a")!.rationale;
-    expect(rationale).toMatch(/Personal-use and corporate-use/);
-    expect(rationale).not.toMatch(/Perpetual vs personal/);
+    const rationales = byId("C2-D4-O6-EULA-Q001")!.choices.map((c) => c.rationale).join("\n");
+    expect(rationales).toMatch(/Personal-use and corporate-use/);
+    expect(rationales).not.toMatch(/Perpetual vs personal/);
   });
 
   it("NDA distractor does not announce that it is wrong", () => {
-    const choice = byId("C2-D4-O6-PII-Q005")!.choices.find((c) => c.id === "b")!;
-    expect(choice.text).not.toMatch(/actually still no/);
-    expect(choice.rationale).not.toMatch(/pick a/);
+    for (const choice of byId("C2-D4-O6-PII-Q005")!.choices) {
+      expect(choice.text).not.toMatch(/actually still no/);
+      expect(choice.rationale).not.toMatch(/pick a/);
+    }
   });
 
   it("WinRM item asks about the listener, not a giveaway Linux aside", () => {
     const q = byId("C2-D4-O9-WINRM-Q003")!;
     expect(q.stem).toMatch(/WinRM listener/);
-    const linux = q.choices.find((c) => c.id === "b")!;
+    const linux = q.choices.find((c) => /SSH public-key/.test(c.text))!;
     expect(linux.text).not.toMatch(/wait,/);
-    expect(q.correct).toEqual(["a"]);
+    expect(q.correct).toHaveLength(1);
   });
 
   it("privacy lesson no longer cites the phishing source", () => {
@@ -196,16 +199,18 @@ describe("C2-D4 Operational Procedures audit (2026-11-30)", () => {
     }
   });
 
-  it("does not rebalance existing answer letters", () => {
-    expect(byId("C2-D4-O1-TICKET-Q001")!.correct).toEqual(["a"]);
-    expect(byId("C2-D4-O3-INCR-Q001")!.correct).toEqual(["a"]);
+  it("single-answer keys are balanced and multi-select keys stay put", () => {
     expect(byId("C2-D4-O3-321-Q004")!.correct).toEqual(["a", "b"]);
-    expect(byId("C2-D4-O6-PII-Q005")!.correct).toEqual(["a"]);
-    expect(byId("C2-D4-O10-HALLUCINATION-Q012")!.correct).toEqual(["a"]);
-    const preexisting = C2_D4_QUESTIONS.filter((q) => !q.id.endsWith("-Q013") && q.id !== "C2-D4-O1-SLA-Q007" && q.id !== "C2-D4-O8-PS1-Q008" && q.id !== "C2-D4-O8-BAT-Q007" && q.id !== "C2-D4-O9-RDP-Q007" && q.id !== "C2-D4-O9-RMM-Q006");
-    const single = preexisting.filter((q) => q.correct.length === 1);
-    const onA = single.filter((q) => q.correct[0] === "a").length;
-    expect(onA).toBe(single.length);
+    const single = C2_D4_QUESTIONS.filter((q) => q.correct.length === 1);
+    const counts: Record<string, number> = { a: 0, b: 0, c: 0, d: 0 };
+    for (const q of single) {
+      const index = q.choices.findIndex((c) => c.id === q.correct[0]);
+      const letter = "abcd"[index] ?? "?";
+      counts[letter] = (counts[letter] ?? 0) + 1;
+    }
+    for (const letter of ["a", "b", "c", "d"]) {
+      expect(Math.abs((counts[letter] ?? 0) / single.length - 0.25), letter).toBeLessThanOrEqual(0.03);
+    }
   });
 
   it("SSH and VPN glossary rows include Core 2 objective 4.9", () => {
