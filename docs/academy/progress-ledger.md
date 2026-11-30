@@ -82,6 +82,13 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 7, generation: all 14 Level 5 lessons, `EL-LAB-GENERATOR`, Rank 5 on the Level 5 capstone. Do not claim NABCEP PVA.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. `EL-L04-M04` still waits on Level 6.
 
+
+### 2026-11-30 — Phase 7 generation
+
+- **Shipped in this branch, pending merge and production check:** All 14 Level 5 lessons and lab `EL-LAB-GENERATOR`. Rank 5, Power Systems Specialist, only after a clean pass of `EL-L05-M05-L01`. The power-angle curve is a steady sine, not a transient-stability simulator. PV is a current source with a voltage limit, not a NABCEP design. Droop is a sharing rule, not a dispatch license. Coverage for Level 5 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/generator`, confirm A+ is unchanged, then Phase 8 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Instrument transformers stay unpublished.
+
 ## How to resume
 
 1. Read the newest log entry.

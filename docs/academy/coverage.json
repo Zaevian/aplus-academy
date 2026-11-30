@@ -49,7 +49,7 @@
       "id": "EL-L05",
       "kind": "level",
       "title": "Generation",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L06",
@@ -295,7 +295,7 @@
       "title": "Conversion",
       "level": "EL-L05",
       "prerequisitesNote": "`EL-L03-M05-L02` and `EL-L02-M04-L04`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M02",
@@ -303,7 +303,7 @@
       "title": "Synchronous generators",
       "level": "EL-L05",
       "prerequisitesNote": "`EL-L05-M01-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M03",
@@ -311,7 +311,7 @@
       "title": "Other sources",
       "level": "EL-L05",
       "prerequisitesNote": "`EL-L05-M01-L01` and `EL-L01-M02-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M04",
@@ -319,7 +319,7 @@
       "title": "Holding frequency and voltage",
       "level": "EL-L05",
       "prerequisitesNote": "`EL-L05-M02-L04`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M05",
@@ -327,7 +327,7 @@
       "title": "Capstone",
       "level": "EL-L05",
       "prerequisitesNote": "last lesson of M01\u2013M04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L06-M01",
@@ -1279,7 +1279,7 @@
       "title": "Mechanical power, torque, and speed",
       "module": "EL-L05-M01",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M01-L02",
@@ -1287,7 +1287,7 @@
       "title": "Faraday and a single loop",
       "module": "EL-L05-M01",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M01-L03",
@@ -1295,7 +1295,7 @@
       "title": "Why generation and motoring are the same machine looked at two ways",
       "module": "EL-L05-M01",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M02-L01",
@@ -1303,7 +1303,7 @@
       "title": "Construction and the rotating field",
       "module": "EL-L05-M02",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M02-L02",
@@ -1311,7 +1311,7 @@
       "title": "Frequency, poles, and speed",
       "module": "EL-L05-M02",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M02-L03",
@@ -1319,7 +1319,7 @@
       "title": "Real power and torque",
       "module": "EL-L05-M02",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M02-L04",
@@ -1327,7 +1327,7 @@
       "title": "Reactive power and field current",
       "module": "EL-L05-M02",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M03-L01",
@@ -1335,7 +1335,7 @@
       "title": "The photovoltaic cell as a current source with a voltage limit",
       "module": "EL-L05-M03",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M03-L02",
@@ -1343,7 +1343,7 @@
       "title": "Wind and water as prime movers, power versus speed, no site-design claim",
       "module": "EL-L05-M03",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M03-L03",
@@ -1351,7 +1351,7 @@
       "title": "A source behind a Thevenin impedance, and what \"the grid\" is at this stage of the course",
       "module": "EL-L05-M03",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M04-L01",
@@ -1359,7 +1359,7 @@
       "title": "Droop, described as a sharing rule",
       "module": "EL-L05-M04",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M04-L02",
@@ -1367,7 +1367,7 @@
       "title": "Inertia and what a small grid feels like when a load steps",
       "module": "EL-L05-M04",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M04-L03",
@@ -1375,7 +1375,7 @@
       "title": "The quantities an operator watches, named, without a dispatch license",
       "module": "EL-L05-M04",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M05-L01",
@@ -1383,7 +1383,7 @@
       "title": "Given a load step on a single generator, say what frequency does, what field current is for, and which effects this model leaves out",
       "module": "EL-L05-M05",
       "level": "EL-L05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L06-M01-L01",
@@ -2559,7 +2559,7 @@
       "title": "EL-LAB-GENERATOR",
       "serves": "5",
       "model": "f = n\u00b7p/120 with speed in rpm, and P = \u03c4\u00b7\u03c9. A power-angle curve P = Pmax\u00b7sin(\u03b4) as a plot, not as a transient simulator.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-TRANSFORMER",
