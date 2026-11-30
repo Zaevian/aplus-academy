@@ -112,9 +112,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 10 storage and converters
 
-- **Shipped in this branch, pending merge and production check:** All 15 Level 8 lessons and all 15 Level 9 lessons. Labs `EL-LAB-BATTERY`, `EL-LAB-BUCK`, `EL-LAB-INVERTER`, and `EL-LAB-PV`. Coulomb counting clamps to 0 and 1. The buck example is 6 V and 0.3 A. The boost example is 30 V and duty 1 is refused. The inverter fundamental is 80 V peak in the linear model. The single-diode set carries 0.8 A at 0 V. Rank 8, Power Systems Engineering Specialist, only after clean passes of both `EL-L08-M06-L01` and `EL-L09-M06-L01`. Original PVA and ESIP prep items are tagged `prep-item`, cite the public NABCEP pages, and do not gate the rank. No pack is opened. Levels 10 and later have no routes. Coverage for Levels 8 and 9 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/battery`, `/electrical/labs/buck`, `/electrical/labs/inverter`, `/electrical/labs/pv`, and `/electrical/prep`, confirm a Level 10 slug returns 404, confirm A+ is unchanged, then mark these topics live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Building electrical is the next unpublished level.
+- **Shipped:** All 15 Level 8 lessons and all 15 Level 9 lessons. Labs `EL-LAB-BATTERY`, `EL-LAB-BUCK`, `EL-LAB-INVERTER`, and `EL-LAB-PV`. Coulomb counting clamps to 0 and 1. The buck example is 6 V and 0.3 A. The boost example is 30 V and duty 1 is refused. The inverter fundamental is 80 V peak in the linear model. The single-diode set carries 0.8 A at 0 V. Rank 8, Power Systems Engineering Specialist, only after clean passes of both `EL-L08-M06-L01` and `EL-L09-M06-L01`. Original PVA and ESIP prep items are tagged `prep-item`, cite the public NABCEP pages, and do not gate the rank. No pack is opened. Coverage for Levels 8 and 9, their twelve modules, 30 lessons, and four labs is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/51
+- **Merge commit:** `9ce62e66d2c58d7c0180c8338ed3f26e8a81dd52`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30, checked before the building slice reached production. `/electrical` names Level 8, Level 9, and Power Systems Engineering Specialist. `/electrical/labs/battery`, `/electrical/labs/buck`, `/electrical/labs/inverter`, `/electrical/labs/pv`, `/electrical/prep`, `/electrical/lessons/buck-converter`, and `/electrical/formulas` return 200. The battery lab says it does not open a pack. Prep says the certifications are not licenses to install. The formula page lists `Vout = D Vin` and still lists `Zbase`. `/electrical/lessons/service-feeder-branch` returned 404 at that check. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson URL returns 307. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 11, building electrical, which is the following log entry.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked.
 
 ### 2026-11-30 — Phase 11 building electrical
 
