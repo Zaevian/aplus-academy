@@ -43,7 +43,7 @@
       "id": "EL-L04",
       "kind": "level",
       "title": "Measurement",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L05",
@@ -55,7 +55,7 @@
       "id": "EL-L06",
       "kind": "level",
       "title": "Transformers and machines",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07",
@@ -279,7 +279,7 @@
       "title": "Instrument transformers",
       "level": "EL-L04",
       "prerequisitesNote": "`EL-L04-M01-L01` and `EL-L06-M01-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L04-M05",
@@ -335,7 +335,7 @@
       "title": "Transformers",
       "level": "EL-L06",
       "prerequisitesNote": "`EL-L05-M01-L02` and `EL-L02-M04-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M02",
@@ -343,7 +343,7 @@
       "title": "Induction machines",
       "level": "EL-L06",
       "prerequisitesNote": "`EL-L06-M01-L01` and `EL-L05-M01-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M03",
@@ -351,7 +351,7 @@
       "title": "Synchronous motors",
       "level": "EL-L06",
       "prerequisitesNote": "`EL-L05-M02-L04`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M04",
@@ -359,7 +359,7 @@
       "title": "DC machines",
       "level": "EL-L06",
       "prerequisitesNote": "`EL-L05-M01-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M05",
@@ -367,7 +367,7 @@
       "title": "Starting",
       "level": "EL-L06",
       "prerequisitesNote": "`EL-L06-M02-L04`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M06",
@@ -375,7 +375,7 @@
       "title": "Capstone",
       "level": "EL-L06",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M01",
@@ -1255,7 +1255,7 @@
       "title": "Why a current transformer exists",
       "module": "EL-L04-M04",
       "level": "EL-L04",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L04-M04-L02",
@@ -1263,7 +1263,7 @@
       "title": "Burden, polarity, and the open-CT hazard as knowledge, not as a lab you perform on a live CT",
       "module": "EL-L04-M04",
       "level": "EL-L04",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L04-M05-L01",
@@ -1391,7 +1391,7 @@
       "title": "Ideal transformer and turns ratio",
       "module": "EL-L06-M01",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M01-L02",
@@ -1399,7 +1399,7 @@
       "title": "Referred impedance",
       "module": "EL-L06-M01",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M01-L03",
@@ -1407,7 +1407,7 @@
       "title": "The non-ideal model: resistance, leakage, magnetizing branch",
       "module": "EL-L06-M01",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M01-L04",
@@ -1415,7 +1415,7 @@
       "title": "Polarity and three-phase connections (wye, delta) as wiring, not as a protection study",
       "module": "EL-L06-M01",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M02-L01",
@@ -1423,7 +1423,7 @@
       "title": "Rotating field and slip",
       "module": "EL-L06-M02",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M02-L02",
@@ -1431,7 +1431,7 @@
       "title": "Torque-speed curve",
       "module": "EL-L06-M02",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M02-L03",
@@ -1439,7 +1439,7 @@
       "title": "The per-phase equivalent circuit",
       "module": "EL-L06-M02",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M02-L04",
@@ -1447,7 +1447,7 @@
       "title": "Starting current versus running current",
       "module": "EL-L06-M02",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M03-L01",
@@ -1455,7 +1455,7 @@
       "title": "Motor versus generator, same machine",
       "module": "EL-L06-M03",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M03-L02",
@@ -1463,7 +1463,7 @@
       "title": "Power factor correction with a synchronous motor, and the limits",
       "module": "EL-L06-M03",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M04-L01",
@@ -1471,7 +1471,7 @@
       "title": "Commutator, back-emf, torque",
       "module": "EL-L06-M04",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M04-L02",
@@ -1479,7 +1479,7 @@
       "title": "Where DC machines still appear, and where a drive replaced them",
       "module": "EL-L06-M04",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M05-L01",
@@ -1487,7 +1487,7 @@
       "title": "Why inrush collapses a voltage",
       "module": "EL-L06-M05",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M05-L02",
@@ -1495,7 +1495,7 @@
       "title": "Reduced-voltage starting as a principle. The lab does not connect a motor",
       "module": "EL-L06-M05",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L06-M06-L01",
@@ -1503,7 +1503,7 @@
       "title": "Choose a machine model for a stated job and reject the other models with a reason",
       "module": "EL-L06-M06",
       "level": "EL-L06",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M01-L01",
@@ -2567,7 +2567,7 @@
       "title": "EL-LAB-TRANSFORMER",
       "serves": "6",
       "model": "Ideal V_1/V_2 = N_1/N_2 and referred Z' = a^2 Z. A non-ideal voltage drop at one load current.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-MOTOR",
@@ -2575,7 +2575,7 @@
       "title": "EL-LAB-MOTOR",
       "serves": "6",
       "model": "Induction-machine torque-speed from a stated per-phase equivalent circuit at several slips. The test checks slip frequency and one torque point.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-LINE",

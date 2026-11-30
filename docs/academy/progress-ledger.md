@@ -94,9 +94,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 8 machines
 
-- **Shipped in this branch, pending merge and production check:** All 15 Level 6 lessons, the two instrument-transformer lessons in `EL-L04-M04`, and labs `EL-LAB-TRANSFORMER` and `EL-LAB-MOTOR`. Referred impedance is Z' = a² Z. One induction torque point is tested on the stated circuit. The motor lab does not connect a motor. No lab control opens a current-transformer secondary. Rank 6, Electrical Engineering Student, only after a clean pass of `EL-L06-M06-L01`. Rank 4 still does not require `EL-L04-M04`. Coverage for these topics, including the Level 4 row, is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/transformer`, `/electrical/labs/motor`, and `/electrical/lessons/why-a-current-transformer`, confirm A+ is unchanged, then Phase 9 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Wye and delta are wiring, not a protection credential.
+- **Shipped:** All 15 Level 6 lessons, the two instrument-transformer lessons in `EL-L04-M04`, and labs `EL-LAB-TRANSFORMER` and `EL-LAB-MOTOR`. Referred impedance is Z' = a² Z. One induction torque point is tested on the stated circuit. The motor lab does not connect a motor. No lab control opens a current-transformer secondary. Rank 6, Electrical Engineering Student, only after a clean pass of `EL-L06-M06-L01`. Rank 4 still does not require `EL-L04-M04`. Coverage for Level 4, Level 6, the new modules and lessons, and the two labs is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/47
+- **Merge commit:** `856c9340cf5c47b6f80e8ec25c61e80d5d3c06a2`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical`, `/electrical/labs/transformer`, `/electrical/labs/motor`, and `/electrical/lessons/why-a-current-transformer` return 200. The motor lab says it does not connect a motor and does not open a current transformer. `/electrical/labs/generator` still returns 200. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 9, transmission and distribution: all 16 Level 7 lessons, `EL-LAB-LINE`, Rank 7 on the Level 7 capstone, and encyclopedia entries for concepts whose lessons are published.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Wye and delta remain wiring, not a protection credential. Per-unit is still unpublished until Phase 9.
 
 ## How to resume
 
