@@ -8,7 +8,11 @@ import {
   parallelResistance,
   powerFromCurrentAndResistance,
   powerFromVoltageAndCurrent,
+  rcChargingVolts,
+  rlChargingAmps,
   seriesResistance,
+  theveninDivider,
+  theveninLoadCurrent,
   twoLoopMeshCurrents,
   voltageDivider,
   wattHoursFromJoules,
@@ -51,6 +55,40 @@ describe("series, parallel, and a divider", () => {
   it("does not accept a wrong divider answer inside the lab tolerance", () => {
     expect(answersMatch(8, voltageDivider(12, 2, 4).acrossBottomV, 0.05)).toBe(true);
     expect(answersMatch(4, voltageDivider(12, 2, 4).acrossBottomV, 0.05)).toBe(false);
+  });
+});
+
+describe("Thévenin divider", () => {
+  it("finds Vth and Rth for 12 V, 6 Ω series, 3 Ω shunt", () => {
+    const result = theveninDivider(12, 6, 3);
+    expect(answersMatch(result.vTh, 4)).toBe(true);
+    expect(answersMatch(result.rTh, 2)).toBe(true);
+    expect(answersMatch(theveninLoadCurrent(result.vTh, result.rTh, 2), 1)).toBe(true);
+  });
+
+  it("rejects a shorted shunt", () => {
+    expect(() => theveninDivider(12, 6, 0)).toThrow(CircuitModelError);
+  });
+
+  it("does not accept a swapped divider answer", () => {
+    expect(answersMatch(8, theveninDivider(12, 6, 3).vTh, 0.05)).toBe(false);
+  });
+});
+
+describe("first-order transients", () => {
+  it("charges a capacitor to one time constant", () => {
+    const voltage = rcChargingVolts(10, 1000, 0.001, 1);
+    expect(answersMatch(voltage, 10 * (1 - Math.exp(-1)), 1e-9)).toBe(true);
+  });
+
+  it("raises inductor current to one time constant", () => {
+    const current = rlChargingAmps(10, 5, 5, 1);
+    expect(answersMatch(current, 2 * (1 - Math.exp(-1)), 1e-9)).toBe(true);
+  });
+
+  it("rejects a negative time", () => {
+    expect(() => rcChargingVolts(10, 1000, 0.001, -1)).toThrow(CircuitModelError);
+    expect(() => rlChargingAmps(10, 5, 5, -1)).toThrow(CircuitModelError);
   });
 });
 

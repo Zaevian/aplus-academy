@@ -43,7 +43,7 @@ export function AcademyLanding() {
                 </p>
               ) : (
                 <p className="text-sm">
-                  Curriculum: 1 level, {ELECTRICAL_LESSONS.length} lessons, {ELECTRICAL_LABS.length} labs.
+                  Curriculum: {ELECTRICAL_LESSONS.length} published lessons, {ELECTRICAL_LABS.length} labs. AC is not published.
                 </p>
               )}
               <p className="text-sm">

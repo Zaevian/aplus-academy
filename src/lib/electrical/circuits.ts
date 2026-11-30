@@ -119,6 +119,73 @@ export function twoLoopMeshCurrents(input: {
   return { i1, i2, iShared: i1 - i2 };
 }
 
+/** Unloaded divider: Vth across the shunt, Rth = series || shunt (ideal source shorted). */
+export function theveninDivider(
+  sourceV: number,
+  seriesOhm: number,
+  shuntOhm: number,
+): { vTh: number; rTh: number } {
+  assertFinite(sourceV, seriesOhm, shuntOhm);
+  if (seriesOhm < 0 || shuntOhm <= 0) {
+    throw new CircuitModelError("Thévenin divider resistances must be positive, and the shunt cannot be a short.");
+  }
+  const { acrossBottomV } = voltageDivider(sourceV, seriesOhm, shuntOhm);
+  return {
+    vTh: acrossBottomV,
+    rTh: parallelResistance([seriesOhm, shuntOhm]),
+  };
+}
+
+export function theveninLoadCurrent(vTh: number, rTh: number, loadOhm: number): number {
+  assertFinite(vTh, rTh, loadOhm);
+  if (loadOhm < 0 || rTh < 0) {
+    throw new CircuitModelError("Load and Thévenin resistance cannot be negative.");
+  }
+  return ohmsCurrent(vTh, rTh + loadOhm);
+}
+
+export function rcTimeConstant(resistanceOhm: number, capacitanceF: number): number {
+  assertFinite(resistanceOhm, capacitanceF);
+  if (resistanceOhm <= 0 || capacitanceF <= 0) {
+    throw new CircuitModelError("RC time constant needs a positive resistance and capacitance.");
+  }
+  return resistanceOhm * capacitanceF;
+}
+
+/** Capacitor voltage charging from 0 V toward sourceV through resistanceOhm. */
+export function rcChargingVolts(
+  sourceV: number,
+  resistanceOhm: number,
+  capacitanceF: number,
+  tSeconds: number,
+): number {
+  assertFinite(sourceV, tSeconds);
+  if (tSeconds < 0) throw new CircuitModelError("Time cannot be negative.");
+  const tau = rcTimeConstant(resistanceOhm, capacitanceF);
+  return sourceV * (1 - Math.exp(-tSeconds / tau));
+}
+
+export function rlTimeConstant(inductanceH: number, resistanceOhm: number): number {
+  assertFinite(inductanceH, resistanceOhm);
+  if (inductanceH <= 0 || resistanceOhm <= 0) {
+    throw new CircuitModelError("RL time constant needs a positive inductance and resistance.");
+  }
+  return inductanceH / resistanceOhm;
+}
+
+/** Inductor current rising from 0 A toward sourceV/resistanceOhm. */
+export function rlChargingAmps(
+  sourceV: number,
+  resistanceOhm: number,
+  inductanceH: number,
+  tSeconds: number,
+): number {
+  assertFinite(sourceV, tSeconds);
+  if (tSeconds < 0) throw new CircuitModelError("Time cannot be negative.");
+  const tau = rlTimeConstant(inductanceH, resistanceOhm);
+  return (sourceV / resistanceOhm) * (1 - Math.exp(-tSeconds / tau));
+}
+
 export function answersMatch(actual: number, expected: number, tolerance = 1e-9): boolean {
   return Math.abs(actual - expected) <= tolerance;
 }

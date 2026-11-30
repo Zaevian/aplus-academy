@@ -151,7 +151,7 @@
       "title": "Kirchhoff",
       "level": "EL-L02",
       "prerequisitesNote": "`EL-L01-M05-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M02",
@@ -159,7 +159,7 @@
       "title": "Equivalents",
       "level": "EL-L02",
       "prerequisitesNote": "`EL-L02-M01-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M03",
@@ -167,7 +167,7 @@
       "title": "Storage elements",
       "level": "EL-L02",
       "prerequisitesNote": "`EL-L02-M01-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M04",
@@ -895,7 +895,7 @@
       "title": "KCL",
       "module": "EL-L02-M01",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M01-L02",
@@ -903,7 +903,7 @@
       "title": "KVL",
       "module": "EL-L02-M01",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M01-L03",
@@ -911,7 +911,7 @@
       "title": "A two-loop circuit solved both ways",
       "module": "EL-L02-M01",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M02-L01",
@@ -919,7 +919,7 @@
       "title": "Dividers",
       "module": "EL-L02-M02",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M02-L02",
@@ -927,7 +927,7 @@
       "title": "Source transformation",
       "module": "EL-L02-M02",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M02-L03",
@@ -935,7 +935,7 @@
       "title": "Th\u00e9venin",
       "module": "EL-L02-M02",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M02-L04",
@@ -943,7 +943,7 @@
       "title": "Norton and when the equivalent hides a current limit",
       "module": "EL-L02-M02",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M03-L01",
@@ -951,7 +951,7 @@
       "title": "Capacitance and charge",
       "module": "EL-L02-M03",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M03-L02",
@@ -959,7 +959,7 @@
       "title": "RC transient",
       "module": "EL-L02-M03",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M03-L03",
@@ -967,7 +967,7 @@
       "title": "Inductance",
       "module": "EL-L02-M03",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M03-L04",
@@ -975,7 +975,7 @@
       "title": "RL transient",
       "module": "EL-L02-M03",
       "level": "EL-L02",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L02-M04-L01",
@@ -2511,7 +2511,7 @@
       "title": "EL-LAB-THEVENIN",
       "serves": "2",
       "model": "V_th and R_th seen by a load, checked against the load line.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-TRANSIENT",
@@ -2519,7 +2519,7 @@
       "title": "EL-LAB-TRANSIENT",
       "serves": "2",
       "model": "First-order RC and RL: v(t) = V(1-e^-t/\u03c4) or the dual, with \u03c4 shown.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-PHASOR",
