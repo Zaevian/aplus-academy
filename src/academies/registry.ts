@@ -26,8 +26,8 @@ export const ACADEMIES: readonly AcademyDefinition[] = [
     id: "electrical",
     name: "Electrical Academy",
     description:
-      "Level 1 and the DC circuit slice are published: charge, Ohm's law, Kirchhoff's laws, Thévenin and Norton equivalents, and first-order RC and RL transients. AC lessons are not published. Nothing here is a license to do electrical work.",
-    difficulty: "No prior study through DC transients. AC is not published.",
+      "Level 1, the DC circuit slice, and Level 3 math and physics are published. AC lessons are not published. Internal ranks are not licenses. Nothing here is a license to do electrical work.",
+    difficulty: "No prior study through DC transients and the published mathematics. AC is not published.",
     href: "/electrical",
     status: "open",
   },
