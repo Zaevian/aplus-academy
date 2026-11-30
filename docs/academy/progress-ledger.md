@@ -103,9 +103,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 9 transmission
 
-- **Shipped in this branch, pending merge and production check:** All 15 Level 7 lessons that the curriculum map and coverage file reserve, lab `EL-LAB-LINE`, per-unit in the formula library and unit tools, a knowledge tree of published prerequisites, and an encyclopedia entry for every published concept taken from that lesson's definitions part. The worked short-line magnitude and the per-unit repeat agree. Rank 7, Advanced Engineering Learner, only after a clean pass of `EL-L07-M06-L01`. The NESC lesson is not a lineworker or operator qualification. Coverage for Level 7 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/line`, `/electrical/tree`, and `/electrical/encyclopedia`, confirm A+ is unchanged, then Phase 10 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. The roadmap text says 16 Level 7 lessons; the map and coverage reserve 15, and those 15 are the ones published.
+- **Shipped:** All 15 Level 7 lessons that the curriculum map and coverage file reserve, lab `EL-LAB-LINE`, per-unit in the formula library and unit tools, a knowledge tree of published prerequisites, and an encyclopedia entry for every published concept taken from that lesson's definitions part. The worked short-line magnitude and the per-unit repeat agree. Rank 7, Advanced Engineering Learner, only after a clean pass of `EL-L07-M06-L01`. The NESC lesson is not a lineworker or operator credential. Coverage for Level 7, its six modules, 15 lessons, and the line lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/49
+- **Merge commit:** `881ee98a5e4eb8481b118ff11a24fa430eaac78d`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/`, `/electrical`, `/electrical/labs/line`, `/electrical/lessons/short-line-drop`, `/electrical/lessons/nesc-awareness`, `/electrical/tree`, `/electrical/encyclopedia`, and `/electrical/formulas` return 200. The line lab names 100 V, 0.8 lag, and says the result is not the 7 V approximation. The formula page lists `Zbase = Vbase² / Sbase`. The home page names Level 7 and Advanced Engineering Learner. A guessed lesson slug returns 404. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old `/course/laptop-serviceability` URL returns 307 toward `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 10, storage and power electronics: all 15 Level 8 lessons, all 15 Level 9 lessons, labs `EL-LAB-BATTERY`, `EL-LAB-BUCK`, `EL-LAB-INVERTER`, and `EL-LAB-PV`, Rank 8 only after both capstones, and original PVA and ESIP prep items that do not gate the rank.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. The roadmap text says 16 Level 7 lessons; the map and coverage reserve 15, and those 15 are the ones published. Rank 8 is not yet recorded.
 
 ## How to resume
 
