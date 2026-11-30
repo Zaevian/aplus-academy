@@ -3,7 +3,13 @@
 import Link from "next/link";
 import { ELECTRICAL_LABS, ELECTRICAL_LESSONS, electricalLessonHref } from "@/content/electrical";
 import { useAcademy } from "@/components/academy-provider";
-import { electricalFundamentals, electricalNovice, electricalTechnician, lessonUnlocked } from "@/lib/electrical-progress";
+import {
+  electricalFundamentals,
+  electricalNovice,
+  electricalSystemsTechnician,
+  electricalTechnician,
+  lessonUnlocked,
+} from "@/lib/electrical-progress";
 
 export default function ElectricalHome() {
   const { electricalProgress } = useAcademy();
@@ -14,12 +20,11 @@ export default function ElectricalHome() {
       <header className="space-y-2">
         <h1 className="text-2xl font-semibold">Electrical Academy</h1>
         <p className="text-sm leading-6 text-muted-foreground">
-          Level 1 is electricity basics. Level 2 now includes the DC slice and AC steady state,
-          resonance, and the Level 2 capstone. Level 3 adds the algebra on-ramp, vectors, complex
-          numbers, the RC derivative, fields, and a first look at samples. The algebra on-ramp
-          opens from the resistance lesson without Level 2. The first AC lesson stays locked until
-          complex multiplication is complete. {ELECTRICAL_LESSONS.length} lessons and{" "}
-          {ELECTRICAL_LABS.length} labs are published.
+          Level 1 is electricity basics. Level 2 includes DC circuits, AC steady state, and the
+          Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches how meters and
+          oscilloscopes load and report a circuit. Instrument transformers are not published, and
+          Rank 4 does not wait on them. {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length}{" "}
+          labs are published.
         </p>
         {electricalNovice(done) ? (
           <p className="rounded-md border p-3 text-sm">
@@ -39,6 +44,17 @@ export default function ElectricalHome() {
           <p className="text-sm text-muted-foreground">
             The Level 2 capstone, passed without a hinted attempt, records the internal rank
             Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
+        {electricalSystemsTechnician(done) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Electrical Systems Technician. Not a job title, license, or certification.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            The Level 4 capstone, passed without a hinted attempt, records the internal rank
+            Electrical Systems Technician. That rank is not a job title, license, or certification,
+            and it is not permission to open equipment.
           </p>
         )}
         {electricalTechnician(done) ? (

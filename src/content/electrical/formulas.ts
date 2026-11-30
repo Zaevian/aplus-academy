@@ -164,4 +164,25 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "the unit of the readings",
     lessonId: "EL-L03-M06-L01",
   },
+  {
+    id: "meter-loading",
+    expression: "V_meter = V · Rm / (Rs + Rm)",
+    symbols: "V open-circuit voltage, Rs source resistance, Rm meter resistance",
+    units: "volt, ohm",
+    lessonId: "EL-L04-M01-L02",
+  },
+  {
+    id: "square-rms",
+    expression: "bipolar square RMS = amplitude; sine RMS = peak / √2",
+    symbols: "amplitude is the constant level of a ±A square wave",
+    units: "the unit of the wave",
+    lessonId: "EL-L04-M02-L02",
+  },
+  {
+    id: "power-uncertainty",
+    expression: "δ(VI) = hypot(I·δV, V·δI)",
+    symbols: "independent uncertainties on a product",
+    units: "watt when V is in volts and I is in amperes",
+    lessonId: "EL-L04-M03-L02",
+  },
 ];

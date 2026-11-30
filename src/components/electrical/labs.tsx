@@ -13,7 +13,8 @@ import {
   voltageDivider,
 } from "@/lib/electrical/circuits";
 import { coulombForceOnSecond, pointChargeField } from "@/lib/electrical/math";
-import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactance } from "@/lib/electrical/ac";
+import { phasorDivide, polarOf, resonantOmega, seriesImpedance, seriesNetReactance, sineRmsFromPeak } from "@/lib/electrical/ac";
+import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -283,6 +284,64 @@ export function RlcLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Resonant ω0 in radians per second" value={omega} onChange={setOmega} />
       <Field label="Net reactance at ω = 2 in ohms" value={reactance} onChange={setReactance} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function MeterLab({ labId }: { labId: string }) {
+  const [reading, setReading] = useState("");
+  const [message, setMessage] = useState(
+    "10 V open circuit, 1000 Ω inside the source, 1000 Ω voltmeter. Enter the voltage at the meter.",
+  );
+  const expected = meterLoadedVolts(10, 1000, 1000);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (answersMatch(Number(reading), expected, 0.05)) {
+          setMessage("5 V. The meter and the source resistance are a divider. That is not the open-circuit 10 V.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Equal resistances split the 10 V in half.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Meter voltage in volts" value={reading} onChange={setReading} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function ScopeLab({ labId }: { labId: string }) {
+  const [sine, setSine] = useState("");
+  const [square, setSquare] = useState("");
+  const [message, setMessage] = useState(
+    "Enter the RMS of a sine with peak 10 V, and the RMS of a bipolar square wave of amplitude 10 V.",
+  );
+  const expectedSine = sineRmsFromPeak(10);
+  const expectedSquare = bipolarSquareRms(10);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(sine), expectedSine, 0.05) &&
+          answersMatch(Number(square), expectedSquare, 0.05);
+        if (ok) {
+          setMessage("The sine is 10/√2 V. The square wave is 10 V. The sine factor does not apply to both.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. A bipolar square wave keeps its amplitude. A sine does not.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Sine RMS in volts" value={sine} onChange={setSine} />
+      <Field label="Square-wave RMS in volts" value={square} onChange={setSquare} />
       <Button type="submit">Check</Button>
     </form>
   );

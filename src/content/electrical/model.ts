@@ -51,7 +51,9 @@ export type ElLab = {
   | "TransientLab"
   | "CoulombLab"
   | "PhasorLab"
-  | "RlcLab";
+  | "RlcLab"
+  | "MeterLab"
+  | "ScopeLab";
   description: string;
   solution: string;
   estimatedMinutes: number;

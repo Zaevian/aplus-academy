@@ -255,7 +255,7 @@
       "title": "DC meters",
       "level": "EL-L04",
       "prerequisitesNote": "`EL-L02-M02-L01` and `EL-L03-M06-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M02",
@@ -263,7 +263,7 @@
       "title": "Waveforms",
       "level": "EL-L04",
       "prerequisitesNote": "`EL-L02-M04-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M03",
@@ -271,7 +271,7 @@
       "title": "Error",
       "level": "EL-L04",
       "prerequisitesNote": "`EL-L04-M01-L03` and `EL-L03-M06-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M04",
@@ -287,7 +287,7 @@
       "title": "Capstone",
       "level": "EL-L04",
       "prerequisitesNote": "last lesson of M01\u2013M03",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M01",
@@ -1191,7 +1191,7 @@
       "title": "Ammeter, voltmeter, and where each one goes",
       "module": "EL-L04-M01",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M01-L02",
@@ -1199,7 +1199,7 @@
       "title": "Burden and meter loading",
       "module": "EL-L04-M01",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M01-L03",
@@ -1207,7 +1207,7 @@
       "title": "Range, burden, and the reading you must refuse",
       "module": "EL-L04-M01",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M02-L01",
@@ -1215,7 +1215,7 @@
       "title": "What an oscilloscope shows",
       "module": "EL-L04-M02",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M02-L02",
@@ -1223,7 +1223,7 @@
       "title": "Average, RMS, and true-RMS",
       "module": "EL-L04-M02",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M02-L03",
@@ -1231,7 +1231,7 @@
       "title": "Frequency and period from a trace",
       "module": "EL-L04-M02",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M03-L01",
@@ -1239,7 +1239,7 @@
       "title": "Accuracy, precision, and resolution",
       "module": "EL-L04-M03",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M03-L02",
@@ -1247,7 +1247,7 @@
       "title": "Combining uncertainties in a computed power",
       "module": "EL-L04-M03",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L04-M04-L01",
@@ -1271,7 +1271,7 @@
       "title": "Given a circuit and a meter model, predict the reading and the error",
       "module": "EL-L04-M05",
       "level": "EL-L04",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L05-M01-L01",
@@ -2543,7 +2543,7 @@
       "title": "EL-LAB-METER",
       "serves": "4",
       "model": "Voltmeter loading: the reading is the divider formed by the source resistance and the meter resistance.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-SCOPE",
@@ -2551,7 +2551,7 @@
       "title": "EL-LAB-SCOPE",
       "serves": "4",
       "model": "RMS of a sine and of a square wave from samples, compared with the closed form.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-GENERATOR",
