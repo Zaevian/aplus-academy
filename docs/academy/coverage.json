@@ -79,7 +79,7 @@
       "id": "EL-L10",
       "kind": "level",
       "title": "Building electrical",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L11",
@@ -527,7 +527,7 @@
       "title": "The service",
       "level": "EL-L10",
       "prerequisitesNote": "`EL-L07-M04-L01` and `EL-L01-M04-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M02",
@@ -535,7 +535,7 @@
       "title": "Grounding and bonding",
       "level": "EL-L10",
       "prerequisitesNote": "`EL-L10-M01-L01`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M03",
@@ -543,7 +543,7 @@
       "title": "Overcurrent and conductors",
       "level": "EL-L10",
       "prerequisitesNote": "`EL-L10-M01-L02` and `EL-L01-M02-L01`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M04",
@@ -551,7 +551,7 @@
       "title": "Loads and light",
       "level": "EL-L10",
       "prerequisitesNote": "`EL-L10-M03-L03` and `EL-L02-M04-L04`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M05",
@@ -559,7 +559,7 @@
       "title": "Using a code book",
       "level": "EL-L10",
       "prerequisitesNote": "`EL-L10-M02-L01` and `EL-L10-M03-L01`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M06",
@@ -567,7 +567,7 @@
       "title": "Capstone",
       "level": "EL-L10",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L11-M01",
@@ -1871,7 +1871,7 @@
       "title": "Service, feeder, branch circuit",
       "module": "EL-L10-M01",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M01-L02",
@@ -1879,7 +1879,7 @@
       "title": "Panelboard and overcurrent device as a tree",
       "module": "EL-L10-M01",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M01-L03",
@@ -1887,7 +1887,7 @@
       "title": "Single-phase versus three-phase services",
       "module": "EL-L10-M01",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M02-L01",
@@ -1895,7 +1895,7 @@
       "title": "Ground, grounded conductor, equipment grounding conductor",
       "module": "EL-L10-M02",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M02-L02",
@@ -1903,7 +1903,7 @@
       "title": "Bonding and why a bootleg ground fails the test you think it passes",
       "module": "EL-L10-M02",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M02-L03",
@@ -1911,7 +1911,7 @@
       "title": "Electrodes, named, without a field installation",
       "module": "EL-L10-M02",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M03-L01",
@@ -1919,7 +1919,7 @@
       "title": "Ampacity as a heat problem",
       "module": "EL-L10-M03",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M03-L02",
@@ -1927,7 +1927,7 @@
       "title": "Breaker and fuse curves, qualitatively",
       "module": "EL-L10-M03",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M03-L03",
@@ -1935,7 +1935,7 @@
       "title": "Voltage drop on a branch circuit",
       "module": "EL-L10-M03",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M04-L01",
@@ -1943,7 +1943,7 @@
       "title": "Demand versus connected load",
       "module": "EL-L10-M04",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M04-L02",
@@ -1951,7 +1951,7 @@
       "title": "Illumination quantities: lumen, lux, efficacy",
       "module": "EL-L10-M04",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M04-L03",
@@ -1959,7 +1959,7 @@
       "title": "Lightning and surge as energy that has to go somewhere. PE area 2",
       "module": "EL-L10-M04",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M05-L01",
@@ -1967,7 +1967,7 @@
       "title": "How the NEC is arranged, and how an adopted edition differs from the edition on a syllabus",
       "module": "EL-L10-M05",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M05-L02",
@@ -1975,7 +1975,7 @@
       "title": "NFPA 70E as a work-practice standard: shock and arc-flash boundaries as definitions",
       "module": "EL-L10-M05",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M05-L03",
@@ -1983,7 +1983,7 @@
       "title": "Hazardous locations as a classification problem (the existence of NFPA 497 and 499), not as a classifier's credential",
       "module": "EL-L10-M05",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L10-M06-L01",
@@ -1991,7 +1991,7 @@
       "title": "Given a small building load, compute feeder current and voltage drop, choose the grounding conductor's *role*, and list the code sections you would open rather than recite",
       "module": "EL-L10-M06",
       "level": "EL-L10",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L11-M01-L01",
@@ -2631,7 +2631,7 @@
       "title": "EL-LAB-FEEDER",
       "serves": "10",
       "model": "Branch-circuit voltage drop, I = P / V for a resistive load, then V_drop = I R for a stated conductor resistance.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-EV",
