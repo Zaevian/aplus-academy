@@ -19,6 +19,7 @@ import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrica
 import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from "@/lib/electrical/machines";
 import { shortLineDrop } from "@/lib/electrical/lines";
 import { resistiveCurrent, resistiveDrop } from "@/lib/electrical/building";
+import { chargeHours, chargerFeederCurrent, tripEnergyWh } from "@/lib/electrical/vehicle";
 import { stateOfCharge } from "@/lib/electrical/storage";
 import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
@@ -616,6 +617,42 @@ export function FeederLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Current in amperes" value={current} onChange={setCurrent} />
       <Field label="Drop in volts" value={drop} onChange={setDrop} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function EvLab({ labId }: { labId: string }) {
+  const [energy, setEnergy] = useState("");
+  const [hours, setHours] = useState("");
+  const [current, setCurrent] = useState("");
+  const [message, setMessage] = useState(
+    "20 kW for 1.5 hours, then a 10 kW charger, on a 240 V feeder at unity power factor. Enter energy in kWh, charge time in hours, and feeder current in amperes. This lab does not connect a vehicle.",
+  );
+  const expectedKwh = tripEnergyWh(20000, 1.5) / 1000;
+  const expectedHours = chargeHours(tripEnergyWh(20000, 1.5), 10000);
+  const expectedCurrent = chargerFeederCurrent(10000, 240, 1);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(energy), expectedKwh, 0.05) &&
+          answersMatch(Number(hours), expectedHours, 0.05) &&
+          answersMatch(Number(current), expectedCurrent, 0.1);
+        if (ok) {
+          setMessage("30 kWh, 3 hours, and about 41.7 A. Nothing here connects a vehicle.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Energy is power times time. Charge time is energy over charger power. Current is P / (V · pf).");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Trip energy in kilowatt-hours" value={energy} onChange={setEnergy} />
+      <Field label="Charge time in hours" value={hours} onChange={setHours} />
+      <Field label="Feeder current in amperes" value={current} onChange={setCurrent} />
       <Button type="submit">Check</Button>
     </form>
   );

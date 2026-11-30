@@ -25,7 +25,6 @@ describe("Electrical building", () => {
     expect(capstone).toContain("NFPA 497");
     expect(capstone).toContain("NFPA 499");
     expect(capstone).toContain("NFPA 70-2020");
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L11"))).toBe(false);
     expect(ELECTRICAL_LABS.map((lab) => lab.id)).toContain("EL-LAB-FEEDER");
     expect(electricalPowerSystemsSpecialist(["EL-L10-M06-L01"])).toBe(false);
     const questions = ELECTRICAL_QUESTIONS.filter((question) => question.lessonId.startsWith("EL-L10"));

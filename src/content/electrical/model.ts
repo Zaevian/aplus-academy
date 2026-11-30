@@ -62,7 +62,8 @@ export type ElLab = {
   | "BuckLab"
   | "InverterLab"
   | "PvLab"
-  | "FeederLab";
+  | "FeederLab"
+  | "EvLab";
   description: string;
   solution: string;
   estimatedMinutes: number;

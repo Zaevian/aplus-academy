@@ -323,4 +323,32 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "volt, ampere, ohm",
     lessonId: "EL-L10-M03-L03",
   },
+  {
+    id: "tractive-power",
+    expression: "P = F v",
+    symbols: "F force along the road, v speed",
+    units: "watt, newton, meter per second",
+    lessonId: "EL-L11-M01-L01",
+  },
+  {
+    id: "trip-energy",
+    expression: "W = P t",
+    symbols: "constant tractive or charge power over a stated time",
+    units: "watt-hour, watt, hour",
+    lessonId: "EL-L11-M01-L02",
+  },
+  {
+    id: "charge-time",
+    expression: "t = W / Pcharger",
+    symbols: "W trip energy, Pcharger the power the charger actually delivers",
+    units: "hour, watt-hour, watt",
+    lessonId: "EL-L11-M05-L01",
+  },
+  {
+    id: "charger-feeder",
+    expression: "I = P / (V · pf)",
+    symbols: "pf power factor from above 0 through 1",
+    units: "ampere, watt, volt",
+    lessonId: "EL-L11-M04-L01",
+  },
 ];

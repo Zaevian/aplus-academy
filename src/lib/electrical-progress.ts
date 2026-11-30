@@ -15,6 +15,13 @@ export const ELECTRICAL_ENGINEERING_STUDENT_LESSON = "EL-L06-M06-L01";
 export const ELECTRICAL_ADVANCED_LEARNER_LESSON = "EL-L07-M06-L01";
 export const ELECTRICAL_STORAGE_CAPSTONE = "EL-L08-M06-L01";
 export const ELECTRICAL_CONVERTER_CAPSTONE = "EL-L09-M06-L01";
+export const ELECTRICAL_BUILDING_CAPSTONE = "EL-L10-M06-L01";
+export const ELECTRICAL_VEHICLE_CAPSTONE = "EL-L11-M05-L01";
+export const ELECTRICAL_ADVANCED_POWER_CAPSTONE = "EL-L12-M06-L01";
+export const ELECTRICAL_GENERALIST_CAPSTONE = "EL-L13-M09-L01";
+export const ELECTRICAL_FEEDER_LAB = "EL-LAB-FEEDER";
+export const ELECTRICAL_VEHICLE_LAB = "EL-LAB-EV";
+export const ELECTRICAL_FAULT_LAB = "EL-LAB-FAULT";
 
 export function initialElectricalProgress(): ProgressSnapshot {
   const fresh = initialProgress();
@@ -160,5 +167,24 @@ export function electricalPowerSystemsSpecialist(completed: readonly string[]): 
   return (
     completed.includes(ELECTRICAL_STORAGE_CAPSTONE) &&
     completed.includes(ELECTRICAL_CONVERTER_CAPSTONE)
+  );
+}
+
+/**
+ * Rank 9. Level 10, 11, 12, and 13 capstones, plus the feeder, vehicle, and fault labs.
+ * The prep center is not an input.
+ */
+export function electricalSeniorEngineering(
+  lessons: readonly string[],
+  labs: readonly string[],
+): boolean {
+  return (
+    lessons.includes(ELECTRICAL_BUILDING_CAPSTONE) &&
+    lessons.includes(ELECTRICAL_VEHICLE_CAPSTONE) &&
+    lessons.includes(ELECTRICAL_ADVANCED_POWER_CAPSTONE) &&
+    lessons.includes(ELECTRICAL_GENERALIST_CAPSTONE) &&
+    labs.includes(ELECTRICAL_FEEDER_LAB) &&
+    labs.includes(ELECTRICAL_VEHICLE_LAB) &&
+    labs.includes(ELECTRICAL_FAULT_LAB)
   );
 }

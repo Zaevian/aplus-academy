@@ -128,6 +128,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 12, electric vehicles: all 11 Level 11 lessons and `EL-LAB-EV`. Rank 9 stays locked.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Sandbox, flashcards, the rest of the certification center, and the Level 14 capstone are still unpublished.
 
+### 2026-11-30 — Phase 12 electric vehicles
+
+- **Shipped in this branch, pending merge and production check:** All 11 Level 11 lessons and lab `EL-LAB-EV`. The locked set is 20 kW for 1.5 h = 30 kWh, 30 kWh at 10 kW = 3 h, and 10 kW at 240 V and unity power factor ≈ 41.7 A. Vehicle-to-grid calls the Level 9 inverter peak. Charging is stated as watts and amperes. Rank 9, Senior Engineering Knowledge, requires the Level 10, 11, 12, and 13 capstones plus the feeder, vehicle, and fault labs, so this slice does not award it. No automotive or installer credential is claimed. Levels 12 and later have no routes. Coverage for Level 11 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/ev` and `/electrical/lessons/tractive-force`, confirm a Level 12 slug returns 404, confirm A+ is unchanged, then mark these topics live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Levels 12 and 13 ship. The fault lab is still unpublished.
+
 ## How to resume
 
 1. Read the newest log entry.
