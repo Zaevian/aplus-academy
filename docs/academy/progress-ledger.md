@@ -121,9 +121,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 11 building electrical
 
-- **Shipped in this branch, pending merge and production check:** All 16 Level 10 lessons and lab `EL-LAB-FEEDER`. The resistive example is 2400 W at 240 V, which is 10 A, and 10 A through 0.2 Ω, which is 2 V. Lessons name NFPA 70, NFPA 70E, NFPA 497, and NFPA 499 as documents to open. The PE specification's NFPA 70-2020 edition is named, and the lessons say an adopted edition can differ. No ampacity table, boundary distance, or hazardous-location classification is given. The capstone does not award Rank 9 and does not qualify the learner to install or to classify a hazardous location. Levels 11 and later have no routes. Coverage for Level 10 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/feeder` and `/electrical/lessons/building-capstone`, confirm a Level 11 slug returns 404, confirm A+ is unchanged, then mark these topics live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Electric vehicles are the next unpublished level.
+- **Shipped:** All 16 Level 10 lessons and lab `EL-LAB-FEEDER`. The resistive example is 2400 W at 240 V, which is 10 A, and 10 A through 0.2 Ω, which is 2 V. Lessons name NFPA 70, NFPA 70E, NFPA 497, and NFPA 499 as documents to open. The PE specification's NFPA 70-2020 edition is named, and the lessons say an adopted edition can differ. No ampacity table, boundary distance, or hazardous-location classification is given. The capstone does not award Rank 9 and does not qualify the learner to install or to classify a hazardous location. Coverage for Level 10, its six modules, 16 lessons, and the feeder lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/52
+- **Merge commit:** `26ef620505ac51fde56aa7b2637ae7fd077cfcf9`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` names Level 10 and says the capstone does not award Rank 9 or qualify the learner to install or to classify a hazardous location. `/electrical/labs/feeder` returns 200 and names 2400 W at 240 V through 0.2 Ω, and says the result is not a code verdict. `/electrical/lessons/service-feeder-branch` and `/electrical/lessons/nec-arrangement` return 200. `/electrical/lessons/building-capstone` returns 200 and stays closed until its prerequisites. `/electrical/lessons/tractive-force` returns 404. `/electrical/labs/battery` and `/electrical/labs/line` still return 200. The formula page lists `I = P / V` and `Vdrop = I R`. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson URL returns 307. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 12, electric vehicles: all 11 Level 11 lessons and `EL-LAB-EV`. Rank 9 stays locked.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Sandbox, flashcards, the rest of the certification center, and the Level 14 capstone are still unpublished.
 
 ## How to resume
 
