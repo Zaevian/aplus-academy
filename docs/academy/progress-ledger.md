@@ -130,9 +130,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 12 electric vehicles
 
-- **Shipped in this branch, pending merge and production check:** All 11 Level 11 lessons and lab `EL-LAB-EV`. The locked set is 20 kW for 1.5 h = 30 kWh, 30 kWh at 10 kW = 3 h, and 10 kW at 240 V and unity power factor ≈ 41.7 A. Vehicle-to-grid calls the Level 9 inverter peak. Charging is stated as watts and amperes. Rank 9, Senior Engineering Knowledge, requires the Level 10, 11, 12, and 13 capstones plus the feeder, vehicle, and fault labs, so this slice does not award it. No automotive or installer credential is claimed. Levels 12 and later have no routes. Coverage for Level 11 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/ev` and `/electrical/lessons/tractive-force`, confirm a Level 12 slug returns 404, confirm A+ is unchanged, then mark these topics live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Levels 12 and 13 ship. The fault lab is still unpublished.
+- **Shipped:** All 11 Level 11 lessons and lab `EL-LAB-EV`. The locked set is 20 kW for 1.5 h = 30 kWh, 30 kWh at 10 kW = 3 h, and 10 kW at 240 V and unity power factor ≈ 41.7 A. Vehicle-to-grid calls the Level 9 inverter peak. Charging is stated as watts and amperes. Rank 9 is not awarded by this slice. Coverage for Level 11, its five modules, 11 lessons, and the vehicle lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/55
+- **Merge commit:** `1e5bde65df8c501b88f20b124bc758d4b6046f04`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30, checked before the advanced-power deploy. `/electrical` names Level 11, Rank 9, and Senior Engineering Knowledge. `/electrical/labs/ev` returns 200 and names 20 kW, 1.5 hours, 10 kW, 240 V, unity power factor, and says the lab does not connect a vehicle. `/electrical/lessons/tractive-force` returns 200. `/electrical/lessons/bolted-three-phase-fault` returned 404 at that check. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson URL returns 307. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 13, advanced power, which is the following log entry.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Level 13 ships.
 
 ### 2026-11-30 — Phase 13 advanced power
 
