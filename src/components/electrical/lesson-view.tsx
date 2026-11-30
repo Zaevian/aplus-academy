@@ -2,10 +2,11 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { ElLesson, ElQuestion } from "@/content/electrical/model";
+import type { ElLesson } from "@/content/electrical/model";
 import { getElectricalQuestion } from "@/content/electrical";
 import { useAcademy } from "@/components/academy-provider";
 import { ELECTRICAL_LABS } from "@/content/electrical";
+import { displayedChoices } from "@/lib/choice-order";
 import {
   clearElectricalBlock,
   completeElectricalBlock,
@@ -14,18 +15,6 @@ import {
 } from "@/lib/electrical-progress";
 import { addNote, toggleLessonBookmark } from "@/lib/progress-actions";
 import { Button } from "@/components/ui/button";
-
-function salt(id: string): number {
-  let hash = 0;
-  for (const char of id) hash = (hash * 33 + char.charCodeAt(0)) >>> 0;
-  return hash;
-}
-
-function orderedChoices(question: ElQuestion) {
-  return [...question.choices].sort(
-    (a, b) => ((salt(question.id) ^ salt(a.id)) - (salt(question.id) ^ salt(b.id))),
-  );
-}
 
 function visibleCount(parts: ElLesson["parts"], completed: Set<string>): number {
   const conceptual = parts.find((part) => part.kind === "check" && part.role === "conceptual");
@@ -203,7 +192,7 @@ function CheckBlock({
     );
   }
   if (!question) return null;
-  const choices = orderedChoices(question);
+  const choices = displayedChoices(question.id, question.choices);
 
   async function submit() {
     if (!selected || !question) return;
@@ -278,7 +267,7 @@ function RetrievalBlock({
       <p className="text-sm leading-6">{body}</p>
       <p className="text-sm">{question.stem}</p>
       <ul className="space-y-2">
-        {orderedChoices(question).map((choice) => (
+        {displayedChoices(question.id, question.choices).map((choice) => (
           <li key={choice.id}>
             <button
               type="button"

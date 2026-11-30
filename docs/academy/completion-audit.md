@@ -20,7 +20,8 @@ Checked on 2026-11-30 against production https://aplus-academy-gules.vercel.app 
 | --- | --- | --- |
 | Every lesson uses the 20-part standard | Met | 213 published lessons. Each part list is 12 prose parts, a conceptual check, prose, a lab connection, prose, a graded check, two prose parts, and retrieval. A script over `ELECTRICAL_LESSONS` reported zero shape problems. |
 | Every level is published | Met | 14 levels. Counts: L1 15, L2 19, L3 18, L4 11, L5 14, L6 15, L7 15, L8 15, L9 15, L10 16, L11 11, L12 16, L13 23, L14 10. |
-| Question stems, keys, and choices | Met | 2130 electrical questions. Every stem trims to more than 8 characters. Every keyed choice id is `a`. No question repeats a choice text. |
+| Question stems, keys, and choices | Met | 2130 electrical questions. Every stem trims to more than 8 characters. Every stored keyed choice id is `a`. No question repeats a choice text. Display order is the next row. |
+| Answer position and length bias | Met | Stored order put the key first on 2130/2130 exam items (100% letter a). The lesson view used a separate XOR sort: a 521 (24.5%), b 547 (25.7%), c 541 (25.4%), d 521 (24.5%). Lesson checks, the retrieval block, the exam, and the prep list now call `displayedChoices`, which shuffles with `saltFromId`. Lesson and exam display: a 533/2130 (25.0%), b 526/2130 (24.7%), c 538/2130 (25.3%), d 533/2130 (25.0%). Each letter is between 20% and 30% in both views (`electrical-choice-display.test.ts`). The key is strictly the longest choice on 870/2130 items (40.8%). That is under 45%, so no distractor was lengthened and no correct-answer text changed. Flashcards and the review queue reveal the keyed sentence. They do not list options. |
 | No placeholder lesson or question copy | Met | Lesson and question JSON do not contain `lorem ipsum`, `todo add`, `placeholder`, `tbd`, or `coming soon`. An unknown lesson slug returns 404. |
 | 22 labs use tested math | Met | All 22 lab ids, including `EL-LAB-CITY`, appear in unit tests under `src/lib/electrical/__tests__/` and the content tests. |
 | City sandbox math | Met | Defaults of 200,000 people, 10 kWh per person per day, and load factor 0.5 produce 2,000,000 kWh/day and a peak of 166,667 kW. The result fields are energy, average power, peak power, current, and loss. Production `/electrical/labs/city` returns 200 and says the model does not recommend a substation. |
@@ -44,6 +45,7 @@ Checked on 2026-11-30 against production https://aplus-academy-gules.vercel.app 
 | Light, dark, and system controls on Electrical | https://github.com/Zaevian/aplus-academy/pull/64 | `2b4a860e11486fc23f0c78e24c515c52cd9e66f2` |
 | Electrical review queue and per-level competency exam | https://github.com/Zaevian/aplus-academy/pull/65 | `a171585afe7fc4b02d90e2003a1c63c96ada1feb` |
 | This audit | https://github.com/Zaevian/aplus-academy/pull/66 | docs only; coverage rows stay `live` |
+| Shared `saltFromId` shuffle for Electrical lesson, exam, and prep | https://github.com/Zaevian/aplus-academy/pull/67 | display only; stored keys and correct text stay the same |
 
 ## Left unfinished on purpose
 

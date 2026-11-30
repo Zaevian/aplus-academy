@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ELECTRICAL_LESSONS, getElectricalQuestion } from "@/content/electrical";
+import { displayedChoices } from "@/lib/choice-order";
 import {
   ELECTRICAL_ADVANCED_LEARNER_LESSON,
   ELECTRICAL_ADVANCED_POWER_CAPSTONE,
@@ -83,7 +84,7 @@ export default function ElectricalExamPage() {
         {questions.map((question, index) => (
           <li key={question.id} className="space-y-2 rounded-lg border p-3 text-sm">
             <p className="font-medium">{index + 1}. {question.stem}</p>
-            {question.choices.map((choice) => (
+            {displayedChoices(question.id, question.choices).map((choice) => (
               <label key={choice.id} className="flex min-h-11 items-center gap-2">
                 <input
                   type="radio"

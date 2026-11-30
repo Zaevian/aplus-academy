@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { ELECTRICAL_LESSONS, getElectricalQuestion } from "@/content/electrical";
+import { displayedChoices } from "@/lib/choice-order";
+import { ELECTRICAL_NOVICE_LESSON } from "@/lib/electrical-progress";
 
 test("Electrical review and competency exam render", async ({ page }) => {
   await page.goto("/electrical/review");
@@ -8,6 +11,30 @@ test("Electrical review and competency exam render", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Competency exam" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Score this sitting" })).toBeVisible();
   await expect(page.getByText("This sitting does not record the rank.")).toHaveCount(0);
+});
+
+test("Electrical exam does not put the key first on every item", async ({ page }) => {
+  const lesson = ELECTRICAL_LESSONS.find((item) => item.id === ELECTRICAL_NOVICE_LESSON);
+  const graded = lesson?.parts.find((part) => part.kind === "check" && part.role === "graded");
+  if (!lesson || !graded || graded.kind !== "check") throw new Error("missing Level 1 graded check");
+  const questions = graded.questionIds.map((id) => {
+    const question = getElectricalQuestion(id);
+    if (!question) throw new Error(id);
+    return question;
+  });
+  await page.goto("/electrical/exam");
+  const items = page.locator("ol > li");
+  await expect(items).toHaveCount(questions.length);
+  let firstIsKey = 0;
+  for (let index = 0; index < questions.length; index += 1) {
+    const question = questions[index]!;
+    const shown = displayedChoices(question.id, question.choices);
+    const key = question.choices.find((choice) => choice.id === question.correct[0])?.text ?? "";
+    const labels = items.nth(index).locator("label");
+    await expect(labels.first()).toHaveText(shown[0]?.text ?? "");
+    if ((await labels.first().innerText()).trim() === key) firstIsKey += 1;
+  }
+  expect(firstIsKey).toBeLessThan(questions.length);
 });
 
 test("Electrical theme buttons set light and dark", async ({ page }) => {
