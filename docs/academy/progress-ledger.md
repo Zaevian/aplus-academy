@@ -75,9 +75,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 6 measurement
 
-- **Shipped in this branch, pending merge and production check:** Nine Level 4 lessons in `EL-L04-M01`, `EL-L04-M02`, `EL-L04-M03`, and `EL-L04-M05`. Labs `EL-LAB-METER` and `EL-LAB-SCOPE`. Rank 4, Electrical Systems Technician, only after a clean pass of `EL-L04-M05-L01`. `EL-L04-M04` has no route and is not required for the rank. Coverage for these topics is `reviewed`. The Level 4 row stays `planned` because instrument transformers are unpublished.
-- **Next:** merge on green CI, verify `/electrical/labs/meter` and `/electrical/labs/scope`, confirm A+ is unchanged, then Phase 7 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+- **Shipped:** Nine Level 4 lessons in `EL-L04-M01`, `EL-L04-M02`, `EL-L04-M03`, and `EL-L04-M05`. Labs `EL-LAB-METER` and `EL-LAB-SCOPE`. Rank 4, Electrical Systems Technician, only after a clean pass of `EL-L04-M05-L01`. `EL-L04-M04` has no route and is not required for the rank. Coverage for the four modules, nine lessons, and two labs is `live`. The Level 4 row stays `planned` because instrument transformers are unpublished.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/43
+- **Merge commit:** `002b1674bcb8f2040986c5c3630fd118dc97bf41`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical`, `/electrical/lessons/ammeter-and-voltmeter`, `/electrical/labs/meter`, and `/electrical/labs/scope` return 200. A guessed instrument-transformer lesson URL returns 404. `/electrical/labs/phasor` still returns 200. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 7, generation: all 14 Level 5 lessons, `EL-LAB-GENERATOR`, Rank 5 on the Level 5 capstone. Do not claim NABCEP PVA.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. `EL-L04-M04` still waits on Level 6.
 
 ## How to resume
 
