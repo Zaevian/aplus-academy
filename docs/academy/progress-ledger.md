@@ -48,9 +48,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 3 DC circuits
 
-- **Shipped in this branch, pending merge and production check:** Level 2 modules M01–M03, eleven lessons, labs `EL-LAB-THEVENIN` and `EL-LAB-TRANSIENT`. AC modules and the Level 2 capstone are not published. Rank 2 is not awarded. Coverage for these topics is `reviewed` until production is checked.
-- **Next:** merge on green CI, verify `/electrical` and the new labs, confirm A+ is unchanged, then Phase 4 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+- **Shipped:** Level 2 modules M01–M03, eleven lessons in the 20-part structure, labs `EL-LAB-THEVENIN` and `EL-LAB-TRANSIENT`. AC modules `EL-L02-M04` through `EL-L02-M06` have no routes. Rank 2 is not awarded. Coverage for the three modules, eleven lessons, and two labs is `live`. The Level 2 row itself stays `planned` because AC is unpublished.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/37
+- **Merge commit:** `371679d6767f868fc0d9f79262720e6552cdb073`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` returns 200 and names Kirchhoff, Thévenin, and the unpublished AC modules. `/electrical/lessons/kirchhoff-current-law`, `/electrical/labs/thevenin`, and `/electrical/labs/transient` return 200. A guessed AC lesson URL returns 404. `/` links to `/electrical`. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 4, all 18 Level 3 lessons, `EL-LAB-COULOMB`, formula and unit tools only for published relations, Rank 3 on `EL-L03-M07-L01`. The algebra on-ramp stays reachable from `EL-L01-M02-L01` without Level 2. Do not publish AC.
+- **Open issues:** 308 redirects still wait. Rank 2 stays locked until the Level 2 capstone. Cloud sync is still absent.
 
 ## How to resume
 
