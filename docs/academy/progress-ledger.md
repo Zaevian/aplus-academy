@@ -39,8 +39,11 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 2 Electrical Level 1
 
-- **Shipped in this branch, pending merge and production check:** `/electrical` with all 15 Level 1 lessons in the 20-part structure, conceptual and graded checks, and labs `EL-LAB-OHM`, `EL-LAB-SERIES-PARALLEL`, and `EL-LAB-KCL`. Lab numbers come from `src/lib/electrical/circuits.ts`, which has unit tests. Electrical progress is a separate Dexie row `electrical`, so A+ restart does not clear it. The landing card links to `/electrical`. Coverage for these topics is `reviewed` until production is checked, then `live`.
-- **Next:** merge on green CI, verify production, then Phase 3 (DC circuits, Level 2 modules M01–M03). Do not publish AC lessons in that phase.
+- **Shipped:** `/electrical` with all 15 Level 1 lessons in the 20-part structure, conceptual and graded checks, and labs `EL-LAB-OHM`, `EL-LAB-SERIES-PARALLEL`, and `EL-LAB-KCL`. Lab numbers come from `src/lib/electrical/circuits.ts`. Electrical progress is Dexie row `electrical`. The landing card links to `/electrical`. Coverage for Level 1, its five modules, 15 lessons, and three labs is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/35
+- **Merge commit:** `41a7fed85f47c74a42d924fdf6d5d7f5062e3973`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` and `/electrical/lessons/charge-and-the-coulomb` and `/electrical/labs/ohm` return 200. `/` links to `/electrical` and does not say "In development". A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 3, DC circuits only: Level 2 modules M01–M03, labs `EL-LAB-THEVENIN` and `EL-LAB-TRANSIENT`. No AC lesson routes. Rank 2 stays locked.
 - **Open issues:** 308 redirects still wait. Ranks other than Electrical Novice are not implemented. Cloud sync is still absent.
 
 ## How to resume
