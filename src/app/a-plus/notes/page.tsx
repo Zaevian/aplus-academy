@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useAcademy } from "@/components/academy-provider";
 import {
+  belongsToAcademy,
   bookmarkHref,
   deleteBookmark,
   deleteNote,
@@ -13,6 +14,8 @@ import { Button } from "@/components/ui/button";
 
 export default function NotesPage() {
   const { notes, bookmarks } = useAcademy();
+  const aplusNotes = notes.filter((note) => belongsToAcademy(note, "a-plus"));
+  const aplusBookmarks = bookmarks.filter((bookmark) => belongsToAcademy(bookmark, "a-plus"));
   const [body, setBody] = useState("");
   const [editing, setEditing] = useState<string | null>(null);
 
@@ -22,12 +25,12 @@ export default function NotesPage() {
       <section>
         <h2 className="font-medium">Bookmarks</h2>
         <ul className="mt-2 space-y-1 text-sm">
-          {bookmarks.length === 0 ? (
+          {aplusBookmarks.length === 0 ? (
             <li className="text-muted-foreground">
               None yet. Open a lesson and tap Bookmark.
             </li>
           ) : (
-            bookmarks.map((b) => (
+            aplusBookmarks.map((b) => (
               <li
                 key={b.id}
                 className="flex min-h-11 items-center justify-between gap-2 rounded border px-2"
@@ -76,12 +79,12 @@ export default function NotesPage() {
           </Button>
         </form>
         <ul className="mt-2 space-y-2 text-sm">
-          {notes.length === 0 ? (
+          {aplusNotes.length === 0 ? (
             <li className="text-muted-foreground">
               No notes yet. Add one here or from a lesson.
             </li>
           ) : (
-            notes.map((n) => (
+            aplusNotes.map((n) => (
               <li key={n.id} className="rounded border p-2">
                 <div className="text-xs text-muted-foreground">{n.targetId}</div>
                 <p className="whitespace-pre-wrap">{n.body}</p>
