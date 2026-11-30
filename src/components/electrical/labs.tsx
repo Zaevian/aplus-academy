@@ -18,6 +18,8 @@ import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
 import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrical/generation";
 import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from "@/lib/electrical/machines";
 import { shortLineDrop } from "@/lib/electrical/lines";
+import { stateOfCharge } from "@/lib/electrical/storage";
+import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
 import { Button } from "@/components/ui/button";
 
@@ -475,6 +477,114 @@ export function LineLab({ labId }: { labId: string }) {
     >
       <p className="text-sm">{message}</p>
       <Field label="Sending magnitude in volts" value={magnitude} onChange={setMagnitude} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function BatteryLab({ labId }: { labId: string }) {
+  const [soc, setSoc] = useState("");
+  const [message, setMessage] = useState(
+    "Start at 0.8, discharge 20 A for 2 hours, capacity 100 Ah. Enter the clamped state of charge. This lab does not open a pack.",
+  );
+  const expected = stateOfCharge({ start: 0.8, currentA: 20, hours: 2, capacityAh: 100 });
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (answersMatch(Number(soc), expected, 0.001)) {
+          setMessage("0.4. Counting stopped at the clamp only if the result had left 0 to 1. Nothing here opens a pack.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Subtract current times hours, divided by ampere-hours, from 0.8.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="State of charge" value={soc} onChange={setSoc} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function BuckLab({ labId }: { labId: string }) {
+  const [voltage, setVoltage] = useState("");
+  const [ripple, setRipple] = useState("");
+  const [message, setMessage] = useState(
+    "12 V input, duty 0.5, period 10 µs, inductance 100 µH. Enter the ideal output voltage and the inductor current ripple.",
+  );
+  const expectedV = buckVoltage(12, 0.5);
+  const expectedI = buckCurrentRipple({ inputVoltage: 12, duty: 0.5, periodS: 1e-5, inductanceH: 1e-4 });
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok = answersMatch(Number(voltage), expectedV, 0.01) && answersMatch(Number(ripple), expectedI, 0.01);
+        if (ok) {
+          setMessage("6 V and 0.3 A. Resistance and discontinuous current were left out.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Output is duty times input. Ripple is (Vin − Vout) D T / L.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Output voltage in volts" value={voltage} onChange={setVoltage} />
+      <Field label="Current ripple in amperes" value={ripple} onChange={setRipple} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function InverterLab({ labId }: { labId: string }) {
+  const [peak, setPeak] = useState("");
+  const [message, setMessage] = useState(
+    "Linear full-bridge model, modulation index 0.8, DC link 100 V. Enter the fundamental peak. This is not an RMS value, and the model stops above an index of 1.",
+  );
+  const expected = inverterFundamentalPeak(0.8, 100);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (answersMatch(Number(peak), expected, 0.05)) {
+          setMessage("80 V peak. The same number is not an RMS, and an index above 1 is outside this model.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Peak is modulation index times the DC link.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Fundamental peak in volts" value={peak} onChange={setPeak} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function PvLab({ labId }: { labId: string }) {
+  const [current, setCurrent] = useState("");
+  const [message, setMessage] = useState(
+    "Single-diode set: photocurrent 0.8 A, saturation 1e-7 A, thermal voltage 0.04 V. Enter the current at 0 V. This is not an array design.",
+  );
+  const expected = singleDiodeCurrent({ voltage: 0, photoCurrentA: 0.8, saturationA: 1e-7, thermalVoltage: 0.04 });
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (answersMatch(Number(current), expected, 0.001)) {
+          setMessage("0.8 A. At zero voltage the exponential term vanishes and the photocurrent remains.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. At 0 V the current is the photocurrent of this set.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Current at 0 V, in amperes" value={current} onChange={setCurrent} />
       <Button type="submit">Check</Button>
     </form>
   );

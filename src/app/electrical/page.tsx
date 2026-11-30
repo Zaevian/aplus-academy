@@ -6,6 +6,7 @@ import { useAcademy } from "@/components/academy-provider";
 import {
   electricalAdvancedLearner,
   electricalEngineeringStudent,
+  electricalPowerSystemsSpecialist,
   electricalFundamentals,
   electricalNovice,
   electricalPowerSpecialist,
@@ -24,8 +25,10 @@ export default function ElectricalHome() {
         <h1 className="text-2xl font-semibold">Electrical Academy</h1>
         <p className="text-sm leading-6 text-muted-foreground">
           Level 1 is electricity basics. Level 2 includes DC circuits, AC steady state, and the
-          Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches meters and waveforms. Level 5 teaches generation. Level 6 teaches machines. Level 7 teaches short lines, per-unit, and utility
-          arrangement. The NESC lesson is not a lineworker or operator qualification.{" "}
+          Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches meters and waveforms. Level 5 teaches generation.           Level 6 teaches machines. Level 7 teaches short lines, per-unit, and utility
+          arrangement. The NESC lesson is not a lineworker or operator qualification. Level 8
+          teaches cells and storage jobs. Level 9 teaches rectifiers, converters, inverters, and
+          a photovoltaic curve. Rank 8 waits on both capstones. The prep center does not gate it.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
@@ -46,6 +49,17 @@ export default function ElectricalHome() {
           <p className="text-sm text-muted-foreground">
             The Level 2 capstone, passed without a hinted attempt, records the internal rank
             Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
+        {electricalPowerSystemsSpecialist(done) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Power Systems Engineering Specialist. Not a job title, license, or certification.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            Clean passes of the storage capstone and the converter capstone record the internal rank
+            Power Systems Engineering Specialist. That rank is not a job title, license, or certification,
+            and it is not a NABCEP credential or a license to install. The prep center is not required.
           </p>
         )}
         {electricalAdvancedLearner(done) ? (

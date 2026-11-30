@@ -6,9 +6,7 @@ export type FormulaEntry = {
   lessonId: string;
 };
 
-/**
- * Relations whose deriving lesson is published. Per-unit is absent until that lesson exists.
- */
+/** Relations whose deriving lesson is published. */
 export const FORMULAS: readonly FormulaEntry[] = [
   {
     id: "ohm",
@@ -240,5 +238,75 @@ export const FORMULAS: readonly FormulaEntry[] = [
     symbols: "per-unit impedance is ohms divided by Zbase",
     units: "ohm, volt, voltampere",
     lessonId: "EL-L07-M02-L01",
+  },
+  {
+    id: "c-rate",
+    expression: "C-rate = I / capacity",
+    symbols: "I discharge current, capacity in ampere-hours",
+    units: "1/hour when current is in amperes and capacity is in ampere-hours",
+    lessonId: "EL-L08-M01-L02",
+  },
+  {
+    id: "state-of-charge",
+    expression: "SOC = start − I t / capacity, clamped to 0–1",
+    symbols: "positive I discharges. Perfect coulomb counting",
+    units: "fraction, ampere, hour, ampere-hour",
+    lessonId: "EL-L08-M02-L02",
+  },
+  {
+    id: "cell-energy",
+    expression: "W = V × capacity",
+    symbols: "V cell or block voltage, capacity in ampere-hours",
+    units: "watt-hour, volt, ampere-hour",
+    lessonId: "EL-L08-M04-L01",
+  },
+  {
+    id: "buck",
+    expression: "Vout = D Vin",
+    symbols: "D duty cycle in the ideal continuous model",
+    units: "volt",
+    lessonId: "EL-L09-M02-L01",
+  },
+  {
+    id: "buck-ripple",
+    expression: "Δi = (Vin − Vout) D T / L",
+    symbols: "T switching period, L inductance, continuous conduction",
+    units: "ampere, volt, second, henry",
+    lessonId: "EL-L09-M02-L01",
+  },
+  {
+    id: "boost",
+    expression: "Vout = Vin / (1 − D)",
+    symbols: "ideal continuous boost. Undefined at D = 1",
+    units: "volt",
+    lessonId: "EL-L09-M02-L02",
+  },
+  {
+    id: "full-wave-average",
+    expression: "Vavg = 2 Vpeak / π",
+    symbols: "full-wave rectified sine, diode drop omitted from this average",
+    units: "volt",
+    lessonId: "EL-L09-M01-L02",
+  },
+  {
+    id: "six-pulse",
+    expression: "Vdc = (3 √2 / π) Vll",
+    symbols: "ideal six-pulse average, Vll line-to-line RMS",
+    units: "volt",
+    lessonId: "EL-L09-M01-L03",
+  },
+  {
+    id: "inverter-peak",
+    expression: "Vpeak = ma × Vdc",
+    symbols: "linear full-bridge model, ma from 0 through 1",
+    units: "volt",
+    lessonId: "EL-L09-M03-L02",
+  },
+  {
+    id: "volts-per-hertz",
+    expression: "V / f = constant",
+    symbols: "simple drive model. Low-speed boost is not included",
+    units: "volt, hertz",
+    lessonId: "EL-L09-M04-L01",
   },
 ];

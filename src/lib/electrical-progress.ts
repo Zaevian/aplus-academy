@@ -13,6 +13,8 @@ export const ELECTRICAL_SYSTEMS_TECHNICIAN_LESSON = "EL-L04-M05-L01";
 export const ELECTRICAL_POWER_SPECIALIST_LESSON = "EL-L05-M05-L01";
 export const ELECTRICAL_ENGINEERING_STUDENT_LESSON = "EL-L06-M06-L01";
 export const ELECTRICAL_ADVANCED_LEARNER_LESSON = "EL-L07-M06-L01";
+export const ELECTRICAL_STORAGE_CAPSTONE = "EL-L08-M06-L01";
+export const ELECTRICAL_CONVERTER_CAPSTONE = "EL-L09-M06-L01";
 
 export function initialElectricalProgress(): ProgressSnapshot {
   const fresh = initialProgress();
@@ -151,4 +153,12 @@ export function electricalEngineeringStudent(completed: readonly string[]): bool
 
 export function electricalAdvancedLearner(completed: readonly string[]): boolean {
   return completed.includes(ELECTRICAL_ADVANCED_LEARNER_LESSON);
+}
+
+/** Rank 8. Both capstones, and nothing from the prep center. */
+export function electricalPowerSystemsSpecialist(completed: readonly string[]): boolean {
+  return (
+    completed.includes(ELECTRICAL_STORAGE_CAPSTONE) &&
+    completed.includes(ELECTRICAL_CONVERTER_CAPSTONE)
+  );
 }

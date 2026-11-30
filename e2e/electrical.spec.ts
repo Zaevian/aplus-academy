@@ -30,3 +30,31 @@ test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ p
     page.getByRole("heading", { name: "Laptop serviceability, batteries, and keyboards" }),
   ).toBeVisible();
 });
+
+test("Storage labs and prep are published and Level 10 is not", async ({ page }) => {
+  await page.goto("/electrical/prep");
+  await expect(page.getByRole("heading", { name: "Certification prep" })).toBeVisible();
+  await expect(page.getByText("not licenses to install", { exact: false })).toBeVisible();
+  await page.goto("/electrical/labs/battery");
+  await expect(page.getByRole("heading", { name: "Coulomb counting" })).toBeVisible();
+  await expect(page.locator("main")).toContainText("does not open a pack");
+  await page.getByLabel("State of charge").fill("0.4");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("0.4");
+  await page.goto("/electrical/labs/buck");
+  await expect(page.getByRole("heading", { name: "Buck voltage and ripple" })).toBeVisible();
+  await page.getByLabel("Output voltage in volts").fill("6");
+  await page.getByLabel("Current ripple in amperes").fill("0.3");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("6 V and 0.3 A");
+  await page.goto("/electrical/labs/inverter");
+  await page.getByLabel("Fundamental peak in volts").fill("80");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("80 V peak");
+  await page.goto("/electrical/labs/pv-curve");
+  await page.getByLabel("Current at 0 V, in amperes").fill("0.8");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("0.8 A");
+  const missing = await page.goto("/electrical/lessons/service-feeder-branch");
+  expect(missing?.status()).toBe(404);
+});

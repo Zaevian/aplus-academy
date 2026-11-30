@@ -11,7 +11,7 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
   }, []);
   return (
     <div data-academy="electrical" className="min-h-svh">
-      <header className="flex items-center gap-4 border-b px-4 py-3 text-sm">
+      <header className="flex flex-wrap items-center gap-4 border-b px-4 py-3 text-sm">
         <Link href="/" className="text-muted-foreground underline">
           Academy
         </Link>
@@ -29,6 +29,9 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
         </Link>
         <Link href="/electrical/encyclopedia" className="text-muted-foreground underline">
           Encyclopedia
+        </Link>
+        <Link href="/electrical/prep" className="text-muted-foreground underline">
+          Prep
         </Link>
       </header>
       {children}
