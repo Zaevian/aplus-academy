@@ -61,7 +61,7 @@
       "id": "EL-L07",
       "kind": "level",
       "title": "Transmission, distribution, and utilities",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L08",
@@ -383,7 +383,7 @@
       "title": "Line models",
       "level": "EL-L07",
       "prerequisitesNote": "`EL-L06-M01-L02` and `EL-L02-M04-L04`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M02",
@@ -391,7 +391,7 @@
       "title": "Per-unit",
       "level": "EL-L07",
       "prerequisitesNote": "`EL-L07-M01-L02` and `EL-L06-M01-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M03",
@@ -399,7 +399,7 @@
       "title": "Voltage and reactive power",
       "level": "EL-L07",
       "prerequisitesNote": "`EL-L07-M01-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M04",
@@ -407,7 +407,7 @@
       "title": "How a utility is arranged",
       "level": "EL-L07",
       "prerequisitesNote": "`EL-L07-M02-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M05",
@@ -415,7 +415,7 @@
       "title": "Power quality, first pass",
       "level": "EL-L07",
       "prerequisitesNote": "`EL-L07-M03-L01` and `EL-L04-M02-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M06",
@@ -423,7 +423,7 @@
       "title": "Capstone",
       "level": "EL-L07",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L08-M01",
@@ -1511,7 +1511,7 @@
       "title": "Resistance, inductance, and capacitance of a line",
       "module": "EL-L07-M01",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M01-L02",
@@ -1519,7 +1519,7 @@
       "title": "The short-line model and voltage drop",
       "module": "EL-L07-M01",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M01-L03",
@@ -1527,7 +1527,7 @@
       "title": "When the short-line model is the wrong model",
       "module": "EL-L07-M01",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M02-L01",
@@ -1535,7 +1535,7 @@
       "title": "Bases",
       "module": "EL-L07-M02",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M02-L02",
@@ -1543,7 +1543,7 @@
       "title": "Changing bases across a transformer",
       "module": "EL-L07-M02",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M02-L03",
@@ -1551,7 +1551,7 @@
       "title": "A small one-line in per-unit",
       "module": "EL-L07-M02",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M03-L01",
@@ -1559,7 +1559,7 @@
       "title": "Voltage drop along a feeder",
       "module": "EL-L07-M03",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M03-L02",
@@ -1567,7 +1567,7 @@
       "title": "Regulation",
       "module": "EL-L07-M03",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M03-L03",
@@ -1575,7 +1575,7 @@
       "title": "Capacitors and power-factor correction on a feeder",
       "module": "EL-L07-M03",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M04-L01",
@@ -1583,7 +1583,7 @@
       "title": "Generation, transmission, substation, distribution, service",
       "module": "EL-L07-M04",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M04-L02",
@@ -1591,7 +1591,7 @@
       "title": "Radial versus networked distribution, as topology",
       "module": "EL-L07-M04",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M04-L03",
@@ -1599,7 +1599,7 @@
       "title": "What NESC is for, and why this course is not a NESC credential",
       "module": "EL-L07-M04",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M05-L01",
@@ -1607,7 +1607,7 @@
       "title": "Sag, swell, interruption, harmonic",
       "module": "EL-L07-M05",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M05-L02",
@@ -1615,7 +1615,7 @@
       "title": "Which of those a meter can show and which need a better instrument",
       "module": "EL-L07-M05",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L07-M06-L01",
@@ -1623,7 +1623,7 @@
       "title": "Size the voltage drop of a short feeder in physical units and in per-unit, and state the model limit",
       "module": "EL-L07-M06",
       "level": "EL-L07",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L08-M01-L01",
@@ -2583,7 +2583,7 @@
       "title": "EL-LAB-LINE",
       "serves": "7",
       "model": "Short-line voltage drop, magnitude, for a series impedance and a lagging load.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-FAULT",
