@@ -92,6 +92,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 8, machines: all 15 Level 6 lessons, `EL-L04-M04`, labs `EL-LAB-TRANSFORMER` and `EL-LAB-MOTOR`, Rank 6 on the Level 6 capstone. Rank 4 still does not require the instrument-transformer module.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent.
 
+### 2026-11-30 — Phase 8 machines
+
+- **Shipped in this branch, pending merge and production check:** All 15 Level 6 lessons, the two instrument-transformer lessons in `EL-L04-M04`, and labs `EL-LAB-TRANSFORMER` and `EL-LAB-MOTOR`. Referred impedance is Z' = a² Z. One induction torque point is tested on the stated circuit. The motor lab does not connect a motor. No lab control opens a current-transformer secondary. Rank 6, Electrical Engineering Student, only after a clean pass of `EL-L06-M06-L01`. Rank 4 still does not require `EL-L04-M04`. Coverage for these topics, including the Level 4 row, is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/transformer`, `/electrical/labs/motor`, and `/electrical/lessons/why-a-current-transformer`, confirm A+ is unchanged, then Phase 9 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Wye and delta are wiring, not a protection credential.
+
 ## How to resume
 
 1. Read the newest log entry.
