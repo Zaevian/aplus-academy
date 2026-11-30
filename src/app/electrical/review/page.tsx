@@ -30,7 +30,7 @@ export default function ElectricalReviewPage() {
       ) : (
         <ul className="space-y-3">
           {cards.map((question) => {
-            const answer = question.choices.find((choice) => choice.id === "a")?.text ?? "";
+            const answer = question.choices.find((choice) => choice.id === question.correct[0])?.text ?? "";
             return (
               <li key={question.id} className="rounded-lg border p-3 text-sm">
                 <p className="font-medium">{question.stem}</p>
