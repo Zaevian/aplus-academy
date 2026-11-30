@@ -161,13 +161,37 @@ Recorded 2026-11-30 from Zae:
 - **Pull request:** https://github.com/Zaevian/aplus-academy/pull/61
 - **Merge commit:** `c20702ad1e30265daebe389414452f868b412502`
 - **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` names Level 14 and Electrical Systems Mastery, and says the rank is not a PE. `/electrical/labs/city` returns 200, names 200,000 people and 10 kWh, and says the model does not recommend a substation. `/electrical/flashcards` returns 200 and offers "I recalled it". `/electrical/prep` returns 200 and says an item is not an NCEES question. `/electrical/lessons/present-worth` and `/electrical/lessons/city-defense` return 200. `/electrical/tree`, `/electrical/encyclopedia`, and `/electrical/formulas` return 200. The formula page lists `P = F / (1 + i)^n`. An unknown lesson slug returns 404. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson URL returns 308 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
-- **Next:** The reserved curriculum is live. Cloud sync stays out of scope. Electrical notes still use the A+ note actions.
-- **Open issues:** Cloud sync is still absent, by the decision not to add auth. Note and bookmark actions still stamp `academyId: "a-plus"`. There is no separate electrical note writer.
+- **Next:** Study-surface fixes: notes, theme, review, and the competency exam. Cloud sync stays out of scope.
+- **Open issues:** Cloud sync is still absent, by the decision not to add auth.
 
 ### 2026-11-30 — Electrical notes and bookmarks
 
-- **Shipped in this branch, pending merge and production check:** Electrical lesson notes and bookmarks stamp `academyId: "electrical"`. A+ writers still stamp `a-plus`. An existing A+ note, including one with no academy field, is not rewritten when an electrical note is added. `/electrical/notes` lists only electrical rows. The A+ notes page lists only A+ rows.
-- **Next:** verify `/electrical/notes` and a lesson bookmark control, confirm A+ notes page still renders, then the remaining study-surface gaps.
+- **Shipped:** Electrical lesson notes and bookmarks stamp `academyId: "electrical"`. A+ writers still stamp `a-plus`. An existing A+ note, including one with no academy field, is not rewritten when an electrical note is added. `/electrical/notes` lists only electrical rows. The A+ notes page lists only A+ rows.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/63
+- **Merge commit:** `5116e2bc2bbd4a13280f87f5ac2b5105bbcefe1a`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical/notes` returns 200 and says notes are marked as Electrical. `/electrical/lessons/charge-and-the-coulomb` shows Bookmark and Save note. `/a-plus/notes` returns 200.
+- **Next:** Light and dark controls on Electrical.
+
+### 2026-11-30 — Electrical light and dark controls
+
+- **Shipped:** The Electrical header can set light, dark, or system theme. The choice uses the same theme setting as A+ settings.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/64
+- **Merge commit:** `2b4a860e11486fc23f0c78e24c515c52cd9e66f2`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical` shows Light, Dark, and System. Choosing Dark adds the `dark` class on `html`. Choosing Light removes it.
+- **Next:** Electrical review queue and competency exam.
+
+### 2026-11-30 — Electrical review queue and competency exam
+
+- **Shipped:** `/electrical/review` lists Electrical concepts that are due. `/electrical/exam` scores the graded check of each level capstone. That sitting is assisted and does not record the internal rank. A+ due concepts stay on `/a-plus/review`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/65
+- **Merge commit:** `a171585afe7fc4b02d90e2003a1c63c96ada1feb`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical/review` and `/electrical/exam` return 200. The exam page shows Score this sitting, and scoring says the sitting does not record the rank.
+- **Next:** The completion audit in `docs/academy/completion-audit.md`.
+
+### 2026-11-30 — Completion audit
+
+- **Shipped:** `docs/academy/completion-audit.md`. The reserved curriculum stays 332 of 332 `live`. No coverage row changed in this entry.
+- **Open issues:** Cloud sync and auth stay unimplemented on purpose. Progress remains in IndexedDB on this origin.
 
 ## How to resume
 
