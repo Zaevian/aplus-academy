@@ -66,9 +66,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 5 AC circuits
 
-- **Shipped in this branch, pending merge and production check:** `EL-L02-M04` through `EL-L02-M06`, eight lessons, labs `EL-LAB-PHASOR` and `EL-LAB-RLC`. The first AC lesson requires `EL-L02-M03-L04` and `EL-L03-M03-L02`. Rank 2, Electrical Fundamentals Student, is recorded only after a clean pass of `EL-L02-M06-L01`. RMS is in the formula library and the unit tools. Per-unit is not. Coverage for these topics is `reviewed` until production is checked.
-- **Next:** merge on green CI, verify `/electrical/labs/phasor` and `/electrical/labs/rlc`, confirm A+ is unchanged, then Phase 6 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+- **Shipped:** `EL-L02-M04` through `EL-L02-M06`, eight lessons, labs `EL-LAB-PHASOR` and `EL-LAB-RLC`. The first AC lesson requires `EL-L02-M03-L04` and `EL-L03-M03-L02`. Rank 2, Electrical Fundamentals Student, is recorded only after a clean pass of `EL-L02-M06-L01`. RMS is in the formula library and the unit tools. Per-unit is not. Coverage for Level 2, the three AC modules, eight lessons, and two labs is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/41
+- **Merge commit:** `a64f3051d4466d02b3700acffda5bbafd147c12d`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical`, `/electrical/lessons/sine-rms-frequency-phase`, `/electrical/labs/phasor`, `/electrical/labs/rlc`, `/electrical/formulas`, and `/electrical/tools` return 200. The formula page lists sine RMS and says per-unit is not listed. `/electrical/labs/coulomb` still returns 200. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 6, measurement: `EL-L04-M01`, `EL-L04-M02`, `EL-L04-M03`, and `EL-L04-M05`, labs `EL-LAB-METER` and `EL-LAB-SCOPE`, Rank 4 on the Level 4 capstone. Leave `EL-L04-M04` unpublished.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. `EL-L04-M04` waits on the transformer lesson in Level 6.
 
 ## How to resume
 
