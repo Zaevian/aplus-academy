@@ -55,5 +55,12 @@ describe("Judgment, sandbox, and Rank 10", () => {
     );
     const city = JSON.stringify(cityModel(CITY_DEFAULTS));
     expect(city.toLowerCase()).not.toContain("substation");
+    const retrievalIds = ELECTRICAL_LESSONS.flatMap((lesson) =>
+      lesson.parts.flatMap((part) => (part.kind === "retrieval" ? [part.questionId] : [])),
+    );
+    expect(retrievalIds).toHaveLength(ELECTRICAL_LESSONS.length);
+    for (const id of retrievalIds) {
+      expect(ELECTRICAL_QUESTIONS.some((question) => question.id === id)).toBe(true);
+    }
   });
 });
