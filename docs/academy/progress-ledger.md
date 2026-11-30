@@ -199,13 +199,16 @@ Recorded 2026-11-30 from Zae:
 
 - **Shipped:** Lesson checks, retrieval, the competency exam, and the prep list share `displayedChoices`. It shuffles with `saltFromId`, the same salt A+ practice and the mock exam use. Stored keys stay `a`. The key is strictly the longest choice on 870 of 2130 questions (40.8%), so no distractor text was lengthened.
 - **Pull request:** https://github.com/Zaevian/aplus-academy/pull/67
-- **Next:** Production check that the exam's first option is not always the keyed text.
-- **Production:** the merge commit's Vercel build was refused: "Deployment rate limited — retry in 24 hours." Production `/electrical/exam` still lists stored order, so the Level 1 key is the first option.
+- **Merge commit:** `f65b6398bef76741461eaa775c8df493c51003c3`
+- **Production:** the first production build of that commit was refused with "Deployment rate limited — retry in 24 hours." The shuffle reached production in the next accepted build, #68 below. On that build, Level 1 graded item Q001 shows `10 A.` first and the key `80/44 A.` later. The key is first on 1 of 8 items.
 
 ### 2026-11-30 — Capstone depth and the short-line magnitude
 
-- **Shipped in this branch, not yet a production build:** Each level capstone gains a second worked example, one more conceptual question, and two more graded questions. Ohm, series-parallel, Thévenin, line, feeder, vehicle, fault, and city labs gain a second case on the same functions. The short-line magnitude of 107 + j1 V is about 107.005 V, not 106.96 V. Coverage ids are unchanged.
-- **Next:** Open the pull request only after Vercel accepts a production build, so the exam shuffle can be verified before this depth is merged.
+- **Shipped:** Each level capstone has a second worked example, one more conceptual question, and two more graded questions. Ohm, series-parallel, Thévenin, line, feeder, vehicle, fault, and city labs have a second case on the same functions. The short-line magnitude of 107 + j1 V is about 107.005 V. Coverage ids are unchanged: 332 of 332 remain `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/68
+- **Merge commit:** `8fbfd18c8acf12996edb257dc9d8f29831cba481`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical/exam` returns 200 and its Level 1 order matches `displayedChoices`, including Q007 and Q008. `/electrical/lessons/level-1-capstone` includes the second series pair. `/electrical/lessons/short-line-drop` includes 107.005 V and does not teach 106.96 V as the drop. `/electrical/labs/ohm` shows First case and Second case. A+ lesson 1 returns 200. The old lesson URL returns 308.
+- **Next:** Cloud sync stays out of scope. Further depth should stay within two or three pull requests a day so the Hobby build limit can accept the production deploy.
 
 ## How to resume
 
