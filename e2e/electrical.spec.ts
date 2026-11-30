@@ -1,5 +1,15 @@
 import { expect, test } from "@playwright/test";
 
+test("Electrical review and competency exam render", async ({ page }) => {
+  await page.goto("/electrical/review");
+  await expect(page.getByRole("heading", { name: "Review queue" })).toBeVisible();
+  await expect(page.getByText("A+ review stays on its own page.")).toBeVisible();
+  await page.goto("/electrical/exam");
+  await expect(page.getByRole("heading", { name: "Competency exam" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Score this sitting" })).toBeVisible();
+  await expect(page.getByText("This sitting does not record the rank.")).toHaveCount(0);
+});
+
 test("Electrical theme buttons set light and dark", async ({ page }) => {
   await page.goto("/electrical");
   await page.getByRole("button", { name: "Dark", exact: true }).click();

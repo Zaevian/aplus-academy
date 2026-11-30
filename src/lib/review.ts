@@ -88,14 +88,21 @@ export async function applyAttemptToMastery(
   }
 }
 
-export async function dueConceptIds(limit = 20): Promise<string[]> {
+export async function dueConceptIds(
+  limit = 20,
+  academyId: "a-plus" | "electrical" = "a-plus",
+  database: { mastery: typeof db.mastery } = db,
+): Promise<string[]> {
   const now = Date.now();
-  const rows = await db.mastery.where("kind").equals("concept").toArray();
+  const rows = await database.mastery.where("kind").equals("concept").toArray();
   return rows
-    .filter((r) => r.dueAt <= now && r.exposure > 0)
+    .filter(
+      (row) =>
+        (row.academyId ?? "a-plus") === academyId && row.dueAt <= now && row.exposure > 0,
+    )
     .sort((a, b) => a.dueAt - b.dueAt)
     .slice(0, limit)
-    .map((r) => r.id);
+    .map((row) => row.id);
 }
 
 export function masteryPercent(row: MasteryRow | undefined): number {

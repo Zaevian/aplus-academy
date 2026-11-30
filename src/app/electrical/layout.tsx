@@ -40,6 +40,12 @@ export default function ElectricalLayout({ children }: { children: ReactNode }) 
         <Link href="/electrical/notes" className="text-muted-foreground underline">
           Notes
         </Link>
+        <Link href="/electrical/review" className="text-muted-foreground underline">
+          Review
+        </Link>
+        <Link href="/electrical/exam" className="text-muted-foreground underline">
+          Exam
+        </Link>
         <ThemeSwitch />
       </header>
       {children}
