@@ -21,6 +21,7 @@ import { shortLineDrop } from "@/lib/electrical/lines";
 import { resistiveCurrent, resistiveDrop } from "@/lib/electrical/building";
 import { chargeHours, chargerFeederCurrent, tripEnergyWh } from "@/lib/electrical/vehicle";
 import { boltedFaultPu, faultAmperes, threePhaseCurrentBase } from "@/lib/electrical/faults";
+import { CITY_DEFAULTS, cityModel } from "@/lib/electrical/city";
 import { stateOfCharge } from "@/lib/electrical/storage";
 import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
@@ -684,6 +685,37 @@ export function FaultLab({ labId }: { labId: string }) {
       <p className="text-sm">{message}</p>
       <Field label="Fault current in per-unit" value={pu} onChange={setPu} />
       <Field label="Fault current in kiloamperes" value={kiloamperes} onChange={setKiloamperes} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function CityLab({ labId }: { labId: string }) {
+  const [energy, setEnergy] = useState("");
+  const [peak, setPeak] = useState("");
+  const city = cityModel(CITY_DEFAULTS);
+  const [message, setMessage] = useState(
+    "Defaults: 200,000 people, 10 kWh per person per day, load factor 0.5, unity power factor, 13.8 kV, 0.05 Ω. Enter daily energy in kWh and peak power in kW. This model does not recommend a substation.",
+  );
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok =
+          answersMatch(Number(energy), city.dailyEnergyKwh, 1) &&
+          answersMatch(Number(peak), city.peakKw, 1);
+        if (ok) {
+          setMessage("2,000,000 kWh/day and about 166,667 kW peak. This model does not recommend a substation.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Daily energy is population times kWh per person. Peak is that energy over 24 hours, divided by the load factor.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Daily energy in kilowatt-hours" value={energy} onChange={setEnergy} />
+      <Field label="Peak power in kilowatts" value={peak} onChange={setPeak} />
       <Button type="submit">Check</Button>
     </form>
   );

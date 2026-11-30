@@ -1,7 +1,12 @@
 export type ObjectiveAlignment = {
   academyId: "electrical";
   objectiveId: string;
-  program: "nabcep-pva" | "nabcep-esip";
+  program:
+    | "nabcep-pva"
+    | "nabcep-esip"
+    | "ceta"
+    | "ncees-fe-electrical-computer"
+    | "ncees-pe-power";
   programObjective: string;
   relationship: "prep-item";
   specificationUrl: string;
@@ -18,6 +23,9 @@ export type PrepItem = ObjectiveAlignment & {
 
 const PVA = "https://www.nabcep.org/certifications/nabcep-associate-program/";
 const ESIP = "https://www.nabcep.org/certifications/energy-storage-installation-professional-esip/";
+const CETA = "https://www.etai.org/electronics.html";
+const FE = "https://ncees.org/exams/fe-exam/";
+const PE = "https://ncees.org/exams/pe-exam/electrical-and-computer/";
 
 /**
  * Original study items for published lessons. These are not copies of live exam questions.
@@ -137,5 +145,100 @@ export const PREP_ITEMS: readonly PrepItem[] = [
     ],
     correct: "a",
     explanation: "The curriculum map tells the prep center to teach the learner to look the standard up. The academic energy arithmetic stays in the lesson.",
+  },
+  {
+    id: "PREP-CETA-01",
+    academyId: "electrical",
+    objectiveId: "EL-L13-M09-O01",
+    program: "ceta",
+    programObjective: "CETa categories 5, 7, 16, 18, 19, and 20 are prep outlines, not academic modules",
+    relationship: "prep-item",
+    specificationUrl: CETA,
+    lessonId: "EL-L13-M09-L01",
+    stem: "How does this academy treat soldering, cabling, audio and video, deep radio plant work, telecommunications plant, and shop procedure?",
+    choices: [
+      "They are prep-center outlines. They are not academic modules and they do not authorize live shop work.",
+      "They are Level 13 lessons with a joint you should solder.",
+      "Passing this item earns CETa.",
+      "They replace the electrical safety lesson.",
+    ],
+    correct: "a",
+    explanation: "The map keeps those CETa categories out of the academic spine. This item is original and does not confer CETa.",
+  },
+  {
+    id: "PREP-FE-01",
+    academyId: "electrical",
+    objectiveId: "EL-L14-M02-O01",
+    program: "ncees-fe-electrical-computer",
+    programObjective: "FE Engineering Economics: present worth. Original arithmetic, not an NCEES item",
+    relationship: "prep-item",
+    specificationUrl: FE,
+    lessonId: "EL-L14-M02-L01",
+    stem: "Using this course's teaching rate, what is the present worth of 121 due in two years at 10 percent per year?",
+    choices: [
+      "100. This item is original. It is not a copy of an NCEES question.",
+      "121, because time does not change money in this model.",
+      "133, the amount grown forward two years.",
+      "A passing FE score.",
+    ],
+    correct: "a",
+    explanation: "121 / 1.21 = 100. The public FE page is cited. The item is not an NCEES question, and it does not confer EIT status.",
+  },
+  {
+    id: "PREP-FE-02",
+    academyId: "electrical",
+    objectiveId: "EL-L13-M08-O01",
+    program: "ncees-fe-electrical-computer",
+    programObjective: "FE area 14 computer networks: study them in A+ Academy",
+    relationship: "prep-item",
+    specificationUrl: FE,
+    lessonId: "EL-L13-M08-L02",
+    stem: "Where does this academy send a learner who needs the computer-network topics on the FE Electrical and Computer specification?",
+    choices: [
+      "A+ Academy. Electrical Level 13 does not clone that networking course.",
+      "A second networking course written inside Level 14.",
+      "An NCEES item reproduced here.",
+      "The city sandbox.",
+    ],
+    correct: "a",
+    explanation: "Area 14 stays in A+ Academy. This item is original and cites the public FE exam page.",
+  },
+  {
+    id: "PREP-PE-01",
+    academyId: "electrical",
+    objectiveId: "EL-L14-M04-O01",
+    program: "ncees-pe-power",
+    programObjective: "PE Power: open the named standard. Original item, not an NCEES question",
+    relationship: "prep-item",
+    specificationUrl: PE,
+    lessonId: "EL-L14-M04-L01",
+    stem: "The public PE Electrical and Computer Power specification names NFPA 70-2020. What does this academy tell the learner to do with that edition?",
+    choices: [
+      "Treat 2020 as the edition named on the specification, and open the edition a jurisdiction has adopted, which can differ. This item is not an NCEES question.",
+      "Assume every city adopted 2020 and design from memory.",
+      "Use NFPA 70E as the installation code.",
+      "Skip the standard because Rank 10 replaces it.",
+    ],
+    correct: "a",
+    explanation: "The specification names NFPA 70-2020. Adoption is local. The item is original and does not confer a PE.",
+  },
+  {
+    id: "PREP-PE-02",
+    academyId: "electrical",
+    objectiveId: "EL-L14-M02-O01",
+    program: "ncees-pe-power",
+    programObjective: "PE engineering economics: compare lives with annual worth. Original arithmetic",
+    relationship: "prep-item",
+    specificationUrl: PE,
+    lessonId: "EL-L14-M02-L02",
+    stem: "At a teaching rate of 10 percent and with no salvage, how do 100 over 2 years and 180 over 4 years compare?",
+    choices: [
+      "The 180 design has the lower annual worth. The smaller invoice is not automatically the better design. This item is original.",
+      "Always pick 100 because it costs less today.",
+      "The annual worths are equal.",
+      "The comparison awards a PE.",
+    ],
+    correct: "a",
+    explanation: "Annual worth of 100 over 2 years is about 57.62. Annual worth of 180 over 4 years is lower. The item is not an NCEES question.",
   },
 ];

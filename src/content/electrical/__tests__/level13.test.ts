@@ -35,7 +35,6 @@ describe("Level 13 and Rank 9", () => {
     const capstone = JSON.stringify(level13.at(-1));
     expect(capstone).toContain("Senior Engineering Knowledge");
     expect(JSON.stringify(level13)).toContain("A+ Academy");
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L14"))).toBe(false);
     expect(electricalSeniorEngineering(GATES, LABS)).toBe(true);
     expect(electricalSeniorEngineering(GATES.slice(0, 3), LABS)).toBe(false);
     expect(electricalSeniorEngineering(GATES, LABS.slice(0, 2))).toBe(false);

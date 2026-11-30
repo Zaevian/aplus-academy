@@ -54,7 +54,9 @@ describe("Electrical storage and converters", () => {
     expect(PREP_ITEMS.length).toBeGreaterThanOrEqual(4);
     for (const item of PREP_ITEMS) {
       expect(item.relationship).toBe("prep-item");
-      expect(item.specificationUrl.startsWith("https://www.nabcep.org/")).toBe(true);
+      if (item.program === "nabcep-pva" || item.program === "nabcep-esip") {
+        expect(item.specificationUrl.startsWith("https://www.nabcep.org/")).toBe(true);
+      }
       expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id === item.lessonId)).toBe(true);
       expect(item.stem.trim().length).toBeGreaterThan(8);
       expect(new Set(item.choices).size).toBe(4);

@@ -73,6 +73,14 @@ test("Storage labs, the feeder lab, and prep are published", async ({ page }) =>
   await expect(page.locator("main")).toContainText("5 pu and about 20.9 kA");
   await page.goto("/electrical/lessons/sampling-nyquist");
   await expect(page.getByRole("heading", { name: "Sampling and the Nyquist rate" })).toBeVisible();
-  const missing = await page.goto("/electrical/lessons/present-worth");
+  await page.goto("/electrical/labs/city");
+  await expect(page.locator("main")).toContainText("does not recommend a substation");
+  await page.getByLabel("Daily energy in kilowatt-hours").fill("2000000");
+  await page.getByLabel("Peak power in kilowatts").fill("166667");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("2,000,000 kWh/day");
+  await page.goto("/electrical/flashcards");
+  await expect(page.getByRole("heading", { name: "Flashcards" })).toBeVisible();
+  const missing = await page.goto("/electrical/lessons/not-a-published-lesson");
   expect(missing?.status()).toBe(404);
 });

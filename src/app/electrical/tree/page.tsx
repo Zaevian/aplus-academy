@@ -7,6 +7,7 @@ const NOTES = [
   "Instrument transformers, EL-L04-M04-L01, wait on meter placement and on referred impedance. They are not a prerequisite of the Level 4 capstone.",
   "Rank 8 waits on both EL-L08-M06-L01 and EL-L09-M06-L01. The prep center is not a prerequisite of either capstone.",
   "Rank 9 waits on the Level 10, 11, 12, and 13 capstones and on the feeder, vehicle, and fault labs. The vehicle capstone does not award it alone.",
+  "Rank 10 waits on EL-L14-M05-L01, EL-L14-M05-L02, and EL-LAB-CITY. The sandbox does not recommend a substation, and the prep center is not a prerequisite.",
 ];
 
 export default function KnowledgeTreePage() {

@@ -1,7 +1,7 @@
 /**
  * A+ lives under /a-plus. These helpers are the only place that prefix is spelled
  * out, so redirects, stored-href migration, and in-app links stay the same list.
- * Redirects are temporary (307). A later change can mark them permanent.
+ * Redirects are permanent (308) after production verification.
  */
 
 export const APLUS_PREFIX = "/a-plus";

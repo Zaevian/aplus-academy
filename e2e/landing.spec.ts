@@ -16,9 +16,9 @@ test("the landing page links to A+ and to Electrical Level 1", async ({ page }) 
   await expect(page.getByRole("link", { name: /A\+ Academy/ })).toHaveAttribute("href", "/a-plus");
 });
 
-test("old A+ deep links redirect temporarily onto /a-plus", async ({ request }) => {
+test("old A+ deep links redirect permanently onto /a-plus", async ({ request }) => {
   const response = await request.get(LESSON, { maxRedirects: 0 });
-  expect(response.status()).toBe(307);
+  expect(response.status()).toBe(308);
   expect(response.headers().location).toBe(`/a-plus${LESSON}`);
 });
 

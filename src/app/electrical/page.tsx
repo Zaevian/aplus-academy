@@ -11,6 +11,7 @@ import {
   electricalNovice,
   electricalPowerSpecialist,
   electricalSeniorEngineering,
+  electricalSystemsMastery,
   electricalSystemsTechnician,
   electricalTechnician,
   lessonUnlocked,
@@ -38,8 +39,10 @@ export default function ElectricalHome() {
           fault, a steady power angle, and protection comparisons. Its capstone does not award Rank 9
           by itself and is not a relay-technician credential. Level 13 is the generalist breadth.
           Rank 9, Senior Engineering Knowledge, is recorded only when the Level 10, 11, 12, and 13
-          capstones are complete and the feeder, vehicle, and fault labs are solved. Level 14 has
-          no route.{" "}
+          capstones are complete and the feeder, vehicle, and fault labs are solved. Level 14 is
+          judgment, economics, and the city sandbox. Rank 10, Electrical Systems Mastery, waits on
+          the city-plan lesson, the written defense, and the city lab. It is not a PE and not a
+          senior job title. The prep center does not gate it.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
@@ -60,6 +63,17 @@ export default function ElectricalHome() {
           <p className="text-sm text-muted-foreground">
             The Level 2 capstone, passed without a hinted attempt, records the internal rank
             Electrical Fundamentals Student. That rank is not a job title, license, or certification.
+          </p>
+        )}
+        {electricalSystemsMastery(done, labs) ? (
+          <p className="rounded-md border p-3 text-sm">
+            Internal achievement rank: Electrical Systems Mastery. Not a job title, license, or certification. Not a PE and not a senior job title.
+          </p>
+        ) : (
+          <p className="text-sm text-muted-foreground">
+            Rank 10, Electrical Systems Mastery, waits on the city-plan lesson, the written defense,
+            and the city lab. The sandbox number alone does not award it. Prep is not required.
+            That rank is not a PE and not a senior job title.
           </p>
         )}
         {electricalSeniorEngineering(done, labs) ? (
