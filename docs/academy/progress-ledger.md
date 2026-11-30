@@ -28,13 +28,14 @@ Recorded 2026-11-30 from Zae:
 - **Next at the time of that merge:** Phase 1, the platform restructure.
 - **Open issues left by Phase 0:** the README and Foundation lesson still claimed a cloud merge; redirects and the Dexie version 2 copy were specified and not implemented. Cloud sync stays unimplemented on purpose.
 
-### 2026-11-30 — Phase 1 platform restructure (this branch)
+### 2026-11-30 — Phase 1 platform restructure
 
-- **Shipped in code, not yet merged:** `/` is the Academy landing page. A+ routes live under `/a-plus`. Old A+ URLs 307 to the new paths. Dexie stays named `aplus-academy` and bumps to version 2, copying the `local` progress row to `a-plus` without changing content ids. The Electrical card is visible and marked "In development", with no link. The README and the Foundation lesson no longer claim that sign-in merges progress. No auth was added. A+ content files stayed in `src/content/`.
-- **Branch:** `cursor/academy-platform-phase-1-2d68`.
-- **Checks before the pull request:** `pnpm test` (171 tests), `pnpm typecheck`, `pnpm verify:content`, and `pnpm test:e2e` (Playwright, including the landing page, a 307 deep link, and `POST /api/tts` with a null body).
-- **Next:** merge on green CI, then verify production at https://aplus-academy-gules.vercel.app. If production fails, revert. Do not start Level 1 until that check passes. Coverage rows stay `planned`.
-- **Open issues:** 308 redirects are intentionally not in this phase. Rank names are documented and not shown in the UI until Electrical mastery ships. Cloud sync is still absent on purpose.
+- **Shipped:** `/` is the Academy landing page. A+ routes live under `/a-plus`. Old A+ URLs 307 to the new paths. Dexie stays named `aplus-academy` and bumps to version 2, copying the `local` progress row to `a-plus` without changing content ids. The Electrical card is visible and marked "In development", with no link. The README and the Foundation lesson no longer claim that sign-in merges progress. No auth was added. A+ content files stayed in `src/content/`. Electrical coverage rows stay `planned`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/33
+- **Merge commit:** `88f801bb9d0c2baa4136cd99c00c5c4c185a071e`
+- **Checks:** `pnpm test` 171 tests, `pnpm typecheck`, `pnpm verify:content`, and Playwright (landing, 307 deep link, onboarding, resume, null TTS body). Production at https://aplus-academy-gules.vercel.app on 2026-11-30: `/` returns 200 and shows Academy, A+ Academy, Electrical Academy, and "In development", with no `/electrical` link. The old lesson 1 URL returns 307 to `/a-plus/course/core-1/domain-1/1-1-laptop-hardware/laptop-battery-keyboard`. `/a-plus/start`, `/a-plus/practice`, `/a-plus/exam`, and that lesson return 200. The lesson heading is "Laptop serviceability, batteries, and keyboards". `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 2. Author all 15 Level 1 lessons to the 20-part standard, plus `EL-LAB-OHM`, `EL-LAB-SERIES-PARALLEL`, and `EL-LAB-KCL`. Do not publish empty later levels. Do not switch redirects to 308 in that pull request.
+- **Open issues:** 308 redirects wait for a later pull request. Internal rank names are documented and not shown until Electrical mastery ships. Cloud sync stays unimplemented on purpose. Progress still exists only in IndexedDB on this origin.
 
 ## How to resume
 
