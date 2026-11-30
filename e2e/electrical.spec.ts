@@ -4,8 +4,8 @@ test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ p
   await page.goto("/electrical");
   await expect(page.getByRole("heading", { name: "Electrical Academy" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Charge and the coulomb" })).toBeVisible();
-  await expect(page.getByText("Solving for one variable without dropping units")).toBeVisible();
-  await expect(page.getByText("Locked until EL-L01-M02-L01")).toBeVisible();
+  const algebra = page.getByRole("listitem").filter({ hasText: "Solving for one variable without dropping units" });
+  await expect(algebra).toContainText("Locked until EL-L01-M02-L01");
   await page.goto("/electrical/formulas");
   await expect(page.getByRole("heading", { name: "Formula library" })).toBeVisible();
   await expect(page.getByText("F = k q1 q2 / r², k = 8.99×10⁹")).toBeVisible();
