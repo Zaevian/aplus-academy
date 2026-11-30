@@ -14,9 +14,9 @@ export default function ElectricalHome() {
       <header className="space-y-2">
         <h1 className="text-2xl font-semibold">Electrical Academy</h1>
         <p className="text-sm leading-6 text-muted-foreground">
-          Level 1 is electricity basics: charge, Ohm&apos;s law, series-parallel networks, and a
-          safety floor. {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are
-          published. Later levels are not.
+          Level 1 is electricity basics. The DC slice of Level 2 adds Kirchhoff&apos;s laws,
+          equivalents, and first-order transients. AC lessons are not published, and Rank 2 is not
+          awarded. {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (
           <p className="rounded-md border p-3 text-sm">

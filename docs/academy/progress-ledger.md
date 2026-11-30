@@ -46,6 +46,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 3, DC circuits only: Level 2 modules M01–M03, labs `EL-LAB-THEVENIN` and `EL-LAB-TRANSIENT`. No AC lesson routes. Rank 2 stays locked.
 - **Open issues:** 308 redirects still wait. Ranks other than Electrical Novice are not implemented. Cloud sync is still absent.
 
+### 2026-11-30 — Phase 3 DC circuits
+
+- **Shipped in this branch, pending merge and production check:** Level 2 modules M01–M03, eleven lessons, labs `EL-LAB-THEVENIN` and `EL-LAB-TRANSIENT`. AC modules and the Level 2 capstone are not published. Rank 2 is not awarded. Coverage for these topics is `reviewed` until production is checked.
+- **Next:** merge on green CI, verify `/electrical` and the new labs, confirm A+ is unchanged, then Phase 4 only if this slice is live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
+
 ## How to resume
 
 1. Read the newest log entry.

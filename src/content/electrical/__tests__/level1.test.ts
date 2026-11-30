@@ -5,10 +5,11 @@ const FORBIDDEN = ["lorem ipsum", "todo add", "placeholder", "tbd", "coming soon
 
 describe("Electrical Level 1 authoring", () => {
   it("publishes 15 lessons, each with 20 parts and a real prerequisite graph", () => {
-    expect(ELECTRICAL_LESSONS).toHaveLength(15);
-    const ids = new Set(ELECTRICAL_LESSONS.map((lesson) => lesson.id));
+    const level1 = ELECTRICAL_LESSONS.filter((lesson) => lesson.id.startsWith("EL-L01"));
+    expect(level1).toHaveLength(15);
+    const ids = new Set(level1.map((lesson) => lesson.id));
     expect(ids.size).toBe(15);
-    for (const lesson of ELECTRICAL_LESSONS) {
+    for (const lesson of level1) {
       expect(lesson.parts).toHaveLength(20);
       lesson.parts.forEach((part, index) => {
         expect(part.id.endsWith(`-p${String(index + 1).padStart(2, "0")}`)).toBe(true);
@@ -23,7 +24,7 @@ describe("Electrical Level 1 authoring", () => {
       const blob = JSON.stringify(lesson).toLowerCase();
       for (const word of FORBIDDEN) expect(blob.includes(word)).toBe(false);
     }
-    const capstone = ELECTRICAL_LESSONS.find((lesson) => lesson.id === "EL-L01-M05-L01");
+    const capstone = level1.find((lesson) => lesson.id === "EL-L01-M05-L01");
     expect(capstone?.prerequisites).toEqual([
       "EL-L01-M01-L04",
       "EL-L01-M02-L03",
@@ -55,11 +56,9 @@ describe("Electrical Level 1 authoring", () => {
   });
 
   it("publishes the three Level 1 labs and no placeholder component", () => {
-    expect(ELECTRICAL_LABS.map((lab) => lab.id)).toEqual([
-      "EL-LAB-OHM",
-      "EL-LAB-SERIES-PARALLEL",
-      "EL-LAB-KCL",
-    ]);
+    expect(ELECTRICAL_LABS.map((lab) => lab.id)).toEqual(
+      expect.arrayContaining(["EL-LAB-OHM", "EL-LAB-SERIES-PARALLEL", "EL-LAB-KCL"]),
+    );
     for (const lab of ELECTRICAL_LABS) {
       expect(lab.component).not.toBe("InteractiveSimLab");
     }
