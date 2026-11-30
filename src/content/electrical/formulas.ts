@@ -351,4 +351,32 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "ampere, watt, volt",
     lessonId: "EL-L11-M04-L01",
   },
+  {
+    id: "bolted-fault",
+    expression: "Ipu = Vpu / Zth",
+    symbols: "bolted three-phase fault, fault impedance zero",
+    units: "per-unit",
+    lessonId: "EL-L12-M02-L01",
+  },
+  {
+    id: "current-base",
+    expression: "Ibase = Sbase / (√3 Vll)",
+    symbols: "three-phase current base from a power base and a line-to-line voltage",
+    units: "ampere, voltampere, volt",
+    lessonId: "EL-L12-M02-L01",
+  },
+  {
+    id: "dc-power-flow",
+    expression: "P = θ / X",
+    symbols: "θ angle difference in radians, X reactance, voltages near 1 pu",
+    units: "per-unit, radian",
+    lessonId: "EL-L12-M03-L02",
+  },
+  {
+    id: "current-thd",
+    expression: "THD = Iharmonic / Ifundamental",
+    symbols: "harmonic RMS over the fundamental. Not a code limit",
+    units: "ampere, a ratio",
+    lessonId: "EL-L12-M05-L01",
+  },
 ];
