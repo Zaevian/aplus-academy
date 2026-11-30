@@ -10,7 +10,7 @@ import {
 const FORBIDDEN = ["lorem ipsum", "todo add", "placeholder", "tbd", "coming soon"];
 
 describe("Electrical storage and converters", () => {
-  it("publishes Levels 8 and 9, four labs, and no later level", () => {
+  it("publishes Levels 8 and 9 and the four storage labs", () => {
     const level8 = ELECTRICAL_LESSONS.filter((lesson) => lesson.id.startsWith("EL-L08"));
     const level9 = ELECTRICAL_LESSONS.filter((lesson) => lesson.id.startsWith("EL-L09"));
     expect(level8.map((lesson) => lesson.id)).toHaveLength(15);
@@ -28,11 +28,9 @@ describe("Electrical storage and converters", () => {
     }
     expect(JSON.stringify(level8.at(-1))).toContain("Power Systems Engineering Specialist");
     expect(JSON.stringify(level9.at(-1)).toLowerCase()).toContain("storage capstone");
-    expect(ELECTRICAL_LESSONS.some((lesson) => lesson.id.startsWith("EL-L10"))).toBe(false);
     expect(ELECTRICAL_LABS.map((lab) => lab.id)).toEqual(
       expect.arrayContaining(["EL-LAB-BATTERY", "EL-LAB-BUCK", "EL-LAB-INVERTER", "EL-LAB-PV"]),
     );
-    expect(ELECTRICAL_LABS.some((lab) => lab.id === "EL-LAB-FEEDER")).toBe(false);
   });
 
   it("records Rank 8 only from both capstones and ignores the prep center", () => {

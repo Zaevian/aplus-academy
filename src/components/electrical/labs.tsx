@@ -18,6 +18,7 @@ import { bipolarSquareRms, meterLoadedVolts } from "@/lib/electrical/measure";
 import { frequencyFromSpeed, mechanicalPower, powerAngle } from "@/lib/electrical/generation";
 import { idealSecondaryVoltage, referredImpedance, slip, slipFrequencyHz } from "@/lib/electrical/machines";
 import { shortLineDrop } from "@/lib/electrical/lines";
+import { resistiveCurrent, resistiveDrop } from "@/lib/electrical/building";
 import { stateOfCharge } from "@/lib/electrical/storage";
 import { buckCurrentRipple, buckVoltage, inverterFundamentalPeak, singleDiodeCurrent } from "@/lib/electrical/converters";
 import { completeElectricalLab } from "@/lib/electrical-progress";
@@ -585,6 +586,36 @@ export function PvLab({ labId }: { labId: string }) {
     >
       <p className="text-sm">{message}</p>
       <Field label="Current at 0 V, in amperes" value={current} onChange={setCurrent} />
+      <Button type="submit">Check</Button>
+    </form>
+  );
+}
+
+export function FeederLab({ labId }: { labId: string }) {
+  const [current, setCurrent] = useState("");
+  const [drop, setDrop] = useState("");
+  const [message, setMessage] = useState(
+    "2400 W at 240 V through 0.2 Ω. Enter the resistive current and the drop. This is not a code verdict and it does not build a feeder.",
+  );
+  const expectedI = resistiveCurrent(2400, 240);
+  const expectedV = resistiveDrop(expectedI, 0.2);
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const ok = answersMatch(Number(current), expectedI, 0.05) && answersMatch(Number(drop), expectedV, 0.05);
+        if (ok) {
+          setMessage("10 A and 2 V. The percent is not a code pass or a code failure.");
+          void completeElectricalLab(labId);
+          return;
+        }
+        setMessage("Not yet. Current is power over voltage. Drop is current times 0.2 Ω.");
+      }}
+    >
+      <p className="text-sm">{message}</p>
+      <Field label="Current in amperes" value={current} onChange={setCurrent} />
+      <Field label="Drop in volts" value={drop} onChange={setDrop} />
       <Button type="submit">Check</Button>
     </form>
   );
