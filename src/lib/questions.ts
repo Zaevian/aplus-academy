@@ -1,5 +1,12 @@
 import type { Question } from "@/content/schema";
 
+/** Stable 0–1 salt from the full id. Shared by practice and the mock exam. */
+export function saltFromId(id: string): number {
+  let n = 0;
+  for (let i = 0; i < id.length; i++) n = (n * 31 + id.charCodeAt(i)) >>> 0;
+  return (n % 1_000_000) / 1_000_000;
+}
+
 export function shuffle<T>(items: T[], salt = Math.random()): T[] {
   const copy = [...items];
   let s = Math.floor(salt * 1_000_000) + copy.length;

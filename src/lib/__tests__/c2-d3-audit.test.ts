@@ -85,7 +85,7 @@ describe("C2-D3 Software Troubleshooting audit (2026-11-23)", () => {
     expect(`${q.scenario ?? ""} ${q.stem}`).not.toMatch(/was left on/);
     expect(keyText(q.id)).toMatch(/Airplane mode/);
     const wifi = byId("C2-D3-O2-AUTOROTATE-Q002")!;
-    const rotation = wifi.choices.find((c) => c.id === "d")!;
+    const rotation = wifi.choices.find((c) => /rotation lock/i.test(c.text))!;
     expect(rotation.text).toMatch(/rotation lock/i);
     expect(rotation.rationale).not.toMatch(/SoC/);
   });
@@ -99,7 +99,7 @@ describe("C2-D3 Software Troubleshooting audit (2026-11-23)", () => {
     const q = byId("C2-D3-O3-JAILBREAK-Q008")!;
     expect(q.stem).not.toMatch(/true or false/i);
     expect(keyText(q.id)).toMatch(/do not jailbreak/i);
-    expect(q.correct).toEqual(["a"]);
+    expect(q.correct).toHaveLength(1);
   });
 
   it("uncovered 3.x bullets now have a practice-pool item, and prior holdout stays holdout", () => {
@@ -129,14 +129,19 @@ describe("C2-D3 Software Troubleshooting audit (2026-11-23)", () => {
     }
   });
 
-  it("does not rebalance existing answer letters", () => {
-    expect(byId("C2-D3-O1-BSOD-Q001")!.correct).toEqual(["b"]);
-    expect(byId("C2-D3-O1-BSOD-Q004")!.correct).toEqual(["a"]);
+  it("single-answer keys are balanced and multi-select keys stay put", () => {
     expect(byId("C2-D3-O1-BSOD-Q007")!.correct).toEqual(["a", "c"]);
     expect(byId("C2-D3-O4-FAKEAV-Q006")!.correct).toEqual(["a", "b"]);
     const single = C2_D3_QUESTIONS.filter((q) => q.correct.length === 1);
-    const onA = single.filter((q) => q.correct[0] === "a").length;
-    expect(onA / single.length).toBeGreaterThan(0.8);
+    const counts: Record<string, number> = { a: 0, b: 0, c: 0, d: 0 };
+    for (const q of single) {
+      const index = q.choices.findIndex((c) => c.id === q.correct[0]);
+      const letter = "abcd"[index] ?? "?";
+      counts[letter] = (counts[letter] ?? 0) + 1;
+    }
+    for (const letter of ["a", "b", "c", "d"]) {
+      expect(Math.abs((counts[letter] ?? 0) / single.length - 0.25), letter).toBeLessThanOrEqual(0.03);
+    }
   });
 
   it("every C2-D3 item stays on Core 2 domain 3 with a matching id", () => {

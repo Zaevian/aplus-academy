@@ -1,0 +1,3397 @@
+[
+  {
+    "id": "C1-D1-O1-BIOMETRIC-Q001",
+    "choiceText": "Format the NVMe drive to rebuild the TPM as a fingerprint reader.",
+    "append": " A TPM holds an endorsement key and platform configuration registers for measured boot."
+  },
+  {
+    "id": "C1-D1-O1-STORAGE-Q002",
+    "choiceText": "A 2.5-inch SATA HDD with an M.2 ribbon adapter from a kit vendor.",
+    "append": " The drive uses a SATA data connector and a separate SATA power connector."
+  },
+  {
+    "id": "C1-D1-O1-KEYBOARD-Q002",
+    "choiceText": "Replace the motherboard because column faults are southbridge pin maps.",
+    "append": " The southbridge is the chipset block that carries SMBus and the LPC bus."
+  },
+  {
+    "id": "C1-D1-O2-NFC-Q002",
+    "choiceText": "NFC should cover the room; the speaker is defective by definition.",
+    "append": " NFC is a 13.56 MHz radio used for card emulation and peer-to-peer exchanges."
+  },
+  {
+    "id": "C1-D1-O2-LIGHTNING-Q003",
+    "choiceText": "A USB-C to USB-C cable will fit both because Lightning is USB-C.",
+    "append": " A USB-C connector can carry USB 2.0 or USB 3.x traffic, and USB Power Delivery is negotiated on its CC pins."
+  },
+  {
+    "id": "C1-D1-O3-MDM-Q006",
+    "choiceText": "To force Bluetooth pairing PINs to match the Wi-Fi PSK.",
+    "append": " A WPA2-Personal passphrase is 8 to 63 characters and is the secret shared with the access point."
+  },
+  {
+    "id": "C1-D1-O1-SODIMM-Q003",
+    "choiceText": "The module should be installed in the WWAN M.2 slot which shares the memory bus.",
+    "append": " A WWAN M.2 slot seats a cellular modem card that connects to antenna pigtails."
+  },
+  {
+    "id": "C1-D1-O1-WLAN-Q002",
+    "choiceText": "All Intel cards are electrically incompatible with AMD laptops at the antenna connector.",
+    "append": " That connector is a small coaxial U.FL or MHF interface that snaps onto the WLAN card."
+  },
+  {
+    "id": "C1-D1-O2-BT-Q004",
+    "choiceText": "A 4K display that must be driven at full refresh with no compression.",
+    "append": " A 3840 by 2160 60 Hz 8-bit 4:4:4 mode uses a pixel clock near 594 MHz, about 14 gigabits per second."
+  },
+  {
+    "id": "C1-D1-O1-WEBCAM-Q003",
+    "choiceText": "The NVMe drive, because audio is DMA from storage.",
+    "append": " NVMe moves storage blocks through PCIe submission and completion queues."
+  },
+  {
+    "id": "C1-D1-O1-WEBCAM-Q001",
+    "choiceText": "Reimage Windows because USB working proves the internal camera silicon is dead.",
+    "append": " Reimaging reloads the Windows image and replaces the installed drivers and user profiles."
+  },
+  {
+    "id": "C1-D1-O2-NFC-Q003",
+    "choiceText": "Install a docking station so NFC can route through Ethernet.",
+    "append": " A dock's RJ-45 Ethernet jack includes isolation magnetics and commonly runs at 1 Gbps."
+  },
+  {
+    "id": "C1-D1-O1-BATTERY-Q002",
+    "choiceText": "The CMOS coin-cell is failing and is reporting the wrong design capacity.",
+    "append": " A coin cell keeps the real-time clock running and holds CMOS settings when main power is removed."
+  },
+  {
+    "id": "C1-D1-O1-BIOMETRIC-Q004",
+    "choiceText": "The IR camera, which reads RFID at 5 GHz.",
+    "append": " Windows Hello IR cameras light the face with near-infrared LEDs for face sign-in."
+  },
+  {
+    "id": "C1-D1-O1-STORAGE-Q003",
+    "choiceText": "NVMe drives never use a screw; they float under the keyboard.",
+    "append": " NVMe uses PCIe and paired submission and completion queues for its commands."
+  },
+  {
+    "id": "C1-D1-O2-USB-Q001",
+    "choiceText": "Every USB-C port is Thunderbolt 4 and can charge a 140 W workstation notebook.",
+    "append": " Thunderbolt 4 tunnels PCIe and DisplayPort at up to 40 Gbps."
+  },
+  {
+    "id": "C1-D1-O1-KEYBOARD-Q004",
+    "choiceText": "Turn the laptop upside down while it stays powered so Windows can drain the keys.",
+    "append": " The embedded controller scans the keyboard matrix and reports scancodes while the machine is on."
+  },
+  {
+    "id": "C1-D1-O1-SODIMM-Q004",
+    "choiceText": "Press contacts-down flat from above until you hear the battery connector click.",
+    "append": " That battery connector is a multi-pin plug for the pack's power and smart-battery data lines."
+  },
+  {
+    "id": "C1-D1-O2-LIGHTNING-Q004",
+    "choiceText": "Driving a Thunderbolt dock from a USB-C Windows ultrabook.",
+    "append": " A Thunderbolt dock tunnels PCIe and DisplayPort and can supply USB Power Delivery to the laptop."
+  },
+  {
+    "id": "C1-D1-O1-ANTENNA-Q004",
+    "choiceText": "SODIMM pops out because lid angle shares the memory clips.",
+    "append": " SODIMM clips are spring latches that snap over the notches at each end of the module."
+  },
+  {
+    "id": "C1-D1-O3-SYNC-Q001",
+    "choiceText": "MDM remote-wipes the desktop as a required side effect.",
+    "append": " A remote wipe is a queued command that erases an enrolled device after the device reaches the management service."
+  },
+  {
+    "id": "C1-D1-O3-MDM-Q003",
+    "choiceText": "Wait without a passcode because wipes always land instantly even in airplane mode in a river.",
+    "append": " Airplane mode disables the cellular radio and, by default, the Wi-Fi and Bluetooth radios."
+  },
+  {
+    "id": "C1-D1-O1-WEBCAM-Q002",
+    "choiceText": "On the 2.5-inch drive as a 'storage camera' for Windows Hello.",
+    "append": " Windows Hello face sign-in compares an infrared view of the face with an enrolled template."
+  },
+  {
+    "id": "C1-D1-O1-SODIMM-Q001",
+    "choiceText": "Install the DIMM in the M.2 slot with an adapter shim.",
+    "append": " An M.2 slot is a keyed edge connector that accepts SSDs or wireless cards."
+  },
+  {
+    "id": "C1-D1-O1-WLAN-Q004",
+    "choiceText": "Replace the WLAN card with a SODIMM; memory frequency is what LTE actually uses.",
+    "append": " A SODIMM speed grade is a DDR transfer rate counted in megatransfers per second."
+  },
+  {
+    "id": "C1-D1-O2-NFC-Q001",
+    "choiceText": "About ten meters; headsets and speakers.",
+    "append": " Headsets stream stereo with A2DP and carry call audio with the HFP profile."
+  },
+  {
+    "id": "C1-D1-O2-USB-Q002",
+    "choiceText": "Mini-USB and micro-USB are interchangeable if you press firmly.",
+    "append": " Mini-B and Micro-B are both five-pin USB 2.0 connectors with VBUS, data lines, an ID pin, and ground."
+  },
+  {
+    "id": "C1-D1-O3-ESIM-Q001",
+    "choiceText": "Clone the eSIM by NFC-tapping the two phones with Bluetooth off.",
+    "append": " NFC carries small NDEF payloads over its 13.56 MHz radio."
+  },
+  {
+    "id": "C1-D1-O1-BATTERY-Q001",
+    "choiceText": "Run a battery calibration cycle overnight while the laptop stays plugged in.",
+    "append": " A calibration cycle is meant to teach the fuel gauge the pack's full and empty points."
+  },
+  {
+    "id": "C1-D1-O1-BATTERY-Q003",
+    "choiceText": "Replace the CPU because a notebook cannot POST without an SSD.",
+    "append": " The processor needs core voltage, a clock signal, and memory before POST begins."
+  },
+  {
+    "id": "C1-D1-O1-SODIMM-Q002",
+    "choiceText": "Order two DDR5 SODIMMs; the OS will map them over the soldered banks.",
+    "append": " Each DDR5 SODIMM has an onboard SPD hub that stores the module's timing parameters."
+  },
+  {
+    "id": "C1-D1-O2-USB-Q004",
+    "choiceText": "Type-A physically cannot pass electrons; charging there is an OS illusion.",
+    "append": " USB Type-A is the flat rectangular host plug defined by the USB specifications."
+  },
+  {
+    "id": "C1-D1-O1-KEYBOARD-Q003",
+    "choiceText": "Replace the WLAN card; airplane-mode keys share the Wi-Fi pigtails.",
+    "append": " Those pigtails are coaxial leads that carry radio energy between the card and the lid antennas."
+  },
+  {
+    "id": "C1-D1-O3-SYNC-Q003",
+    "choiceText": "Switch the mail protocol to Telnet to compress photos.",
+    "append": " Telnet is a cleartext terminal protocol that uses TCP port 23."
+  },
+  {
+    "id": "C1-D1-O1-SODIMM-Q006",
+    "choiceText": "Install the mismatched stick in the WLAN slot to offload memory pressure.",
+    "append": " A WLAN slot is an M.2 socket keyed for a Wi-Fi card that attaches to antenna leads."
+  },
+  {
+    "id": "C1-D1-O1-BIOMETRIC-Q003",
+    "choiceText": "The ADF on a departmental copier mapped as a laptop FRU.",
+    "append": " The automatic document feeder feeds multiple sheets past the scanner so each page is captured without opening the lid."
+  },
+  {
+    "id": "C1-D1-O3-MDM-Q002",
+    "choiceText": "Full factory wipe because all MDM wipes are full by definition.",
+    "append": " A factory reset erases user data and returns the handset to the initial setup wizard."
+  },
+  {
+    "id": "C1-D1-O1-ANTENNA-Q002",
+    "choiceText": "Inside the AC adapter, which is why Wi-Fi dies when undocked.",
+    "append": " An AC adapter is an external brick that converts wall AC into the laptop's DC input."
+  },
+  {
+    "id": "C1-D1-O3-BYOD-Q002",
+    "choiceText": "MDM is illegal on BYOD in all regions, so technicians should refuse enrollment.",
+    "append": " Enrollment is the step that lets a management server deliver configuration profiles to a device."
+  },
+  {
+    "id": "FND-D0-O5-SAFETY-Q001",
+    "choiceText": "PC plugged in, case on carpet, no strap, RAM tossed on the sofa while you fetch a screwdriver.",
+    "append": " A power supply left plugged in can keep a charge on its primary bulk capacitors."
+  },
+  {
+    "id": "FND-D0-O3-STEMS-Q001",
+    "choiceText": "Which cable carries analog video?",
+    "append": " VGA uses a DE-15 shell and carries analog red, green, and blue signals."
+  },
+  {
+    "id": "FND-D0-O2-GATES-Q001",
+    "choiceText": "They skip to the Core mock because the diagnostic already showed strength there.",
+    "append": " A diagnostic samples objectives to estimate which domains already look strong."
+  },
+  {
+    "id": "FND-D0-O2-GATES-Q002",
+    "choiceText": "Watching a generated video to the last second.",
+    "append": " Playback position records how far the playhead has moved through that clip."
+  },
+  {
+    "id": "FND-D0-O2-REVIEW-Q001",
+    "choiceText": "CompTIA requires RAID questions to appear in groups of ten.",
+    "append": " Common RAID layouts are striping without parity, mirroring, and striping with distributed parity."
+  },
+  {
+    "id": "FND-D0-O4-TS-METHOD-Q001",
+    "choiceText": "Immediately replace the PSU because last week's ticket was a PSU.",
+    "append": " A PSU converts AC mains into the DC rails that feed the motherboard and drives."
+  },
+  {
+    "id": "FND-D0-O5-UNITS-Q002",
+    "choiceText": "SMART has already retired 18 GB of bad sectors on every new drive.",
+    "append": " SMART attributes include the reallocated-sector count, which increases when the drive remaps a failing LBA to a spare sector."
+  },
+  {
+    "id": "C1-D2-O1-PORTS-Q003",
+    "choiceText": "TCP 3389 RDP",
+    "append": " — a graphical Windows desktop session"
+  },
+  {
+    "id": "C1-D2-O4-DNSREC-Q002",
+    "choiceText": "TXT",
+    "append": " — a free-form text record used for SPF and DKIM strings"
+  },
+  {
+    "id": "C1-D2-O6-GATEWAY-Q005",
+    "choiceText": "The second router using a private address, which is illegal",
+    "append": " — RFC 1918 covers 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16"
+  },
+  {
+    "id": "C1-D2-O6-MASK-Q001",
+    "choiceText": "192.168.2.50",
+    "append": " in the 192.168.2.0/24 subnet"
+  },
+  {
+    "id": "C1-D2-O8-PUNCHDOWN-Q001",
+    "choiceText": "Loopback plug",
+    "append": " — it loops frames back into the local NIC to test that port"
+  },
+  {
+    "id": "C1-D2-O6-IPV4-Q004",
+    "choiceText": "Because private addresses route globally without a router",
+    "append": " — those ranges are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16"
+  },
+  {
+    "id": "C1-D2-O8-TAP-Q001",
+    "choiceText": "Punchdown",
+    "append": " — it seats copper conductors into IDC slots on a jack or panel"
+  },
+  {
+    "id": "C1-D2-O1-SMB-Q001",
+    "choiceText": "TCP 3389 (RDP)",
+    "append": " — a graphical Windows remote desktop session"
+  },
+  {
+    "id": "C1-D2-O1-TCP-Q002",
+    "choiceText": "The client is using APIPA, which cannot send SYN packets.",
+    "append": " APIPA draws addresses from 169.254.0.0/16 when no DHCP lease arrives."
+  },
+  {
+    "id": "C1-D2-O2-80211-Q003",
+    "choiceText": "Wi-Fi 6E; 2.4 GHz only",
+    "append": " — 802.11ax with OFDMA on a Wi-Fi 6E radio"
+  },
+  {
+    "id": "C1-D2-O1-PORTS-Q006",
+    "choiceText": "FTP data",
+    "append": " — the connection that carries the file bytes in an FTP transfer"
+  },
+  {
+    "id": "C1-D2-O4-DMARC-Q002",
+    "choiceText": "All internal VLANs collapse into VLAN 1",
+    "append": " — VLAN 1 is the factory default VLAN on many switches"
+  },
+  {
+    "id": "C1-D2-O2-80211-Q004",
+    "choiceText": "802.11a only",
+    "append": " — an early 5 GHz standard with a 54 Mbps PHY rate"
+  },
+  {
+    "id": "C1-D2-O4-DHCPPOOL-Q001",
+    "choiceText": "The 802.11 channel",
+    "append": " — the setting that selects the BSS center frequency"
+  },
+  {
+    "id": "C1-D2-O4-VPN-Q004",
+    "choiceText": "192.168.1.0/24 is public, so NAT is illegal",
+    "append": " — a /24 contains 254 usable host addresses"
+  },
+  {
+    "id": "C1-D2-O6-APIPA-Q001",
+    "choiceText": "The default gateway is 169.254.23.10 by RFC1918",
+    "append": " — the next hop a host uses for off-subnet packets"
+  },
+  {
+    "id": "C1-D2-O8-LOOPBACK-Q003",
+    "choiceText": "Wi-Fi analyzer",
+    "append": " — it displays SSID, channel, and RSSI for nearby basic service sets"
+  },
+  {
+    "id": "C1-D2-O4-VLAN-Q004",
+    "choiceText": "MX records named 'guest' and 'corp'",
+    "append": " — MX records list mail exchangers with a numeric preference"
+  },
+  {
+    "id": "C1-D2-O6-GATEWAY-Q002",
+    "choiceText": "ARP for 192.168.1.20 on the same /24",
+    "append": " — ARP resolves that neighbor's MAC address on the local link"
+  },
+  {
+    "id": "C1-D2-O6-STATIC-Q004",
+    "choiceText": "fe80:: of a guest phone",
+    "append": " — an IPv6 link-local address limited to one local segment"
+  },
+  {
+    "id": "C1-D2-O8-TONER-Q004",
+    "choiceText": "Yes — toners are 6E radios",
+    "append": " (Wi-Fi 6E is 802.11ax operating in the 6 GHz band)"
+  },
+  {
+    "id": "C1-D2-O2-80211-Q006",
+    "choiceText": "A replacement for Ethernet that removes the need for APs.",
+    "append": " IEEE 802.3 Ethernet carries frames over copper or fiber cabling."
+  },
+  {
+    "id": "C1-D2-O4-DHCPPOOL-Q002",
+    "choiceText": "Because exclusions convert the address to APIPA",
+    "append": " (APIPA self-assigns 169.254.0.0/16 if no DHCP offer arrives)"
+  },
+  {
+    "id": "C1-D2-O4-DKIM-Q002",
+    "choiceText": "DKIM failure always means the original author is an attacker.",
+    "append": " Receivers check a DKIM signature against a public key published in DNS."
+  },
+  {
+    "id": "C1-D2-O5-SWITCH-Q001",
+    "choiceText": "PoE wattage remaining",
+    "append": " — the leftover DC power budget on a powered switch port"
+  },
+  {
+    "id": "C1-D2-O6-STATIC-Q002",
+    "choiceText": "DHCP reservations convert to MX records",
+    "append": " — an MX record names a mail exchanger and its preference"
+  },
+  {
+    "id": "C1-D2-O1-PORTS-Q001",
+    "choiceText": "The building's street address on the internet, replacing the IP address.",
+    "append": " An IPv4 address is 32 bits, and an IPv6 address is 128 bits."
+  },
+  {
+    "id": "C1-D2-O3-NTP-Q002",
+    "choiceText": "IPv4 leases",
+    "append": " — addresses a DHCP server hands out from a scope for a finite time"
+  },
+  {
+    "id": "C1-D2-O4-SPF-Q001",
+    "choiceText": "Encryption of the mailbox at rest",
+    "append": " — disk encryption that protects stored messages on the mail server"
+  },
+  {
+    "id": "C1-D2-O1-TCP-Q001",
+    "choiceText": "It replaces IPv4 addresses with port numbers so routing is unnecessary.",
+    "append": " A TCP header includes 16-bit source and destination port fields."
+  },
+  {
+    "id": "C1-D2-O1-UDP-Q001",
+    "choiceText": "It cannot use port numbers; applications share a single datagram queue.",
+    "append": " A UDP header includes a length field and a checksum field."
+  },
+  {
+    "id": "C1-D2-O6-IPV4-Q003",
+    "choiceText": "Public — any 172.x is public",
+    "append": " — a public address is one the internet can route to directly"
+  },
+  {
+    "id": "C1-D2-O7-CABLE-Q001",
+    "choiceText": "Fiber only and an ONT named 'cable'",
+    "append": " — an ONT converts the fiber drop to an Ethernet handoff"
+  },
+  {
+    "id": "C1-D2-O2-24GHZ-Q004",
+    "choiceText": "Perfect non-overlapping coverage because 40 MHz is always cleaner than 20 MHz.",
+    "append": " A 40 MHz width bonds two neighboring 20 MHz channels."
+  },
+  {
+    "id": "C1-D2-O3-DNSSRV-Q002",
+    "choiceText": "The spam gateway only",
+    "append": " — a filter for inbound SMTP before mail reaches the mailbox"
+  },
+  {
+    "id": "C1-D2-O3-DNSSRV-Q004",
+    "choiceText": "Because APIPA will publish the name automatically",
+    "append": " — APIPA addresses are drawn from 169.254.0.0/16"
+  },
+  {
+    "id": "C1-D2-O5-POE-Q002",
+    "choiceText": "You want to inject PoE onto a port that already has PoE",
+    "append": " — an injector is a midspan supply that adds DC power on the pairs"
+  },
+  {
+    "id": "C1-D2-O8-CRIMPER-Q001",
+    "choiceText": "Punchdown tool",
+    "append": " — it presses conductors into a 110 block or a keystone IDC"
+  },
+  {
+    "id": "C1-D2-O8-PUNCHDOWN-Q004",
+    "choiceText": "Open TCP 3389 on the WAN",
+    "append": " — that exposes Remote Desktop to clients coming from the internet"
+  },
+  {
+    "id": "C1-D2-O8-TAP-Q003",
+    "choiceText": "An automatic RFC1918 conversion",
+    "append": " — RFC 1918 reserves 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16"
+  },
+  {
+    "id": "C1-D2-O8-TONER-Q002",
+    "choiceText": "Punchdowns generate the tone automatically",
+    "append": " — a punchdown tool presses each conductor into an IDC slot"
+  },
+  {
+    "id": "C1-D2-O2-RFID-Q001",
+    "choiceText": "RFID is identical to 802.11ax, so the SSID must match the badge number.",
+    "append": " A passive tag draws power from the reader field and returns a short identifier."
+  },
+  {
+    "id": "C1-D2-O3-DHCPSRV-Q004",
+    "choiceText": "Global IPv6 2001: addresses from the cable modem automatically",
+    "append": " — 2001::/16 is allocated global unicast IPv6 space"
+  },
+  {
+    "id": "C1-D2-O4-DKIM-Q003",
+    "choiceText": "The DHCP exclusion range",
+    "append": " — addresses the DHCP server is configured to skip when leasing"
+  },
+  {
+    "id": "C1-D2-O5-ONT-Q003",
+    "choiceText": "All three media use an ONT named 'modem'",
+    "append": " — an ONT terminates the fiber and hands Ethernet to the customer router"
+  },
+  {
+    "id": "C1-D2-O4-VLAN-Q003",
+    "choiceText": "A CNAME from one VLAN to the other",
+    "append": " — a CNAME is a DNS alias that points at one canonical hostname"
+  },
+  {
+    "id": "C1-D2-O2-24GHZ-Q001",
+    "choiceText": "2.4 GHz always offers 160 MHz channels and no Bluetooth interference.",
+    "append": " The 2.4 GHz ISM band spans roughly 2400 MHz through 2483.5 MHz."
+  },
+  {
+    "id": "C1-D2-O8-TONER-Q001",
+    "choiceText": "Wi-Fi analyzer",
+    "append": " — it lists SSIDs, channels, and signal levels for nearby basic service sets"
+  },
+  {
+    "id": "C1-D2-O4-SPF-Q002",
+    "choiceText": "Delete all MX records so receivers skip checks",
+    "append": " — MX records name the inbound mail hosts and rank them by preference"
+  },
+  {
+    "id": "C1-D2-O6-GATEWAY-Q004",
+    "choiceText": "Nothing; any .1 or .254 is equally the gateway by physics",
+    "append": " — both .1 and .254 are ordinary usable host numbers inside a /24"
+  },
+  {
+    "id": "C1-D2-O2-6GHZ-Q002",
+    "choiceText": "Replace the laptop's RAM, because 6 GHz SSIDs are stored in SODIMM.",
+    "append": " A SODIMM is a small-outline memory module used as laptop RAM."
+  },
+  {
+    "id": "C1-D2-O3-UTM-Q001",
+    "choiceText": "Print server",
+    "append": " — it queues print jobs and can deliver them with JetDirect on TCP 9100"
+  },
+  {
+    "id": "C1-D2-O8-ANALYZER-Q003",
+    "choiceText": "Whether pin 3 is open on a patch cord",
+    "append": " — pin 3 is a single conductor in the eight-position RJ45 pinout"
+  },
+  {
+    "id": "C1-D2-O1-TCP-Q004",
+    "choiceText": "HTTPS is defined to use DHCP's transport so leases stay synchronized with sockets.",
+    "append": " DHCP servers listen on UDP 67, and DHCP clients send from UDP 68."
+  },
+  {
+    "id": "C1-D2-O3-IOT-Q001",
+    "choiceText": "SAN",
+    "append": " — block storage reached over Fibre Channel or iSCSI"
+  },
+  {
+    "id": "C1-D2-O4-VPN-Q002",
+    "choiceText": "Site-to-site uses only Telnet; remote-access uses only FTP.",
+    "append": " Telnet is a cleartext CLI on TCP 23, and FTP control listens on TCP 21."
+  },
+  {
+    "id": "C1-D2-O6-APIPA-Q004",
+    "choiceText": "Set DNS to 8.8.8.8 and declare victory",
+    "append": " — 8.8.8.8 is a public recursive DNS resolver on the internet"
+  },
+  {
+    "id": "C1-D2-O6-STATIC-Q001",
+    "choiceText": "Nothing; static addressing is removed from V15",
+    "append": " — a static address is configured on the host and stays until someone edits it"
+  },
+  {
+    "id": "C1-D2-O5-AP-Q001",
+    "choiceText": "In series with the ONT on the WAN port as a requirement",
+    "append": " — an ONT is the optical demarcation that hands Ethernet off the fiber"
+  },
+  {
+    "id": "C1-D2-O5-AP-Q002",
+    "choiceText": "It must disable all radios to be an AP",
+    "append": " — 802.11 radios transmit beacons that advertise the SSID and rates"
+  },
+  {
+    "id": "C1-D2-O5-ONT-Q004",
+    "choiceText": "Always replace ONTs; they are unlicensed Wi-Fi 6E APs.",
+    "append": " Wi-Fi 6E is 802.11ax service operating in the 6 GHz band."
+  },
+  {
+    "id": "C1-D2-O2-CHANNEL-Q004",
+    "choiceText": "Assign 1, 2, and 3 to 'stay close' for roaming.",
+    "append": " Neighboring 2.4 GHz channels are centered 5 MHz apart."
+  },
+  {
+    "id": "C1-D2-O5-ROUTER-Q004",
+    "choiceText": "Learning MAC tables only, never IP",
+    "append": " — a switch learns source MAC addresses and forwards frames from that table"
+  },
+  {
+    "id": "C1-D2-O7-DSL-Q001",
+    "choiceText": "It requires a clear view of geosynchronous space",
+    "append": " — geostationary satellites orbit near 36,000 km and add a long round trip"
+  },
+  {
+    "id": "C1-D2-O7-DSL-Q003",
+    "choiceText": "Enable Telnet 23 on the DSLAM from the WAN",
+    "append": " — Telnet on TCP 23 carries the remote command line in cleartext"
+  },
+  {
+    "id": "C1-D2-O2-6GHZ-Q004",
+    "choiceText": "Identical, because Wi-Fi law requires equal cell size per band.",
+    "append": " Unlicensed 6 GHz WLAN service is bound by regional transmit-power caps."
+  },
+  {
+    "id": "C1-D2-O2-5GHZ-Q001",
+    "choiceText": "NFC at 13.56 MHz for file copy",
+    "append": " — NFC couples two devices across only a few centimeters"
+  },
+  {
+    "id": "C1-D2-O2-5GHZ-Q004",
+    "choiceText": "The client is using IPv6, which 5 GHz cannot carry.",
+    "append": " IPv6 uses 128-bit addresses, and a host can form them with SLAAC."
+  },
+  {
+    "id": "C1-D2-O2-6GHZ-Q001",
+    "choiceText": "Every 802.11n phone already speaks 6 GHz, so compatibility is universal.",
+    "append": " 802.11n is Wi-Fi 4 and reaches up to a 600 Mbps PHY with MIMO."
+  },
+  {
+    "id": "C1-D2-O4-DHCPPOOL-Q005",
+    "choiceText": "One infinite lease pool shared with the gateway's address and no exclusions",
+    "append": " — a DHCP scope offers addresses from its pool for the configured lease time"
+  },
+  {
+    "id": "C1-D2-O4-DKIM-Q001",
+    "choiceText": "It lists sending IPs the way SPF does, and only that.",
+    "append": " SPF is a DNS policy naming the hosts allowed to send mail for a domain."
+  },
+  {
+    "id": "C1-D2-O5-AP-Q003",
+    "choiceText": "Change the SSID to 6 GHz to reduce wattage.",
+    "append": " A 6 GHz SSID is beaconed by a Wi-Fi 6E radio or a newer 6 GHz radio."
+  },
+  {
+    "id": "C1-D2-O1-UDP-Q003",
+    "choiceText": "UDP is required so DHCP can piggyback the DNS packet.",
+    "append": " DHCP runs a separate exchange using UDP port 67 and UDP port 68."
+  },
+  {
+    "id": "C1-D2-O2-CHANNEL-Q003",
+    "choiceText": "PoE++",
+    "append": " — IEEE 802.3bt power, in the roughly 60 to 100 watt class"
+  },
+  {
+    "id": "C1-D2-O7-SAT-Q002",
+    "choiceText": "A downtown office next to a fiber hut that needs 2 ms RTT",
+    "append": " — that hut is the provider point where fiber plant already reaches the building"
+  },
+  {
+    "id": "C1-D2-O1-FTP-Q002",
+    "choiceText": "DNS 53 is blocked, so the control channel cannot find the data channel's name.",
+    "append": " Ordinary lookups use UDP 53, and zone transfers use TCP 53."
+  },
+  {
+    "id": "C1-D2-O2-5GHZ-Q002",
+    "choiceText": "Smaller cells convert the AP into a WISP subscriber module.",
+    "append": " A WISP is a fixed wireless WAN from a provider tower to a customer radio."
+  },
+  {
+    "id": "C1-D2-O5-POE-Q003",
+    "choiceText": "af is 100 W; at is 1 W; bt is Wi-Fi 6E",
+    "append": " — Wi-Fi 6E is 802.11ax service operating in the 6 GHz band"
+  },
+  {
+    "id": "C1-D2-O7-FIBER-Q001",
+    "choiceText": "It has geosynchronous latency of 600 ms by design",
+    "append": " — a geostationary satellite orbits about 36,000 km above the equator"
+  },
+  {
+    "id": "C1-D2-O8-ANALYZER-Q002",
+    "choiceText": "Punchdowns automatically publish SSIDs",
+    "append": " — each punchdown seats a conductor into an insulation-displacement contact"
+  },
+  {
+    "id": "C1-D2-O4-SPF-Q003",
+    "choiceText": "It converts AAAA records into CNAMEs.",
+    "append": " An AAAA record maps a hostname to an IPv6 address, and a CNAME is an alias to a canonical hostname."
+  },
+  {
+    "id": "C1-D2-O6-APIPA-Q002",
+    "choiceText": "They get full internet via 169.254.0.1 as a public NAT",
+    "append": " — NAT rewrites a private source address when packets cross the edge router"
+  },
+  {
+    "id": "C1-D3-O1-VA-Q003",
+    "choiceText": "Variable aperture",
+    "append": " on a zoom lens whose widest iris opening changes with focal length"
+  },
+  {
+    "id": "C1-D3-O2-RJ45-Q002",
+    "choiceText": "Molex",
+    "append": " on the 4-pin peripheral plug that carries 5 V and 12 V"
+  },
+  {
+    "id": "C1-D3-O2-RJ45-Q003",
+    "choiceText": "CCFL inverter output",
+    "append": " feeding high-voltage AC into a cold-cathode fluorescent tube"
+  },
+  {
+    "id": "C1-D3-O3-SODIMM-Q001",
+    "choiceText": "Any DDR3, because laptops are generation-agnostic",
+    "append": " using 204-pin modules that run at 1.5 V"
+  },
+  {
+    "id": "C1-D3-O5-HSM-Q004",
+    "choiceText": "Hybrid SATA multiplexer",
+    "append": " that attaches several SATA drives to one host port"
+  },
+  {
+    "id": "C1-D3-O7-ADF-Q006",
+    "choiceText": "Analog display framework",
+    "append": " for analog red, green, and blue with separate sync on a DE-15 connector"
+  },
+  {
+    "id": "C1-D3-O1-TN-Q002",
+    "choiceText": "Best factory color calibration out of any LCD.",
+    "append": " A scaler lookup table can store those factory color values."
+  },
+  {
+    "id": "C1-D3-O5-ARM-Q004",
+    "choiceText": "Arrayed RAID Module",
+    "append": " that groups member disks into one logical volume"
+  },
+  {
+    "id": "C1-D3-O5-TPM-Q001",
+    "choiceText": "The disk automatically becomes RAID 1",
+    "append": " with every block copied onto a second disk"
+  },
+  {
+    "id": "C1-D3-O5-TPM-Q003",
+    "choiceText": "RAID 0 as the only allowed disk",
+    "append": " with the blocks striped and no parity stored"
+  },
+  {
+    "id": "C1-D3-O6-WATTAGE-Q001",
+    "choiceText": "Pick the lowest wattage that matches the GPU's TDP exactly with 0% headroom",
+    "append": " on the 12 V rail that feeds the graphics card"
+  },
+  {
+    "id": "C1-D3-O1-TN-Q004",
+    "choiceText": "Mini-LED backlight driver",
+    "append": " that groups thousands of tiny LEDs into dimming zones"
+  },
+  {
+    "id": "C1-D3-O3-SODIMM-Q002",
+    "choiceText": "It uses DIMMs standing on edge in the hinge.",
+    "append": " Full-height desktop DIMMs would occupy that lid pivot."
+  },
+  {
+    "id": "C1-D3-O8-INKJET-Q002",
+    "choiceText": "The impact ribbon",
+    "append": " is an inked fabric band struck by the pins of a dot-matrix head"
+  },
+  {
+    "id": "C1-D3-O1-DIGITIZER-Q001",
+    "choiceText": "The GPU, because touch is rendered as pixels",
+    "append": " inside the framebuffer that the display pipeline scans out to the panel"
+  },
+  {
+    "id": "C1-D3-O1-IPS-Q002",
+    "choiceText": "The panel is actually TN and should be replaced under warranty as defective.",
+    "append": " Twisted-nematic crystals shift hue at steep vertical angles."
+  },
+  {
+    "id": "C1-D3-O4-REMOVABLE-Q004",
+    "choiceText": "Single-layer DVD-R (about 4.7 GB)",
+    "append": " recorded by a 650 nm red laser"
+  },
+  {
+    "id": "C1-D3-O7-ADF-Q004",
+    "choiceText": "T568A punchdown into the ADF",
+    "append": " with the green pair landed on pins 1 and 2"
+  },
+  {
+    "id": "C1-D3-O3-CHANNELS-Q001",
+    "choiceText": "Whatever two slots are closest to the CPU, ignoring the manual",
+    "append": " in favor of the sockets beside the voltage-regulator coils"
+  },
+  {
+    "id": "C1-D3-O2-RJ45-Q001",
+    "choiceText": "None — RJ11 and RJ45 are identical eight-pin connectors.",
+    "append": " Both are modular registered jacks for copper cabling."
+  },
+  {
+    "id": "C1-D3-O4-RAID6-Q001",
+    "choiceText": "Survives only if both failed disks were in the same mirror pair",
+    "append": " where those two disks hold identical copies of the same blocks"
+  },
+  {
+    "id": "C1-D3-O4-REMOVABLE-Q002",
+    "choiceText": "BD-R optical disc",
+    "append": " read by a 405 nm blue-violet laser in an optical drive"
+  },
+  {
+    "id": "C1-D3-O2-USB-Q003",
+    "choiceText": "Molex 4-pin",
+    "append": " that supplies 5 V on the red wire and 12 V on the yellow wire"
+  },
+  {
+    "id": "C1-D3-O2-UTP-Q004",
+    "choiceText": "T568A, which Cat 5e cannot terminate",
+    "append": " with the green pair placed on pins 1 and 2"
+  },
+  {
+    "id": "C1-D3-O6-ATX24-Q002",
+    "choiceText": "An F-type coax to the chipset",
+    "append": " using a threaded 75-ohm connector on RG-6 cable"
+  },
+  {
+    "id": "C1-D3-O1-OLED-Q004",
+    "choiceText": "OLED for infinite contrast, ignoring the atrium light and the static slide.",
+    "append": " Each pixel in that panel is an organic film that emits its own light."
+  },
+  {
+    "id": "C1-D3-O2-FIBER-Q001",
+    "choiceText": "USB 2.0 active extension",
+    "append": " that repeats a 480 Mbps signal across a few tens of meters of copper"
+  },
+  {
+    "id": "C1-D3-O7-SECUREPRINT-Q004",
+    "choiceText": "You want to disable Ethernet legally",
+    "append": " by administratively shutting the printer RJ45 jack"
+  },
+  {
+    "id": "C1-D3-O1-TN-Q001",
+    "choiceText": "Mini-LED",
+    "append": " built as a dense grid of tiny LEDs in dimming zones"
+  },
+  {
+    "id": "C1-D3-O2-UTP-Q001",
+    "choiceText": "It must be coaxial RG-6 because Ethernet is illegal in plenums",
+    "append": " and should use 75-ohm cable with a threaded F-type connector"
+  },
+  {
+    "id": "C1-D3-O3-DIMM-Q005",
+    "choiceText": "Sand them so they fit a DDR5 slot",
+    "append": " by grinding the alignment notch and the gold edge contacts"
+  },
+  {
+    "id": "C1-D3-O6-ATX24-Q004",
+    "choiceText": "Replace the motherboard before touching cables",
+    "append": " by moving the socketed processor across with that board"
+  },
+  {
+    "id": "C1-D3-O5-COOLING-Q005",
+    "choiceText": "Use toothpaste in a pinch because it is also 'paste'",
+    "append": " which is a water-based gel that dries on the heat spreader"
+  },
+  {
+    "id": "C1-D3-O5-PCIE-Q001",
+    "choiceText": "A PCIe x1 slot because it fits if you angle it",
+    "append": " into a connector wired as one PCIe lane"
+  },
+  {
+    "id": "C1-D3-O5-UEFI-Q004",
+    "choiceText": "The inkjet alignment page",
+    "append": " that prints a nozzle pattern used to line up the printhead"
+  },
+  {
+    "id": "C1-D3-O1-INVERTER-Q001",
+    "choiceText": "The GPU has no video output at all.",
+    "append": " The graphics pipeline scans no frame out to the panel."
+  },
+  {
+    "id": "C1-D3-O2-DB9-Q001",
+    "choiceText": "VGA 15-pin",
+    "append": " carrying analog red, green, blue, and sync on a DE-15 shell"
+  },
+  {
+    "id": "C1-D3-O4-RAID0-Q002",
+    "choiceText": "It goes degraded but stays online using parity",
+    "append": " by rebuilding missing blocks from an XOR parity block on another disk"
+  },
+  {
+    "id": "C1-D3-O4-RAID10-Q001",
+    "choiceText": "RAID 0 — fastest, and redundancy is implied by four disks",
+    "append": " with successive blocks alternated across each spindle"
+  },
+  {
+    "id": "C1-D3-O6-VAC-Q005",
+    "choiceText": "The CPU socket",
+    "append": " that clamps the processor against the motherboard contacts"
+  },
+  {
+    "id": "C1-D3-O8-FUSER-Q003",
+    "choiceText": "Instead of processing",
+    "append": " the page data into a raster bitmap on the formatter"
+  },
+  {
+    "id": "C1-D3-O1-VA-Q002",
+    "choiceText": "OLED cannot be used in laptops.",
+    "append": " Its stack places thin organic films between the electrodes."
+  },
+  {
+    "id": "C1-D3-O1-VA-Q001",
+    "choiceText": "e-paper",
+    "append": " that holds charged pigment particles after each drive pulse"
+  },
+  {
+    "id": "C1-D3-O2-T568-Q003",
+    "choiceText": "Installed a plenum jacket on a riser run.",
+    "append": " That sheath is a CMP jacket meant for air-handling space."
+  },
+  {
+    "id": "C1-D3-O2-UTP-Q002",
+    "choiceText": "Always, because shielding doubles gigabit speed",
+    "append": " when foil surrounds each twisted pair inside the jacket"
+  },
+  {
+    "id": "C1-D3-O4-RAID10-Q002",
+    "choiceText": "A single disk with ECC RAM",
+    "append": " whose extra chips correct single-bit errors"
+  },
+  {
+    "id": "C1-D3-O8-INKJET-Q004",
+    "choiceText": "Powering down if the manual says so",
+    "append": " with the printhead parked and capped in the service station"
+  },
+  {
+    "id": "C1-D3-O3-SODIMM-Q004",
+    "choiceText": "SODIMM requires a 24-pin ATX extension.",
+    "append": " That plug feeds 3.3 V, 5 V, and 12 V to a desktop motherboard."
+  },
+  {
+    "id": "C1-D3-O5-ATX-Q002",
+    "choiceText": "The CPU becomes ARM automatically",
+    "append": " and takes on a RISC instruction set fixed in the silicon"
+  },
+  {
+    "id": "C1-D3-O7-SECUREPRINT-Q006",
+    "choiceText": "You must replace the PSU rails in the MFD first",
+    "append": " and the DC supply that heats the fuser roller"
+  },
+  {
+    "id": "C1-D3-O4-M2-Q001",
+    "choiceText": "Always SAS 22.80 Gbps",
+    "append": " on the dual-ported serial SCSI bus used by enterprise drives"
+  },
+  {
+    "id": "C1-D3-O4-RAID1-Q001",
+    "choiceText": "Available only if you also had RAID 6 parity",
+    "append": " from two parity blocks distributed across the member disks"
+  },
+  {
+    "id": "C1-D3-O6-RAILS-Q006",
+    "choiceText": "The Secure Boot key store",
+    "append": " that holds the platform key and the allowed-signature database"
+  },
+  {
+    "id": "C1-D3-O1-DIGITIZER-Q004",
+    "choiceText": "The OLED/LCD and digitizer are guaranteed to be one fused part, so both are 100% dead.",
+    "append": " The touch film in that stack is laminated to the cover glass."
+  },
+  {
+    "id": "C1-D3-O3-SODIMM-Q003",
+    "choiceText": "Always ECC registered",
+    "append": " with a register on the address and command lines and extra correction chips"
+  },
+  {
+    "id": "C1-D3-O1-DIGITIZER-Q002",
+    "choiceText": "The entire LCD assembly must be replaced because digitizers are never separate.",
+    "append": " Bonded modules join the touch film to the cover glass with optically clear adhesive."
+  },
+  {
+    "id": "C1-D3-O5-UEFI-Q001",
+    "choiceText": "RAID 0 on the USB stick",
+    "append": " with the blocks striped across the drives and no parity stored"
+  },
+  {
+    "id": "C1-D3-O6-MODULAR-Q005",
+    "choiceText": "Ignore it; redundant means failed modules repair themselves",
+    "append": " inside the sealed power-module enclosure"
+  },
+  {
+    "id": "C1-D3-O1-MINILED-Q001",
+    "choiceText": "A self-emissive organic pixel technology identical to OLED.",
+    "append": " Each organic subpixel in that design emits its own light."
+  },
+  {
+    "id": "C1-D3-O7-PCL-Q006",
+    "choiceText": "Place it on thick carpet with zero exhaust clearance",
+    "append": " so the chassis fan recirculates heated air from under the base"
+  },
+  {
+    "id": "C1-D3-O1-INVERTER-Q003",
+    "choiceText": "Flips USB-C DisplayPort Alt Mode polarity",
+    "append": " on the SuperSpeed pairs that carry the video lanes"
+  },
+  {
+    "id": "C1-D3-O8-LASER-Q005",
+    "choiceText": "Install PostScript to physically move cyan",
+    "append": " by switching the formatter to that page-description language"
+  },
+  {
+    "id": "C1-D3-O1-ATTR-Q004",
+    "choiceText": "The refresh rate drops to 30 Hz at lower resolutions; raise it",
+    "append": " by programming a higher vertical refresh in the panel timing controller"
+  },
+  {
+    "id": "C1-D3-O1-DIGITIZER-Q003",
+    "choiceText": "The analog-to-digital chip inside a VGA GPU",
+    "append": " that quantizes analog red, green, and blue voltages into digital samples"
+  },
+  {
+    "id": "C1-D3-O3-CHANNELS-Q004",
+    "choiceText": "Faster than quad-channel because the sticks are closer",
+    "append": " to the processor's on-die memory controller"
+  },
+  {
+    "id": "C1-D3-O4-NVME-Q001",
+    "choiceText": "A 3.5-inch spindle speed",
+    "append": " quoted in revolutions per minute for magnetic platters in a hard disk"
+  },
+  {
+    "id": "C1-D3-O6-MODULAR-Q004",
+    "choiceText": "It converts the PSU to redundant",
+    "append": " by adding a second hot-swap module on a shared power backplane"
+  },
+  {
+    "id": "C1-D3-O2-HDMI-Q004",
+    "choiceText": "DVI carries Ethernet, so the monitor will appear on the network",
+    "append": " through a 1000BASE-T interface in the display"
+  },
+  {
+    "id": "C1-D3-O3-DDR-Q003",
+    "choiceText": "Automatic conversion of the slower kit to DDR5",
+    "append": " including that generation's on-module power-management IC"
+  },
+  {
+    "id": "C1-D3-O3-DIMM-Q004",
+    "choiceText": "OLED burn-in on the DIMM heat spreader",
+    "append": " which is the metal cover over the memory packages"
+  },
+  {
+    "id": "C1-D3-O3-ECC-Q005",
+    "choiceText": "Required for dual-channel on laptops",
+    "append": " with one SODIMM seated on each memory channel"
+  },
+  {
+    "id": "C1-D3-O8-DRUM-Q001",
+    "choiceText": "Used as a Mini-LED backlight",
+    "append": " built from thousands of tiny LEDs set into dimming zones"
+  },
+  {
+    "id": "C1-D3-O8-DRUM-Q003",
+    "choiceText": "UEFI Secure Boot",
+    "append": " that checks a signed bootloader before the operating system starts"
+  },
+  {
+    "id": "C1-D3-O4-NVME-Q004",
+    "choiceText": "The board converts SATA to Thunderbolt",
+    "append": " over a USB-C link that tunnels PCIe and DisplayPort"
+  },
+  {
+    "id": "C1-D3-O5-TPM-Q005",
+    "choiceText": "The Molex connector polarity",
+    "append": " on the yellow 12 V wire and the red 5 V wire"
+  },
+  {
+    "id": "C1-D3-O7-ADF-Q002",
+    "choiceText": "The ADF duplex path at 200 ppm",
+    "append": " where the sheet is routed through again for the second side"
+  },
+  {
+    "id": "C1-D3-O7-PRINTSERVER-Q002",
+    "choiceText": "Terminate LC fiber inside the ADF",
+    "append": " with a small latching connector on a duplex fiber pair"
+  },
+  {
+    "id": "C1-D3-O1-VA-Q004",
+    "choiceText": "Only Mini-LED removes the need to choose a liquid-crystal alignment.",
+    "append": " Thousands of tiny LEDs fill the dimming zones in that design."
+  },
+  {
+    "id": "C1-D3-O5-CPU-Q002",
+    "choiceText": "Secure Boot fills in the missing watts",
+    "append": " by checking bootloader signatures in the firmware database"
+  },
+  {
+    "id": "C1-D3-O8-LASER-Q003",
+    "choiceText": "Defrag the drum weekly like an HDD",
+    "append": " by packing file blocks into contiguous sectors on magnetic platters"
+  },
+  {
+    "id": "C1-D3-O2-T568-Q005",
+    "choiceText": "STP foil must be removed for at least 8 inches.",
+    "append": " That stripped section includes the foil shield and the bare drain wire."
+  },
+  {
+    "id": "C1-D3-O3-ECC-Q002",
+    "choiceText": "Convert DDR4 into DDR5",
+    "append": " by adopting that generation's on-module power-management IC and its lower supply voltage"
+  },
+  {
+    "id": "C1-D3-O7-PCL-Q002",
+    "choiceText": "The fuser temperature being 1 °C low",
+    "append": " on the heated roller that bonds toner onto the page"
+  },
+  {
+    "id": "C1-D3-O1-MINILED-Q002",
+    "choiceText": "A failed inverter on the CCFL rail",
+    "append": " that has stopped making the high AC voltage for a fluorescent tube"
+  },
+  {
+    "id": "C1-D3-O4-NVME-Q003",
+    "choiceText": "DB9 console signaling",
+    "append": " that uses RS-232 voltage levels on a nine-pin serial port"
+  },
+  {
+    "id": "C1-D3-O5-UEFI-Q006",
+    "choiceText": "Convert the CPU to ARM",
+    "append": " whose cores use a reduced instruction set fixed in the silicon"
+  },
+  {
+    "id": "C1-D3-O8-THERMAL-Q002",
+    "choiceText": "More 3.3 V from the ATX rail",
+    "append": " on the orange conductors in the 24-pin motherboard plug"
+  },
+  {
+    "id": "C1-D3-O1-OLED-Q003",
+    "choiceText": "Both use a CCFL inverter.",
+    "append": " That circuit raises DC to the high AC voltage a fluorescent tube requires."
+  },
+  {
+    "id": "C1-D3-O4-REMOVABLE-Q003",
+    "choiceText": "Install the DVD in the M.2 slot with an adapter",
+    "append": " keyed for a 22 mm-wide solid-state drive or a wireless card"
+  },
+  {
+    "id": "C1-D3-O5-TPM-Q002",
+    "choiceText": "A networked HSM in the rack by definition",
+    "append": " serving as a tamper-resistant appliance for organizational key storage"
+  },
+  {
+    "id": "C1-D3-O5-TPM-Q004",
+    "choiceText": "Mini-LED encryption zones",
+    "append": " that dim clusters of tiny backlight LEDs behind the glass"
+  },
+  {
+    "id": "C1-D3-O3-DDR-Q002",
+    "choiceText": "The wattage of the PSU required",
+    "append": " as calculated from the 12 V budget of the processor and the graphics card"
+  },
+  {
+    "id": "C1-D4-O2-ELASTIC-Q004",
+    "choiceText": "A Type 1 beep code",
+    "append": " from the motherboard speaker when firmware reports a hardware fault during power-on"
+  },
+  {
+    "id": "C1-D4-O2-PAAS-Q001",
+    "choiceText": "You only use a finished app in a browser and never deploy code",
+    "append": " because the vendor hosts and updates that finished application for the people who use it"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q009",
+    "choiceText": "File synchronization between the three servers",
+    "append": " so the same folders stay current on each of those machines"
+  },
+  {
+    "id": "C1-D4-O2-ELASTIC-Q001",
+    "choiceText": "You buy one huge server and never change it",
+    "append": " and that server remains at the purchased size for its whole service life"
+  },
+  {
+    "id": "C1-D4-O2-HYBRID-Q003",
+    "choiceText": "Private cloud meaning the data is on the public internet unauthenticated",
+    "append": " so anyone who can open the address can download the files with no sign-in"
+  },
+  {
+    "id": "C1-D4-O2-ELASTIC-Q002",
+    "choiceText": "Scale-up of a single box only",
+    "append": " by moving that one machine to a larger vCPU and memory size"
+  },
+  {
+    "id": "C1-D4-O1-TYPE2-Q002",
+    "choiceText": "Disable VT-x to force software emulation for accuracy",
+    "append": " and the product then translates guest instructions in software without the CPU virtualization extensions"
+  },
+  {
+    "id": "C1-D4-O2-IAAS-Q004",
+    "choiceText": "A consumer photo gallery with no VM access",
+    "append": " where people only view and share pictures in the vendor's finished application"
+  },
+  {
+    "id": "C1-D4-O1-CONTAINER-Q008",
+    "choiceText": "Store production passwords in the public registry README",
+    "append": " where anyone browsing that registry can read those credentials in plain text"
+  },
+  {
+    "id": "C1-D4-O1-TYPE1-Q007",
+    "choiceText": "Each guest requires a dedicated physical NIC by law",
+    "append": " so each guest would get its own uplink cable and a port on the physical switch"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q010",
+    "choiceText": "A Type 1 hypervisor",
+    "append": " that runs directly on the hardware and hosts complete guest machines"
+  },
+  {
+    "id": "C1-D4-O1-TYPE2-Q003",
+    "choiceText": "Type 2 products never run on laptops",
+    "append": " and a Type 2 hypervisor is an application installed on a host operating system"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q002",
+    "choiceText": "The hypervisor converted the VMs into containers and dropped RAM.",
+    "append": " A container packages the application and its libraries while sharing the host kernel."
+  },
+  {
+    "id": "C1-D4-O2-IAAS-Q001",
+    "choiceText": "The hypervisor firmware only, never the OS",
+    "append": " and that firmware is the bare-metal virtualization code on the provider's physical hosts"
+  },
+  {
+    "id": "C1-D4-O2-MULTITENANT-Q007",
+    "choiceText": "Making the cloud single-tenant by disabling Ethernet",
+    "append": " which shuts the network link and stops packets from reaching the workloads"
+  },
+  {
+    "id": "C1-D4-O1-TYPE2-Q007",
+    "choiceText": "Type 2 is common on technician laptops",
+    "append": " where products such as VirtualBox and VMware Workstation run on the host operating system"
+  },
+  {
+    "id": "C1-D4-O1-TYPE2-Q006",
+    "choiceText": "The guest is actually SaaS and needs a license key in firmware",
+    "append": " and SaaS is the vendor's application opened over the network in a browser"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q006",
+    "choiceText": "Snapshots automatically compress the datastore to zero",
+    "append": " and a snapshot is a delta file stored beside the base virtual disk"
+  },
+  {
+    "id": "C1-D4-O1-TYPE1-Q001",
+    "choiceText": "It installs as an application on top of Windows 11 Home.",
+    "append": " The host operating system under that installed application schedules the PC's hardware."
+  },
+  {
+    "id": "C1-D4-O1-CONTAINER-Q005",
+    "choiceText": "Containers encrypt the hypervisor so VMs cannot start",
+    "append": " and a container is a process group walled off with namespaces and cgroups"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q006",
+    "choiceText": "Containers sharing a kernel on each thin client",
+    "append": " and each container runs on that machine's kernel with the app and its libraries"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q001",
+    "choiceText": "The hypervisor is the guest; the VM is Type 3 firmware.",
+    "append": " A hypervisor schedules processor time and memory for the workloads placed on it."
+  },
+  {
+    "id": "C1-D4-O1-CONTAINER-Q001",
+    "choiceText": "A container always includes a full Windows kernel",
+    "append": " which is the NT kernel a Windows system boots with its own drivers and memory manager"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q002",
+    "choiceText": "Replace CMOS batteries in the thin clients",
+    "append": " and those coin cells only hold the real-time clock and saved firmware settings with the cord unplugged"
+  },
+  {
+    "id": "C1-D4-O2-SAAS-Q003",
+    "choiceText": "Need to RDP the SaaS VM and run chkdsk",
+    "append": " and SaaS is the vendor's application, while chkdsk checks a Windows file system on a local disk"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q005",
+    "choiceText": "Thin clients store every mailbox offline by default",
+    "append": " and an offline cache is a local mailbox file kept on the endpoint for disconnected use"
+  },
+  {
+    "id": "C1-D4-O2-HYBRID-Q002",
+    "choiceText": "Replace CMOS batteries in the cloud region",
+    "append": " and that coin cell only keeps the motherboard clock and firmware settings during power loss"
+  },
+  {
+    "id": "C1-D4-O2-ELASTIC-Q007",
+    "choiceText": "Fire is impossible in public cloud",
+    "append": " and a public region is housed in physical datacenters with power and cooling equipment"
+  },
+  {
+    "id": "C1-D4-O2-MULTITENANT-Q001",
+    "choiceText": "Your data is published to the internet",
+    "append": " where anyone who can reach the address can retrieve the files"
+  },
+  {
+    "id": "C1-D4-O2-PAAS-Q004",
+    "choiceText": "A raw VM with a public IP",
+    "append": " where you patch the guest operating system and choose the virtual hardware size"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q001",
+    "choiceText": "A container that shares the user's laptop kernel",
+    "append": " and it packages the app and libraries on that shared kernel with no separate guest operating system"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q003",
+    "choiceText": "SaaS deleted the Windows profile because of metering",
+    "append": " and that metering only records consumption of the vendor's application for billing"
+  },
+  {
+    "id": "C1-D4-O1-VM-Q008",
+    "choiceText": "Snapshots always encrypt the guest so restores are impossible",
+    "append": " and encryption scrambles disk blocks with a key so they stay unreadable without it"
+  },
+  {
+    "id": "C1-D4-O2-IAAS-Q003",
+    "choiceText": "The provider's physical cameras",
+    "append": " which record the halls, doors, and equipment cages"
+  },
+  {
+    "id": "C1-D4-O2-MULTITENANT-Q004",
+    "choiceText": "Hybrid needs a path between environments",
+    "append": " such as a site-to-site VPN or dedicated circuit between the private site and the public provider"
+  },
+  {
+    "id": "C1-D4-O1-VDI-Q004",
+    "choiceText": "RDP farms always run on Type 2 laptop hypervisors",
+    "append": " and a Type 2 hypervisor is an application that runs on a laptop operating system"
+  },
+  {
+    "id": "C1-D5-O2-SMART-Q002",
+    "choiceText": "Switch the printer to PostScript",
+    "append": " which is a page-description language a laser printer uses to draw each page"
+  },
+  {
+    "id": "C1-D5-O3-BURNIN-Q001",
+    "choiceText": "Fuser ghosting on paper",
+    "append": " where a faint second image repeats down the sheet at the fuser roller's spacing"
+  },
+  {
+    "id": "C1-D5-O6-JAM-Q007",
+    "choiceText": "The fuser, which may be too hot for punched paper",
+    "append": " because that assembly's heat and pressure are what melt toner into the paper fibers"
+  },
+  {
+    "id": "C1-D5-O4-MOBILEMALWARE-Q008",
+    "choiceText": "The phone's storage is too fragmented to install new apps",
+    "append": " and the flash controller wear-levels blocks as part of normal phone storage management"
+  },
+  {
+    "id": "C1-D5-O6-QUEUE-Q004",
+    "choiceText": "APIPA on IPv6 only as the only possible cause",
+    "append": " and APIPA is an IPv4 link-local address in 169.254.0.0/16 that a host assigns itself when DHCP offers nothing"
+  },
+  {
+    "id": "C1-D5-O6-GHOST-Q001",
+    "choiceText": "OLED burn-in of the printer",
+    "append": " where static screen elements wear the organic pixels and leave a silhouette on the panel"
+  },
+  {
+    "id": "C1-D5-O1-POST-Q001",
+    "choiceText": "Replace the CMOS battery because clocks cause POST LEDs",
+    "append": " and that coin cell only keeps the real-time clock and firmware settings while the PC is unplugged"
+  },
+  {
+    "id": "C1-D5-O3-PROJECTOR-Q008",
+    "choiceText": "The lamp has reached end of life and needs replacement",
+    "append": " after the rated hours are used and the picture has gone dim or changed color"
+  },
+  {
+    "id": "C1-D5-O5-FLAPPING-Q004",
+    "choiceText": "Replace CMOS in the AP as FIRST without checking PoE",
+    "append": " and a CMOS coin cell only holds a PC motherboard's clock and setup while utility power is absent"
+  },
+  {
+    "id": "C1-D5-O6-GARBLED-Q002",
+    "choiceText": "Replace the PSU in every PC",
+    "append": " and a power supply only produces the DC rails the motherboard and drives run on"
+  },
+  {
+    "id": "C1-D5-O1-NOPOWER-Q006",
+    "choiceText": "Wrong HDMI input on a powered-off TV",
+    "append": " so the screen stays blank or shows another source while the computer keeps running"
+  },
+  {
+    "id": "C1-D5-O5-LATENCY-Q001",
+    "choiceText": "Only variation in delay",
+    "append": " which is jitter, the change in arrival spacing from one packet to the next"
+  },
+  {
+    "id": "C1-D5-O4-MOBILEMALWARE-Q003",
+    "choiceText": "Always a failed digitizer",
+    "append": " which is the touch layer that reports finger coordinates to the operating system"
+  },
+  {
+    "id": "C1-D5-O5-LATENCY-Q007",
+    "choiceText": "Replace the core firewall FIRST",
+    "append": " and that firewall filters traffic for the whole site at the network edge"
+  },
+  {
+    "id": "C1-D5-O2-IOPS-Q008",
+    "choiceText": "Swap the SATA cable to a different port on the same controller",
+    "append": " and a SATA data cable carries the drive's differential pairs to the controller port"
+  },
+  {
+    "id": "C1-D5-O5-VOIP-Q008",
+    "choiceText": "Faster-than-gigabit throughput",
+    "append": " and Gigabit Ethernet tops out at 1 Gbps each way on a full-duplex link"
+  },
+  {
+    "id": "C1-D5-O1-CAPACITOR-Q002",
+    "choiceText": "Recap the PSU at the help desk as standard policy",
+    "append": " which means soldering replacement capacitors on a supply that can store a dangerous charge"
+  },
+  {
+    "id": "C1-D5-O6-GHOST-Q003",
+    "choiceText": "A dead pixel on the MFD screen only",
+    "append": " and that fault is one subpixel that stays dark on the control panel"
+  },
+  {
+    "id": "C1-D5-O1-CAPACITOR-Q007",
+    "choiceText": "Immediate motherboard RMA required by POST law",
+    "append": " and an RMA is a vendor return that exchanges hardware after a confirmed failure"
+  },
+  {
+    "id": "C1-D5-O2-SMART-Q006",
+    "choiceText": "Pull two disks at once to speed the rebuild",
+    "append": " and RAID 5 parity can rebuild only one missing member at a time"
+  },
+  {
+    "id": "C1-D5-O2-IOPS-Q007",
+    "choiceText": "Healthy TRIM on an SSD",
+    "append": " and TRIM is the command that lets an SSD erase unused flash pages before new writes"
+  },
+  {
+    "id": "C1-D5-O3-SOURCE-Q002",
+    "choiceText": "Enable APIPA on HDMI",
+    "append": " and APIPA is an IPv4 link-local address in 169.254.0.0/16 chosen when a host receives no DHCP offer"
+  },
+  {
+    "id": "C1-D5-O2-IOPS-Q003",
+    "choiceText": "Replace the SATA cable on a drive that is NVMe in firmware",
+    "append": " and NVMe moves data over PCIe lanes on the motherboard"
+  },
+  {
+    "id": "C1-D5-O3-PROJECTOR-Q001",
+    "choiceText": "Keep power-cycling to 'clear the error'",
+    "append": " and each cycle strikes the lamp again while the exhaust air is still very hot"
+  },
+  {
+    "id": "C1-D5-O1-POST-Q008",
+    "choiceText": "All beeps mean replace motherboard immediately",
+    "append": " and that habit replaces the logic board before anyone reads the vendor beep legend"
+  },
+  {
+    "id": "C1-D5-O2-RAIDFAIL-Q002",
+    "choiceText": "SMART automatically mirrors it",
+    "append": " and S.M.A.R.T. only reports health attributes such as reallocated sectors and temperature"
+  },
+  {
+    "id": "C1-D5-O3-SOURCE-Q005",
+    "choiceText": "Enable host-only NIC",
+    "append": " which is a virtual-machine network mode that can talk only to the host"
+  },
+  {
+    "id": "C1-D5-O3-SOURCE-Q008",
+    "choiceText": "Update the TV firmware before touching any settings",
+    "append": " and firmware is the onboard software that changes when a vendor image is installed"
+  },
+  {
+    "id": "C1-D5-O5-LATENCY-Q006",
+    "choiceText": "Disable the switch uplink forever",
+    "append": " and that uplink carries every client on the switch toward the core"
+  },
+  {
+    "id": "C1-D5-O5-LATENCY-Q008",
+    "choiceText": "Replace the patch cable FIRST",
+    "append": " and a patch cable is the copper Ethernet lead from the PC to the wall jack"
+  },
+  {
+    "id": "C1-D5-O6-GHOST-Q004",
+    "choiceText": "Replace the DHCP server",
+    "append": " which leases address, mask, gateway, and DNS options to clients"
+  },
+  {
+    "id": "C1-D5-O6-JAM-Q005",
+    "choiceText": "Replace the user's laptop GPU",
+    "append": " which draws the display image and has no gears in a printer paper path"
+  },
+  {
+    "id": "C1-D5-O1-NOPOWER-Q004",
+    "choiceText": "Increase wattage in the BIOS",
+    "append": " and wattage is fixed by the supply's design and the rating printed on its label"
+  },
+  {
+    "id": "C1-D5-O1-POST-Q009",
+    "choiceText": "As POST failures, so start with the CMOS battery and boot order",
+    "append": " and POST is the firmware test of processor, memory, and video that completes before the operating system loads"
+  },
+  {
+    "id": "C1-D5-O6-GARBLED-Q006",
+    "choiceText": "Failed fuser",
+    "append": " which heats and presses the toner into the paper after the drum lays down the image"
+  },
+  {
+    "id": "C1-D5-O1-OVERHEAT-Q002",
+    "choiceText": "The SSD RAID 0 stripe lost a disk",
+    "append": " and RAID 0 stripes blocks across disks with no parity to rebuild a missing member"
+  },
+  {
+    "id": "C1-D5-O1-POST-Q002",
+    "choiceText": "Install more case fans as FIRST",
+    "append": " and case fans only move air across the chassis heatsinks and vents"
+  },
+  {
+    "id": "C1-D5-O6-JAM-Q002",
+    "choiceText": "Replace the formatter for garbled text",
+    "append": " and the formatter board only turns the page image into dots the engine can print"
+  },
+  {
+    "id": "C1-D5-O4-DIGITIZER-Q001",
+    "choiceText": "Failed PSU of a desktop",
+    "append": " and that supply feeds DC rails to a tower and would shut the whole machine down if it failed"
+  },
+  {
+    "id": "C1-D5-O4-LIQUID-Q003",
+    "choiceText": "Immune to charging while wet",
+    "append": " and moisture on the charging pins can short them and start corrosion"
+  },
+  {
+    "id": "C1-D5-O5-FLAPPING-Q008",
+    "choiceText": "Flapping is a CMOS setting on the core",
+    "append": " and link flap is the port bouncing up and down from the cable, power, or a loop"
+  },
+  {
+    "id": "C1-D5-O5-LIMITED-Q009",
+    "choiceText": "Reset the access point to factory defaults",
+    "append": " and that reset erases the SSID, radio settings, and passphrase and drops every client"
+  },
+  {
+    "id": "C1-D5-O1-CMOS-Q006",
+    "choiceText": "The disk clicking-failed and then healed",
+    "append": " and rhythmic clicking comes from a failing actuator on a spinning hard disk"
+  },
+  {
+    "id": "C1-D5-O1-OVERHEAT-Q005",
+    "choiceText": "A missing default gateway",
+    "append": " which is the router address a host uses for networks beyond its own subnet"
+  },
+  {
+    "id": "C1-D5-O1-POST-Q003",
+    "choiceText": "A Windows bugcheck after the OS loaded",
+    "append": " which is a kernel stop screen Windows shows only after the operating system is already running"
+  },
+  {
+    "id": "C1-D5-O5-VOIP-Q007",
+    "choiceText": "Replace all NICs in the house",
+    "append": " and a NIC is the adapter that connects a device to Ethernet or Wi-Fi"
+  },
+  {
+    "id": "C1-D5-O1-NOPOWER-Q005",
+    "choiceText": "Paperclip test the scorched PSU repeatedly",
+    "append": " and that test starts the supply on a bench with the motherboard disconnected"
+  },
+  {
+    "id": "C1-D5-O3-BURNIN-Q004",
+    "choiceText": "Agree; HDMI stores bitmaps",
+    "append": " and that cable carries a live digital picture with no stored bitmap inside it"
+  },
+  {
+    "id": "C1-D5-O4-DIGITIZER-Q004",
+    "choiceText": "Replace the motherboard immediately",
+    "append": " and that job swaps the system board, processor socket, and onboard controllers together"
+  },
+  {
+    "id": "C1-D5-O4-SWELL-Q007",
+    "choiceText": "Replace the LCD FIRST",
+    "append": " and the LCD is the lighted panel that shows the image, separate from the charging pins"
+  },
+  {
+    "id": "C1-D5-O5-FLAPPING-Q003",
+    "choiceText": "Higher printer toner yield",
+    "append": " which is the rated number of pages a cartridge can print"
+  },
+  {
+    "id": "C1-D5-O2-CLICKING-Q004",
+    "choiceText": "Replace the projector lamp",
+    "append": " which is the bulb that throws the image and fades as its rated hours are used"
+  },
+  {
+    "id": "C1-D5-O4-LIQUID-Q001",
+    "choiceText": "Bury in rice overnight as the official step",
+    "append": " and the grains leave starch behind in the port while drawing out little moisture"
+  },
+  {
+    "id": "C1-D5-O2-CLICKING-Q001",
+    "choiceText": "Defragment overnight to quiet the heads",
+    "append": " and defragmentation rewrites file extents, forcing many extra seeks from the actuator"
+  },
+  {
+    "id": "C1-D5-O4-MOBILEMALWARE-Q002",
+    "choiceText": "Factory reset as FIRST",
+    "append": " and a factory reset wipes user data and returns the phone to its out-of-box software image"
+  },
+  {
+    "id": "C1-D5-O4-SWELL-Q004",
+    "choiceText": "Ignore and order a battery because all charging is swell",
+    "append": " and a swollen pouch bulges the deck or trackpad as gas builds in the cell"
+  },
+  {
+    "id": "C1-D5-O5-JITTER-Q004",
+    "choiceText": "Static IP always reduces jitter to zero",
+    "append": " and a static address only fills in the address, mask, and gateway by hand"
+  },
+  {
+    "id": "C1-D5-O1-CAPACITOR-Q003",
+    "choiceText": "Run memtest overnight while it smokes",
+    "append": " and a memory test writes patterns to RAM for hours while the scorched supply stays on"
+  },
+  {
+    "id": "C1-D5-O3-BURNIN-Q006",
+    "choiceText": "Burn-in of a white frame",
+    "append": " which is a lasting ghost of a static picture left in the panel pixels"
+  },
+  {
+    "id": "C1-D5-O6-FADED-Q001",
+    "choiceText": "Reinstall the PostScript driver only",
+    "append": " and a PostScript driver converts the computer's jobs into a page-description language"
+  },
+  {
+    "id": "C1-D5-O1-CAPACITOR-Q004",
+    "choiceText": "Always the PSU caps if any app crashes",
+    "append": " and those capacitors smooth the DC rails inside the power supply"
+  },
+  {
+    "id": "C1-D5-O3-BURNIN-Q007",
+    "choiceText": "Pixel-massage the lamp",
+    "append": " and pixel massage cycles colors on a flat panel to free a stuck liquid-crystal cell"
+  },
+  {
+    "id": "C1-D5-O3-DEADPIXEL-Q007",
+    "choiceText": "Drivers always fix panels",
+    "append": " and a display driver only shapes the signal the GPU sends toward the screen"
+  },
+  {
+    "id": "C1-D5-O1-OVERHEAT-Q006",
+    "choiceText": "Disable the 24-pin",
+    "append": " which is the main ATX connector that feeds the motherboard its primary power rails"
+  },
+  {
+    "id": "C1-D5-O3-SOURCE-Q007",
+    "choiceText": "OLED burn-in",
+    "append": " which leaves a permanent ghost in the panel pixels and shows on every input"
+  },
+  {
+    "id": "C1-D5-O4-DIGITIZER-Q007",
+    "choiceText": "Foreign RAID",
+    "append": " which is a disk set written by another controller that this firmware must import"
+  },
+  {
+    "id": "C1-D5-O4-LIQUID-Q004",
+    "choiceText": "Always a swollen cell",
+    "append": " and a swollen lithium pouch swells with gas until it lifts the case or trackpad"
+  },
+  {
+    "id": "C1-D5-O6-FADED-Q006",
+    "choiceText": "Replace the pickup roller FIRST anyway",
+    "append": " and the pickup roller is the rubber wheel that grabs the top sheet from the tray"
+  },
+  {
+    "id": "C1-D5-O4-SWELL-Q001",
+    "choiceText": "Update the trackpad firmware to shrink the cell",
+    "append": " and trackpad firmware only changes how the touch controller reports finger motion"
+  },
+  {
+    "id": "C1-D5-O6-GARBLED-Q001",
+    "choiceText": "Replace pickup rollers",
+    "append": " and pickup rollers only pull sheets out of the tray into the paper path"
+  },
+  {
+    "id": "C1-D5-O3-DEADPIXEL-Q003",
+    "choiceText": "New CMOS",
+    "append": " and that coin cell only keeps the real-time clock and firmware settings while the board is unplugged"
+  },
+  {
+    "id": "C1-D5-O3-PROJECTOR-Q002",
+    "choiceText": "New CMOS",
+    "append": " which is a motherboard coin cell that retains the clock and setup values while AC power is absent"
+  },
+  {
+    "id": "C1-D5-O5-JITTER-Q007",
+    "choiceText": "A complete path failure (no packets at all)",
+    "append": " which would stop every protocol, chat included, because nothing is being forwarded"
+  },
+  {
+    "id": "C2-D1-O10-ISO-Q003",
+    "choiceText": "Identity sync",
+    "append": " which aligns an on-premises directory with a cloud directory such as Entra ID"
+  },
+  {
+    "id": "C2-D1-O10-X86APP-Q001",
+    "choiceText": "Any OS if you rename the exe to x86",
+    "append": " and x86 is a common filename label for 32-bit builds"
+  },
+  {
+    "id": "C2-D1-O5-PING-Q003",
+    "choiceText": "whoami",
+    "append": " which prints the signed-in account name"
+  },
+  {
+    "id": "C2-D1-O6-EXPLOREROPT-Q004",
+    "choiceText": "Disable indexing forever on a knowledge-worker PC as policy",
+    "append": " which stops Windows Search from maintaining its catalog"
+  },
+  {
+    "id": "C2-D1-O6-FIREWALL-Q002",
+    "choiceText": "Disk Management",
+    "append": " which initializes disks and assigns volume letters"
+  },
+  {
+    "id": "C2-D1-O9-ETC-Q008",
+    "choiceText": "It is Windows Notepad's filename on Linux",
+    "append": " and notepad.exe is the plain-text editor on Windows"
+  },
+  {
+    "id": "C2-D1-O1-EOL-Q001",
+    "choiceText": "The device is legally required to be shredded the same day.",
+    "append": " Shredding is a physical destruction method for retired drives."
+  },
+  {
+    "id": "C2-D1-O1-MAC-Q004",
+    "choiceText": "Windows Home",
+    "append": " which caps 64-bit RAM at 128 GB on a consumer SKU"
+  },
+  {
+    "id": "C2-D1-O3-HOME-Q003",
+    "choiceText": "6 TB",
+    "append": " which is the documented RAM ceiling for Enterprise and Pro for Workstations"
+  },
+  {
+    "id": "C2-D1-O11-COLLAB-Q001",
+    "choiceText": "MMC snap-ins",
+    "append": " such as diskmgmt.msc and eventvwr.msc"
+  },
+  {
+    "id": "C2-D1-O6-EXPLOREROPT-Q011",
+    "choiceText": "Time and Language",
+    "append": " which sets the clock, region, and keyboard layouts"
+  },
+  {
+    "id": "C2-D1-O7-METERED-Q001",
+    "choiceText": "Hide extensions",
+    "append": " for known file types in File Explorer View settings"
+  },
+  {
+    "id": "C2-D1-O7-WORKGROUP-Q005",
+    "choiceText": "DOMAIN",
+    "append": " which resembles an Active Directory NetBIOS name alongside that domain's DNS name"
+  },
+  {
+    "id": "C2-D1-O1-EOL-Q002",
+    "choiceText": "Install ChromeOS over the top without wiping because all Google OSs share NTFS.",
+    "append": " ChromeOS recovery reinstalls the OS from a USB image."
+  },
+  {
+    "id": "C2-D1-O2-CLEAN-Q006",
+    "choiceText": "Internet-based cloud download only",
+    "append": " which pulls a fresh Windows image from Microsoft"
+  },
+  {
+    "id": "C2-D1-O2-IMAGE-Q001",
+    "choiceText": "Forty manual in-place upgrades from the user's ISOs.",
+    "append": " Each run launches Setup from that user's installation media."
+  },
+  {
+    "id": "C2-D1-O4-MMC-Q002",
+    "choiceText": "Fast Startup is on",
+    "append": " and it keeps a kernel session in hiberfil.sys for a faster boot"
+  },
+  {
+    "id": "C2-D1-O10-ISO-Q005",
+    "choiceText": "Only if the ISO is FAT32-inside-FAT32",
+    "append": " and FAT32 caps one file at just under 4 GB"
+  },
+  {
+    "id": "C2-D1-O11-EMAILSYNC-Q001",
+    "choiceText": "FAT32 file-size limits on the mailbox",
+    "append": " and FAT32 caps one file at just under 4 GB"
+  },
+  {
+    "id": "C2-D1-O2-CLEAN-Q003",
+    "choiceText": "Convert the disk to MBR so Windows keeps a hidden copy.",
+    "append": " MBR allows up to four primary partitions and is used for legacy BIOS boot."
+  },
+  {
+    "id": "C2-D1-O2-CLEAN-Q004",
+    "choiceText": "Zero-touch Autopilot hardware hash.",
+    "append": " Intune matches that hardware-hash CSV to a deployment profile."
+  },
+  {
+    "id": "C2-D1-O5-DISKPART-Q006",
+    "choiceText": "A non-destructive dir listing",
+    "append": " and dir /a includes hidden and system files"
+  },
+  {
+    "id": "C2-D1-O8-TIMEMACHINE-Q006",
+    "choiceText": "Continuity clipboard",
+    "append": " which syncs a paste buffer across nearby Apple devices on the same Apple ID"
+  },
+  {
+    "id": "C2-D1-O2-ZEROTOUCH-Q003",
+    "choiceText": "lusrmgr.msc",
+    "append": " which manages local users and groups on Pro editions"
+  },
+  {
+    "id": "C2-D1-O3-GPEDIT-Q002",
+    "choiceText": "Local gpedit always wins because it is closer to the disk.",
+    "append": " gpedit.msc edits local computer and user policy."
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q004",
+    "choiceText": "A valid static reservation in every enterprise",
+    "append": " where a DHCP reservation binds a MAC address to an IP inside the server scope"
+  },
+  {
+    "id": "C2-D1-O5-SFC-Q001",
+    "choiceText": "pathping /scannow",
+    "append": " and pathping measures latency and packet loss at each hop"
+  },
+  {
+    "id": "C2-D1-O8-KEYCHAIN-Q001",
+    "choiceText": "BitLocker numerical keys exclusively",
+    "append": " and its recovery password is a 48-digit number"
+  },
+  {
+    "id": "C2-D1-O8-KEYCHAIN-Q002",
+    "choiceText": "Time Machine is full-disk encryption",
+    "append": " while its scheduled copies go to a chosen backup disk"
+  },
+  {
+    "id": "C2-D1-O9-CHMOD-Q004",
+    "choiceText": "Installs the file with apt",
+    "append": " which is the package manager on Debian and Ubuntu"
+  },
+  {
+    "id": "C2-D1-O1-WIN-Q001",
+    "choiceText": "ChromeOS, because the browser can run any Win32 installer through Crostini.",
+    "append": " Crostini runs Linux apps in a container on ChromeOS."
+  },
+  {
+    "id": "C2-D1-O11-LICENSE-Q006",
+    "choiceText": "Task Manager tabs",
+    "append": " such as Processes, Performance, and Startup apps"
+  },
+  {
+    "id": "C2-D1-O4-DISKMGMT-Q004",
+    "choiceText": "regedit of a random HKCU key",
+    "append": " and HKCU holds settings for the current user"
+  },
+  {
+    "id": "C2-D1-O5-DISKPART-Q003",
+    "choiceText": "Maps E: to a share",
+    "append": " and net use connects a drive letter to an SMB UNC path"
+  },
+  {
+    "id": "C2-D1-O9-CHMOD-Q003",
+    "choiceText": "The directory is a systemd unit",
+    "append": " and systemctl manages unit files such as services"
+  },
+  {
+    "id": "C2-D1-O8-RSR-Q002",
+    "choiceText": "A Home vs Pro edition",
+    "append": " where Windows Pro adds BitLocker and domain join"
+  },
+  {
+    "id": "C2-D1-O1-CHROMEOS-Q001",
+    "choiceText": "It is a Windows edition with a Google skin.",
+    "append": " Windows desktop SKUs include Home, Pro, and Enterprise."
+  },
+  {
+    "id": "C2-D1-O2-ZEROTOUCH-Q005",
+    "choiceText": "N editions omitting media codecs",
+    "append": " and those SKUs ship without Windows Media Player unless the Media Feature Pack is added"
+  },
+  {
+    "id": "C2-D1-O4-DISKMGMT-Q001",
+    "choiceText": "Indexing Options",
+    "append": " which selects folders for Windows Search and can rebuild the catalog"
+  },
+  {
+    "id": "C2-D1-O4-TASKMGR-Q008",
+    "choiceText": "Rebuilding the Windows Search index",
+    "append": " from Indexing Options after the catalog goes stale"
+  },
+  {
+    "id": "C2-D1-O5-PING-Q005",
+    "choiceText": "Check NTFS metadata",
+    "append": " and chkdsk inspects NTFS structures such as the master file table"
+  },
+  {
+    "id": "C2-D1-O6-FIREWALL-Q003",
+    "choiceText": "lusrmgr certificate store",
+    "append": " and lusrmgr.msc manages local users and groups on Pro"
+  },
+  {
+    "id": "C2-D1-O6-POWER-Q007",
+    "choiceText": "A clean GPT install",
+    "append": " where UEFI boots a GPT disk larger than 2 TB"
+  },
+  {
+    "id": "C2-D1-O1-MAC-Q001",
+    "choiceText": "macOS is a Microsoft edition of Windows optimized for design apps.",
+    "append": " Windows desktop editions include Home, Pro, and Enterprise."
+  },
+  {
+    "id": "C2-D1-O11-LICENSE-Q003",
+    "choiceText": "Windows converts to FAT32 automatically otherwise",
+    "append": " and FAT32 caps one file at just under 4 GB and lacks journaling"
+  },
+  {
+    "id": "C2-D1-O5-PING-Q002",
+    "choiceText": "chkdsk /r immediately",
+    "append": " which locates bad sectors and recovers readable data"
+  },
+  {
+    "id": "C2-D1-O6-INDEXING-Q001",
+    "choiceText": "Devices and Printers default printer",
+    "append": " and that Control Panel page sets the default print queue"
+  },
+  {
+    "id": "C2-D1-O7-UNC-Q005",
+    "choiceText": "Creates a domain",
+    "append": " by promoting a server to an Active Directory domain controller"
+  },
+  {
+    "id": "C2-D1-O3-BITLOCKER-Q001",
+    "choiceText": "N editions of Home exclusively",
+    "append": " and N SKUs ship without Windows Media Player and related codecs"
+  },
+  {
+    "id": "C2-D1-O1-LINUX-Q005",
+    "choiceText": "A Pixel phone running Android.",
+    "append": " Android is the Google OS that ships on Pixel phones and tablets."
+  },
+  {
+    "id": "C2-D1-O10-IMPACT-Q004",
+    "choiceText": "ChromeOS AUE",
+    "append": " which is the date a Chromebook stops receiving automatic updates"
+  },
+  {
+    "id": "C2-D1-O10-VRAM-Q005",
+    "choiceText": "exFAT labels",
+    "append": " which name the volume on that flash filesystem"
+  },
+  {
+    "id": "C2-D1-O4-TASKMGR-Q001",
+    "choiceText": "Event Viewer System log inside Task Manager",
+    "append": " and eventvwr.msc shows kernel and driver events in the System log"
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q002",
+    "choiceText": "diskpart clean then format",
+    "append": " and clean removes the partition table from the selected disk"
+  },
+  {
+    "id": "C2-D1-O9-CHMOD-Q001",
+    "choiceText": "Always NTFS Full Control for Everyone",
+    "append": " and NTFS rights are edited on the Security tab or with icacls"
+  },
+  {
+    "id": "C2-D1-O9-SYSTEMD-Q006",
+    "choiceText": "chkdsk",
+    "append": " which checks a Windows filesystem for errors"
+  },
+  {
+    "id": "C2-D1-O7-UNC-Q003",
+    "choiceText": "dnf install cups on Windows",
+    "append": " where dnf is the Fedora and RHEL package tool and CUPS is the Unix print service"
+  },
+  {
+    "id": "C2-D1-O7-UNC-Q004",
+    "choiceText": "Neither; only the firewall Public profile matters",
+    "append": " and the Public profile blocks discovery and unsolicited inbound traffic"
+  },
+  {
+    "id": "C2-D1-O10-IMPACT-Q001",
+    "choiceText": "N edition media codecs",
+    "append": " which Windows N SKUs omit together with Media Player"
+  },
+  {
+    "id": "C2-D1-O10-IMPACT-Q002",
+    "choiceText": "Required on every .txt copy",
+    "append": " and the copy command duplicates a plain-text file byte for byte"
+  },
+  {
+    "id": "C2-D1-O11-EMAILSYNC-Q006",
+    "choiceText": "Telnet to port 25 from Home as the standard",
+    "append": " and port 25 is the classic SMTP port for server-to-server mail transfer"
+  },
+  {
+    "id": "C2-D1-O9-SUDO-Q006",
+    "choiceText": "Format as ReFS from Linux by default",
+    "append": " and ReFS is a Microsoft filesystem with integrity streams on Server editions"
+  },
+  {
+    "id": "C2-D1-O1-LINUX-Q003",
+    "choiceText": "All Linux distros are legally restricted to Apple hardware.",
+    "append": " Apple computers ship with macOS and use APFS."
+  },
+  {
+    "id": "C2-D1-O1-LINUX-Q004",
+    "choiceText": "A Windows 11 Pro license so BitLocker can wrap the appliance.",
+    "append": " Windows 11 Pro includes BitLocker, domain join, and Hyper-V."
+  },
+  {
+    "id": "C2-D1-O2-ZEROTOUCH-Q002",
+    "choiceText": "Zero-touch still requires the technician to click through Setup on every PC.",
+    "append": " Manual Setup asks for a language, a disk layout, and an account."
+  },
+  {
+    "id": "C2-D1-O4-MMC-Q005",
+    "choiceText": "diskmgmt.msc",
+    "append": " which initializes disks, creates volumes, and assigns drive letters"
+  },
+  {
+    "id": "C2-D1-O4-TASKMGR-Q003",
+    "choiceText": "File Explorer Options View tab",
+    "append": " which toggles hidden files, name extensions, and protected operating-system files"
+  },
+  {
+    "id": "C2-D1-O5-GPUPDATE-Q004",
+    "choiceText": "A mapped drive H:",
+    "append": " and net use attaches a letter to an SMB UNC share"
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q006",
+    "choiceText": "Formats the volume automatically",
+    "append": " and format /fs builds a filesystem such as NTFS or exFAT"
+  },
+  {
+    "id": "C2-D1-O5-PING-Q001",
+    "choiceText": "Only the hostname first; IPs are never useful",
+    "append": " and a hostname is a DNS name resolved by the client's DNS servers"
+  },
+  {
+    "id": "C2-D1-O7-PROXY-Q001",
+    "choiceText": "The default gateway is missing",
+    "append": " which is the router address used to reach other subnets"
+  },
+  {
+    "id": "C2-D1-O7-UNC-Q006",
+    "choiceText": "The LAN is always down if Network is empty",
+    "append": " and a failed link shows no link light and a failed ping to the gateway"
+  },
+  {
+    "id": "C2-D1-O8-FILEVAULT-Q003",
+    "choiceText": "Programs and Features",
+    "append": " which is the appwiz.cpl list for Win32 apps and Windows features"
+  },
+  {
+    "id": "C2-D1-O3-TPMWIN-Q003",
+    "choiceText": "Download a 'skip TPM' registry hack because A+ encourages bypasses.",
+    "append": " TPM 2.0 provides secure key storage and measured boot."
+  },
+  {
+    "id": "C2-D1-O4-TASKMGR-Q010",
+    "choiceText": "Edits the MBR directly",
+    "append": " and the MBR is the first sector, with boot code and the partition table"
+  },
+  {
+    "id": "C2-D1-O7-METERED-Q005",
+    "choiceText": "Always be 255.255.0.0 and 1.1.1.1",
+    "append": " where 255.255.0.0 is a /16 mask and 1.1.1.1 is a public DNS address"
+  },
+  {
+    "id": "C2-D1-O7-WORKGROUP-Q001",
+    "choiceText": "Only in Active Directory, even on Home",
+    "append": " and those accounts are stored on domain controllers"
+  },
+  {
+    "id": "C2-D1-O8-TIMEMACHINE-Q001",
+    "choiceText": "iCloud Drive sync, which is a backup because it copies files",
+    "append": " and keeps those copies on each device signed in with the same Apple ID"
+  },
+  {
+    "id": "C2-D1-O9-SYSTEMD-Q004",
+    "choiceText": "ps is Windows Task Manager only",
+    "append": " and that utility lists running processes with CPU and memory for the signed-in Windows session"
+  },
+  {
+    "id": "C2-D1-O9-SYSTEMD-Q005",
+    "choiceText": "Both are Windows diskpart aliases",
+    "append": " and that tool lists disks, selects one, and can create or delete partitions"
+  },
+  {
+    "id": "C2-D1-O10-X86APP-Q002",
+    "choiceText": "A Windows edition SKU",
+    "append": " such as Home, Pro, or Enterprise, which changes whether domain join and BitLocker management are included"
+  },
+  {
+    "id": "C2-D1-O2-CLEAN-Q005",
+    "choiceText": "PXE zero-touch only",
+    "append": " and PXE is the firmware step that downloads a network boot program from a server"
+  },
+  {
+    "id": "C2-D1-O2-ZEROTOUCH-Q006",
+    "choiceText": "Choosing GPT versus MBR after the fact",
+    "append": " and that choice selects the GUID partition table or the legacy MBR layout"
+  },
+  {
+    "id": "C2-D1-O8-KEYCHAIN-Q005",
+    "choiceText": "Install Windows Home beside macOS so iCloud works",
+    "append": " and that edition omits domain join, Local Group Policy Editor, and full BitLocker management"
+  },
+  {
+    "id": "C2-D1-O9-CHMOD-Q008",
+    "choiceText": "Packages; kernels",
+    "append": " and those packages come from apt on Debian and Ubuntu or from dnf, which replaced yum, on Fedora and RHEL, while uname -r prints the kernel release"
+  },
+  {
+    "id": "C2-D1-O1-WIN-Q005",
+    "choiceText": "It is licensed only as a browser that stores all data in Google Drive.",
+    "append": " That model runs web apps in the Chrome browser and keeps user files in Google's cloud."
+  },
+  {
+    "id": "C2-D1-O10-VRAM-Q002",
+    "choiceText": "Always beat dedicated cards for 3D",
+    "append": " on workloads that draw frames through DirectX or OpenGL"
+  },
+  {
+    "id": "C2-D1-O3-HOME-Q005",
+    "choiceText": "They are identical, including manage-bde and GPO control.",
+    "append": " The manage-bde command reports a volume's protectors and encryption status."
+  },
+  {
+    "id": "C2-D1-O6-INDEXING-Q003",
+    "choiceText": "The only way to hide extensions",
+    "append": " and that setting conceals suffixes such as .exe and .pdf on known file types"
+  },
+  {
+    "id": "C2-D1-O8-DMG-Q004",
+    "choiceText": "A Windows Microsoft account only",
+    "append": " and that account signs in to the Microsoft Store, OneDrive, and Windows itself"
+  },
+  {
+    "id": "C2-D1-O8-KEYCHAIN-Q009",
+    "choiceText": "Continuity",
+    "append": " which includes Handoff, Universal Clipboard, and Continuity Camera between Apple devices on the same Apple ID"
+  },
+  {
+    "id": "C2-D1-O3-BITLOCKER-Q004",
+    "choiceText": "They are identical Microsoft names for APFS.",
+    "append": " It is the Apple filesystem for modern Mac volumes, clones, and snapshots."
+  },
+  {
+    "id": "C2-D1-O3-GPEDIT-Q001",
+    "choiceText": "Home and Pro only, not Enterprise",
+    "append": " and that editor applies local computer and user policy on the PC"
+  },
+  {
+    "id": "C2-D1-O4-MMC-Q003",
+    "choiceText": "cleanmgr.exe",
+    "append": " which removes temporary files, Recycle Bin contents, and old Windows Update files"
+  },
+  {
+    "id": "C2-D1-O9-CHMOD-Q006",
+    "choiceText": "Formats ext4",
+    "append": " which is a journaled Linux filesystem often used as the root volume"
+  },
+  {
+    "id": "C2-D1-O9-SUDO-Q005",
+    "choiceText": "The live / while users write to it, always",
+    "append": " and that checker walks ext-family metadata looking for inconsistency"
+  },
+  {
+    "id": "C2-D1-O1-WIN-Q002",
+    "choiceText": "Windows cannot join a cloud identity and must use a local workgroup.",
+    "append": " A workgroup shares resources through local accounts on a peer-to-peer LAN."
+  },
+  {
+    "id": "C2-D1-O1-WIN-Q004",
+    "choiceText": "macOS with Parallels if the Macs are already bought.",
+    "append": " That hypervisor runs a Windows guest in a virtual machine on the Mac."
+  },
+  {
+    "id": "C2-D1-O2-IMAGE-Q003",
+    "choiceText": "USB boot method plus clean install only",
+    "append": " and that method starts setup from a flash drive that holds the installation media"
+  },
+  {
+    "id": "C2-D1-O4-DISKMGMT-Q007",
+    "choiceText": "format C: /q because Foreign means virus",
+    "append": " and the /q switch rebuilds the filesystem structures without scanning every sector"
+  },
+  {
+    "id": "C2-D1-O5-GPUPDATE-Q002",
+    "choiceText": "pathping /r",
+    "append": " which traces the path and reports latency and packet loss at each hop"
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q008",
+    "choiceText": "Windows edition only",
+    "append": " as the SKU name such as Home, Pro, Enterprise, or Education"
+  },
+  {
+    "id": "C2-D1-O11-LICENSE-Q002",
+    "choiceText": "Missing lusrmgr on Home causing Word to expire",
+    "append": " and that snap-in manages local user accounts and their group memberships"
+  },
+  {
+    "id": "C2-D1-O2-GPT-Q001",
+    "choiceText": "Format the 2 TB as FAT32 to unlock the rest.",
+    "append": " That filesystem stores each file with a 4 GB cap and is readable on many devices."
+  },
+  {
+    "id": "C2-D1-O5-DISKPART-Q001",
+    "choiceText": "Runs a non-destructive chkdsk",
+    "append": " and that utility scans NTFS, FAT, and exFAT metadata and can repair logical errors with /f"
+  },
+  {
+    "id": "C2-D1-O9-APT-Q003",
+    "choiceText": "ipconfig /all on Linux as a native binary",
+    "append": " which lists each adapter's IPv4 and IPv6 address, subnet mask, gateway, DNS servers, and MAC address"
+  },
+  {
+    "id": "C2-D1-O11-LICENSE-Q005",
+    "choiceText": "ext4 vs XFS",
+    "append": " which are Linux filesystem types selected when a partition is formatted"
+  },
+  {
+    "id": "C2-D1-O3-HOME-Q004",
+    "choiceText": "gpedit is only on Home; Pro uses lusrmgr instead.",
+    "append": " The lusrmgr.msc snap-in opens Local Users and Groups to manage accounts and memberships."
+  },
+  {
+    "id": "C2-D1-O4-MMC-Q004",
+    "choiceText": "certmgr.msc",
+    "append": " which opens the current user's certificate stores, including Personal and Trusted Root Certification Authorities"
+  },
+  {
+    "id": "C2-D1-O6-EXPLOREROPT-Q010",
+    "choiceText": "System → Power",
+    "append": " which sets the screen and sleep timeouts for battery and plugged-in use"
+  },
+  {
+    "id": "C2-D1-O6-EXPLOREROPT-Q001",
+    "choiceText": "Turn off the firewall",
+    "append": " which filters inbound and outbound traffic on the Domain, Private, and Public profiles"
+  },
+  {
+    "id": "C2-D1-O7-DOMAINJOIN-Q005",
+    "choiceText": "Install Linux because Windows cannot share",
+    "append": " and desktop distributions reach SMB shares through the Samba client"
+  },
+  {
+    "id": "C2-D1-O7-DOMAINJOIN-Q006",
+    "choiceText": "gpedit is missing on Pro",
+    "append": " and that editor manages local computer and user policy on the PC"
+  },
+  {
+    "id": "C2-D1-O8-DMG-Q001",
+    "choiceText": "Setup.exe runs because dmg is a Windows installer",
+    "append": " and that executable launches a Windows setup wizard for the program it packages"
+  },
+  {
+    "id": "C2-D1-O9-ETC-Q007",
+    "choiceText": "shadow is unused on systemd systems",
+    "append": " and systemd starts services, sockets, and timers from unit files"
+  },
+  {
+    "id": "C2-D1-O1-EOL-Q003",
+    "choiceText": "iOS legally forbids Android patches after three years.",
+    "append": " Apple ships iOS updates to iPhones on Apple's own multi-year support calendar."
+  },
+  {
+    "id": "C2-D1-O1-LINUX-Q001",
+    "choiceText": "Ubuntu is a ChromeOS channel that disables the browser.",
+    "append": " That Google OS receives automatic updates until the model's Auto Update Expiration date."
+  },
+  {
+    "id": "C2-D1-O10-X86APP-Q007",
+    "choiceText": "Windows will always steal 4 GB from VRAM",
+    "append": " where VRAM is memory on the graphics adapter used for framebuffers, textures, and 3D data"
+  },
+  {
+    "id": "C2-D1-O11-EMAILSYNC-Q009",
+    "choiceText": "Linux bootloaders",
+    "append": " such as GRUB, which loads the chosen Linux kernel and initramfs into memory"
+  },
+  {
+    "id": "C2-D1-O2-MBR-Q005",
+    "choiceText": "Whether Autopilot hashes the hardware",
+    "append": " and that hardware hash is uploaded so the device can be registered for Autopilot"
+  },
+  {
+    "id": "C2-D1-O8-FILEVAULT-Q002",
+    "choiceText": "Apple always emails the plaintext key",
+    "append": " and FileVault is the built-in full-disk encryption for the macOS startup volume"
+  },
+  {
+    "id": "C2-D1-O3-TPMWIN-Q004",
+    "choiceText": "A dedicated GPU with 8 GB VRAM for Notepad",
+    "append": " and a discrete GPU keeps its own framebuffer memory apart from system RAM"
+  },
+  {
+    "id": "C2-D1-O5-DISKPART-Q004",
+    "choiceText": "It always encrypts with BitLocker",
+    "append": " and that feature encrypts an entire volume and can unlock it with a TPM protector or a recovery key"
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q010",
+    "choiceText": "Maps a drive to \\\\jsmith\\share",
+    "append": " which assigns a drive letter to that SMB share for the signed-in user"
+  },
+  {
+    "id": "C2-D1-O6-POWER-Q002",
+    "choiceText": "An RDP host feature on Home",
+    "append": " and that feature accepts an incoming Remote Desktop session from another computer"
+  },
+  {
+    "id": "C2-D1-O9-APT-Q002",
+    "choiceText": "Ubuntu exclusively",
+    "append": " as a Debian-family distribution that installs packages with apt from its repositories"
+  },
+  {
+    "id": "C2-D1-O6-INDEXING-Q005",
+    "choiceText": "RDP host on Home",
+    "append": " and that feature accepts incoming Remote Desktop connections from a client PC"
+  },
+  {
+    "id": "C2-D1-O3-GPEDIT-Q003",
+    "choiceText": "Public and metered",
+    "append": " where Public is a firewall network profile and a metered link limits background data"
+  },
+  {
+    "id": "C2-D1-O4-EVENTVWR-Q003",
+    "choiceText": "Task Manager Startup apps",
+    "append": " as the tab that lists sign-in programs and each one's startup impact"
+  },
+  {
+    "id": "C2-D1-O4-TASKMGR-Q006",
+    "choiceText": "Stay in Task Manager Processes overnight without logging.",
+    "append": " That view shows live per-process CPU and memory use only while it remains open."
+  },
+  {
+    "id": "C2-D1-O5-DISKPART-Q007",
+    "choiceText": "nslookup localhost",
+    "append": " which asks DNS to resolve that name and prints the records returned"
+  },
+  {
+    "id": "C2-D1-O5-GPUPDATE-Q006",
+    "choiceText": "diskpart clean so policy can attach to sector 0",
+    "append": " and the clean command deletes the partition table and the volume entries on the selected disk"
+  },
+  {
+    "id": "C2-D1-O6-POWER-Q001",
+    "choiceText": "Hide extensions for known file types",
+    "append": " as the checkbox that decides whether Explorer shows suffixes such as .exe and .pdf"
+  },
+  {
+    "id": "C2-D1-O7-DOMAINJOIN-Q001",
+    "choiceText": "format C: /fs:exFAT",
+    "append": " where exFAT is a flash-drive filesystem that allows files larger than the 4 GB FAT32 limit"
+  },
+  {
+    "id": "C2-D1-O3-TPMWIN-Q005",
+    "choiceText": "Clean install bypasses all hardware checks.",
+    "append": " It copies a fresh Windows installation onto the target partition."
+  },
+  {
+    "id": "C2-D1-O5-IPCONFIG-Q009",
+    "choiceText": "The GPT backup header",
+    "append": " which a GPT disk stores in its final logical block"
+  },
+  {
+    "id": "C2-D1-O8-TIMEMACHINE-Q003",
+    "choiceText": "Enable Game Mode",
+    "append": " and that Windows setting aims for a steadier frame rate by limiting background work while a game runs"
+  },
+  {
+    "id": "C2-D1-O8-TIMEMACHINE-Q004",
+    "choiceText": "diskpart clean",
+    "append": " which deletes the partition table on the selected disk"
+  },
+  {
+    "id": "C2-D1-O9-APT-Q005",
+    "choiceText": "It is ping with a new name",
+    "append": " and ping sends ICMP echo requests and shows the round-trip time when the host answers"
+  },
+  {
+    "id": "C2-D1-O1-CHROMEOS-Q004",
+    "choiceText": "Only Android apps stop; ChromeOS still gets kernel patches forever.",
+    "append": " Those Android apps run in the ChromeOS Android container on supported models."
+  },
+  {
+    "id": "C2-D1-O10-ISO-Q001",
+    "choiceText": "Rename .iso to .exe so Windows trusts it",
+    "append": " and an ISO file is a sector image of optical media that File Explorer can mount as a virtual drive"
+  },
+  {
+    "id": "C2-D1-O10-ISO-Q004",
+    "choiceText": "Always image deployment",
+    "append": " which copies a captured system image onto each target PC"
+  },
+  {
+    "id": "C2-D1-O11-COLLAB-Q009",
+    "choiceText": "1.5 diskpart clean as productivity",
+    "append": " and the clean command removes the partition table and volume entries from the selected disk"
+  },
+  {
+    "id": "C2-D1-O11-EMAILSYNC-Q002",
+    "choiceText": "Time Machine's APFS snapshot exclusively",
+    "append": " and Time Machine keeps versioned backups on a selected disk or network share and can retain local snapshots"
+  },
+  {
+    "id": "C2-D1-O7-DOMAINJOIN-Q002",
+    "choiceText": "The same as a workgroup named AZURE",
+    "append": " and a workgroup is a peer-to-peer grouping in which each PC keeps its own local accounts"
+  },
+  {
+    "id": "C2-D1-O9-ETC-Q004",
+    "choiceText": "Internet Options",
+    "append": " which sets security zones, the proxy server, and browsing history"
+  },
+  {
+    "id": "C2-D1-O10-X86APP-Q004",
+    "choiceText": "Install it on ChromeOS natively as Win32",
+    "append": " and ChromeOS runs web and Android apps and can add an optional Linux container"
+  },
+  {
+    "id": "C2-D1-O3-PRO-Q004",
+    "choiceText": "It is the only edition that can join a workgroup.",
+    "append": " A workgroup lets PCs share files with local accounts and no domain controller."
+  },
+  {
+    "id": "C2-D1-O4-EVENTVWR-Q008",
+    "choiceText": "Convert MBR to GPT because reboots mean partition style.",
+    "append": " That conversion creates a GPT layout, and BIOS cannot boot GPT but can use a GPT data disk."
+  },
+  {
+    "id": "C2-D1-O7-PROXY-Q003",
+    "choiceText": "Replace ipconfig /all",
+    "append": " which lists each adapter's address, subnet mask, gateway, DNS servers, and MAC address"
+  },
+  {
+    "id": "C2-D1-O8-RSR-Q001",
+    "choiceText": "Time Machine's hourly snapshot name",
+    "append": " and Time Machine records versioned backups of Mac files onto its configured backup destination"
+  },
+  {
+    "id": "C2-D1-O8-RSR-Q004",
+    "choiceText": "Sufficient because 1.8 omitted antivirus",
+    "append": " and antivirus software scans files and processes for known malicious code and suspicious behavior"
+  },
+  {
+    "id": "C2-D2-O11-CERTWARN-Q006",
+    "choiceText": "Off so ads can 'verify your PC'",
+    "append": " which is a malvertising path that serves a fake scanner page from an advertisement"
+  },
+  {
+    "id": "C2-D2-O5-PHISH-Q004",
+    "choiceText": "BitLocker To Go",
+    "append": " which applies full-volume encryption to a removable USB drive"
+  },
+  {
+    "id": "C2-D2-O1-IAM-Q001",
+    "choiceText": "Whether a drive should be shredded or degaussed",
+    "append": " as physical destruction options for retired drives and backup tapes"
+  },
+  {
+    "id": "C2-D2-O8-SCREENLOCK-Q008",
+    "choiceText": "Always the Microsoft 365 password in four digits",
+    "append": " which would reuse a cloud identity secret as the local sign-in code on the handset"
+  },
+  {
+    "id": "C2-D2-O2-UAC-Q006",
+    "choiceText": "An inbound rule that allows all ports from any address",
+    "append": " so every protocol and remote host is permitted and the host firewall is effectively off"
+  },
+  {
+    "id": "C2-D2-O3-KERBEROS-Q003",
+    "choiceText": "Guest VLAN isolation as a protocol",
+    "append": " used to separate guest devices from internal hosts on a switch or firewall"
+  },
+  {
+    "id": "C2-D2-O4-RANSOM-Q007",
+    "choiceText": "SAML assertion",
+    "append": " which is a signed federation token exchanged for single sign-on between an identity provider and a service"
+  },
+  {
+    "id": "C2-D2-O5-PHISH-Q008",
+    "choiceText": "SQL injection",
+    "append": " which inserts attacker-crafted database commands through unsanitized application input"
+  },
+  {
+    "id": "C2-D2-O1-ZEROTRUST-Q002",
+    "choiceText": "Give every technician Domain Admin so tickets close faster",
+    "append": " by assigning a standing membership in the group that has full control of Active Directory"
+  },
+  {
+    "id": "C2-D2-O2-NTFS-Q001",
+    "choiceText": "No access because mixed ACLs always deny",
+    "append": " and an ACL is the ordered list of permit and deny entries on that folder"
+  },
+  {
+    "id": "C2-D2-O5-PHISH-Q005",
+    "choiceText": "Degaussing",
+    "append": " which uses a strong magnetic field to erase data on tape or a hard-disk platter"
+  },
+  {
+    "id": "C2-D2-O5-XSS-Q002",
+    "choiceText": "BitLocker",
+    "append": " which is full-volume encryption that protects data at rest on a disk"
+  },
+  {
+    "id": "C2-D2-O2-HELLO-Q003",
+    "choiceText": "TACACS+ for the browser",
+    "append": " which is a AAA protocol used to administer routers, switches, and other network devices"
+  },
+  {
+    "id": "C2-D2-O3-WPA2-Q001",
+    "choiceText": "Open authentication with a hidden SSID only",
+    "append": " which sends client frames in the clear and omits the network name from beacon frames"
+  },
+  {
+    "id": "C2-D2-O10-UPNP-Q002",
+    "choiceText": "Guest isolation is on as a problem",
+    "append": " and that feature is a wireless LAN setting that places visitors on a separate SSID"
+  },
+  {
+    "id": "C2-D2-O11-PRIVACYMODE-Q006",
+    "choiceText": "The same password reused as the manager master",
+    "append": " so one leaked site secret also unlocks the vault that stores every other credential"
+  },
+  {
+    "id": "C2-D2-O5-PHISH-Q010",
+    "choiceText": "Hello PIN",
+    "append": " which is a Windows Hello knowledge factor stored for local device sign-in"
+  },
+  {
+    "id": "C2-D2-O1-DLP-Q001",
+    "choiceText": "A boot-sector virus",
+    "append": " which infects the boot record so malicious code starts before the operating system finishes loading"
+  },
+  {
+    "id": "C2-D2-O10-UPNP-Q003",
+    "choiceText": "Firmware updates disable AES as a feature",
+    "append": " and AES is the symmetric cipher CCMP uses to protect WPA2 and WPA3 Wi-Fi frames"
+  },
+  {
+    "id": "C2-D2-O9-SHRED-Q003",
+    "choiceText": "Enable BitLocker To Go on the CD tray",
+    "append": " which applies full-volume encryption to removable USB media such as flash drives"
+  },
+  {
+    "id": "C2-D2-O3-AES-Q001",
+    "choiceText": "An email gateway brand required by CompTIA",
+    "append": " and that product scans inbound and outbound messages at the organization mail boundary"
+  },
+  {
+    "id": "C2-D2-O4-EDR-Q002",
+    "choiceText": "A certificate of destruction",
+    "append": " which is vendor paperwork that records how and when retired media was destroyed"
+  },
+  {
+    "id": "C2-D2-O6-QUARANTINE-Q010",
+    "choiceText": "Disable System Restore",
+    "append": " which turns off volume shadow copies so a saved snapshot is unavailable as a reinfection source"
+  },
+  {
+    "id": "C2-D2-O9-DEGAUSS-Q005",
+    "choiceText": "WPA3",
+    "append": " which is a Wi-Fi security certification that uses SAE for personal-mode authentication"
+  },
+  {
+    "id": "C2-D2-O5-PHISH-Q009",
+    "choiceText": "On-path TLS interception by definition",
+    "append": " which is a network attack that sits in the traffic path and can terminate or relay encrypted sessions"
+  },
+  {
+    "id": "C2-D2-O6-SYSRESTORE-Q009",
+    "choiceText": "On the infected PC first so the keylogger 'sees the new password'",
+    "append": " because a keylogger records keystrokes typed in that live session and can store the replacement secret"
+  },
+  {
+    "id": "C2-D2-O3-WPA3-Q004",
+    "choiceText": "EFS certificates on the SSID string",
+    "append": " which are file-encryption certificates that protect individual NTFS files for one user account"
+  },
+  {
+    "id": "C2-D2-O3-WPA2-Q005",
+    "choiceText": "WPA2-PSK with a 63-character key",
+    "append": " which remains one pre-shared secret shared by every Wi-Fi station and the access point"
+  },
+  {
+    "id": "C2-D2-O8-SCREENLOCK-Q007",
+    "choiceText": "All phones are legally the help desk's property",
+    "append": " which would treat every handset as company-owned inventory with no personal-data boundary"
+  },
+  {
+    "id": "C2-D2-O8-SCREENLOCK-Q002",
+    "choiceText": "They are not on the objective list",
+    "append": " and a pattern lock is a finger gesture traced through a grid of dots on the display"
+  },
+  {
+    "id": "C2-D2-O10-SSID-Q004",
+    "choiceText": "TKIP mixed 'for printers forever'",
+    "append": " which keeps that RC4-based legacy Wi-Fi cipher running so older stations can still associate"
+  },
+  {
+    "id": "C2-D2-O3-AES-Q002",
+    "choiceText": "Prefer it over AES on new deployments",
+    "append": " which would keep a legacy WPA cipher as the selection on freshly installed access points"
+  },
+  {
+    "id": "C2-D2-O5-XSS-Q001",
+    "choiceText": "SQL injection",
+    "append": " which sends crafted queries into the database engine through unsanitized form input"
+  },
+  {
+    "id": "C2-D2-O6-SYSRESTORE-Q011",
+    "choiceText": "Disable System Restore, then remediate",
+    "append": " which follows the documented early order of turning restore off before the cleaning phase"
+  },
+  {
+    "id": "C2-D2-O9-DEGAUSS-Q004",
+    "choiceText": "Windows quick format on each tape via File Explorer",
+    "append": " which rewrites a disk volume file-system layout through the Windows format dialog"
+  },
+  {
+    "id": "C2-D2-O5-BEC-Q001",
+    "choiceText": "Boot sector virus",
+    "append": " which infects the master boot record and runs before the operating system loads"
+  },
+  {
+    "id": "C2-D2-O5-ONPATH-Q004",
+    "choiceText": "Shoulder surfing",
+    "append": " which is a social-engineering attack in which a nearby person watches a secret being entered"
+  },
+  {
+    "id": "C2-D2-O10-SSID-Q003",
+    "choiceText": "Share the Domain Admin password on the splash page",
+    "append": " which publishes a standing domain-wide privileged credential to every guest who connects"
+  },
+  {
+    "id": "C2-D2-O4-PUP-Q004",
+    "choiceText": "Left in place because EULAs always override policy",
+    "append": " and a click-through end-user license often arrives bundled with that extra program"
+  },
+  {
+    "id": "C2-D2-O8-SCREENLOCK-Q004",
+    "choiceText": "Equivalent to BitLocker on a desktop by magic",
+    "append": " and BitLocker is full-volume encryption that protects a Windows disk volume at rest"
+  },
+  {
+    "id": "C2-D2-O1-PAM-Q002",
+    "choiceText": "Opens every inbound port during business hours",
+    "append": " which widens firewall exposure to every listening service for the whole workday"
+  },
+  {
+    "id": "C2-D2-O10-SSID-Q001",
+    "choiceText": "It is the same as hiding broadcast, which is a strong control",
+    "append": " and SSID broadcast suppression removes the network name from beacon frames"
+  },
+  {
+    "id": "C2-D2-O10-UPNP-Q005",
+    "choiceText": "Wherever the WAN admin default password sticker is most visible",
+    "append": " which leaves the factory credential in plain sight for anyone walking past the hardware"
+  },
+  {
+    "id": "C2-D2-O9-COD-Q003",
+    "choiceText": "Tossing is always the BEST method",
+    "append": " which means putting whole drives into ordinary waste for curbside pickup"
+  },
+  {
+    "id": "C2-D2-O1-VESTIBULE-Q005",
+    "choiceText": "Brighter lighting in the hallway outside the server room",
+    "append": " which improves camera image quality and deters loitering in the corridor outside that room"
+  },
+  {
+    "id": "C2-D2-O3-RADIUS-Q003",
+    "choiceText": "The BIOS power-on password of a random PC",
+    "append": " which is a firmware secret that gates power-on for that single motherboard"
+  },
+  {
+    "id": "C2-D2-O6-QUARANTINE-Q001",
+    "choiceText": "Enable System Restore and create a point",
+    "append": " which saves a snapshot of the current Windows state for a later rollback"
+  },
+  {
+    "id": "C2-D2-O6-QUARANTINE-Q003",
+    "choiceText": "Only clicking Defender's quarantine folder and staying online",
+    "append": " which moves a detected file into the antivirus vault while the PC keeps its network connection"
+  },
+  {
+    "id": "C2-D2-O11-HASH-Q004",
+    "choiceText": "Install because password managers are always listed as safe no matter the source",
+    "append": " and a browser password manager stores site secrets in an encrypted vault and can autofill those logins"
+  },
+  {
+    "id": "C2-D2-O2-EFS-Q001",
+    "choiceText": "EFS on one Documents folder only",
+    "append": " which encrypts files in that one folder with a certificate tied to the signed-in user"
+  },
+  {
+    "id": "C2-D2-O6-QUARANTINE-Q006",
+    "choiceText": "Create a restore point to snapshot the encryption",
+    "append": " which would save the partially encrypted volume into a restore copy while the job is still running"
+  },
+  {
+    "id": "C2-D2-O7-AUTORUN-Q001",
+    "choiceText": "Screensaver lock",
+    "append": " which blanks the console and demands a password after idle time on a logged-in session"
+  },
+  {
+    "id": "C2-D2-O10-DMZ-Q001",
+    "choiceText": "Consumer 'DMZ host' that forwards EVERY inbound port to one PC, which is the same thing",
+    "append": " and that consumer mode is a sacrifice host that sends every inbound WAN port to one private address"
+  },
+  {
+    "id": "C2-D2-O11-PRIVACYMODE-Q002",
+    "choiceText": "You want to remove a PUP binary from Program Files",
+    "append": " which is an installed executable that resides in a program directory on the local disk"
+  },
+  {
+    "id": "C2-D2-O11-SECUREDNS-Q004",
+    "choiceText": "Always be required by CompTIA regardless of GPO",
+    "append": " and DNS over HTTPS encrypts browser lookups on the path to a resolver, separate from content filtering"
+  },
+  {
+    "id": "C2-D2-O1-PAM-Q001",
+    "choiceText": "Sharing the Domain Admin password in a team chat so it is 'not written down'",
+    "append": " which leaves one domain-administrator secret visible to the entire technician chat"
+  },
+  {
+    "id": "C2-D2-O3-WPA3-Q005",
+    "choiceText": "Use the same PSK and VLAN as radiology PCs for 'simplicity'",
+    "append": " which places visitors on the clinical subnet with the same pre-shared key as the imaging workstations"
+  },
+  {
+    "id": "C2-D2-O5-EVILTWIN-Q007",
+    "choiceText": "Shoulder surfing",
+    "append": " which is a human social-engineering attack that relies on direct observation of a typed secret"
+  },
+  {
+    "id": "C2-D2-O9-WIPE-Q007",
+    "choiceText": "The default BIOS password left in place",
+    "append": " which is a firmware power-on secret stored on the motherboard, separate from the hard-drive contents"
+  },
+  {
+    "id": "C2-D2-O1-VESTIBULE-Q011",
+    "choiceText": "Video surveillance of the entrance",
+    "append": " which records faces and movement at the door for later review by security staff"
+  },
+  {
+    "id": "C2-D2-O10-UPNP-Q006",
+    "choiceText": "UPnP mapping of TCP 80 to the admin UI",
+    "append": " which lets LAN devices request an inbound web mapping toward the router management page"
+  },
+  {
+    "id": "C2-D2-O4-XDR-Q001",
+    "choiceText": "Standard format",
+    "append": " which is a file-system format that rebuilds the volume tables during media retirement"
+  },
+  {
+    "id": "C2-D2-O8-REMOTEWIPE-Q003",
+    "choiceText": "Always full-wipe a personal phone with no policy discussion",
+    "append": " which deletes personal pictures, text messages, and the managed work container in a single operation"
+  },
+  {
+    "id": "C2-D2-O1-ZEROTRUST-Q004",
+    "choiceText": "A WPA3 simultaneous authentication of equals handshake",
+    "append": " which is the Wi-Fi personal-mode exchange a client uses to prove knowledge of the passphrase"
+  },
+  {
+    "id": "C2-D2-O10-UPNP-Q007",
+    "choiceText": "Are types of ransomware",
+    "append": " and that malware encrypts victim files and then demands payment for a decryption key"
+  },
+  {
+    "id": "C2-D2-O3-RADIUS-Q005",
+    "choiceText": "AES, AutoRun, and ACLs",
+    "append": " which names a wireless cipher, a removable-media autostart feature, and permit-deny lists on a resource"
+  },
+  {
+    "id": "C2-D2-O8-MDMPROFILE-Q007",
+    "choiceText": "A screened subnet",
+    "append": " which is a firewall-bounded segment where public-facing hosts sit apart from the private LAN"
+  },
+  {
+    "id": "C2-D2-O1-IAM-Q003",
+    "choiceText": "Replace hashing of downloads",
+    "append": " which compares a published digest with the downloaded installer to detect tampering before the file is run"
+  },
+  {
+    "id": "C2-D2-O7-LOCKOUT-Q002",
+    "choiceText": "Share the PIN on a sticky note",
+    "append": " which writes a knowledge-factor secret in plain sight on paper beside the finance workstation"
+  },
+  {
+    "id": "C2-D2-O3-AES-Q004",
+    "choiceText": "TKIP = quantum-safe replacement for AES",
+    "append": " and TKIP is the older Wi-Fi cipher that wraps RC4 for stations built before AES radios were common"
+  },
+  {
+    "id": "C2-D2-O1-MFA-Q002",
+    "choiceText": "Hardware token plus password",
+    "append": " which combines a possession factor you carry with a knowledge factor you type at the prompt"
+  },
+  {
+    "id": "C2-D2-O4-XDR-Q003",
+    "choiceText": "AES is enabled on Wi-Fi",
+    "append": " which means the access point is negotiating a current WPA2 or WPA3 cipher to protect Wi-Fi frames"
+  },
+  {
+    "id": "C2-D2-O5-BEC-Q006",
+    "choiceText": "Need for any backups",
+    "append": " which are independent restorable copies kept so a system can be rebuilt after deletion or ransomware encryption"
+  },
+  {
+    "id": "C2-D2-O6-SYSRESTORE-Q003",
+    "choiceText": "Disable System Restore in Windows Home",
+    "append": " which turns off restore points that already exist so code saved in an old snapshot stays off the live volume"
+  },
+  {
+    "id": "C2-D2-O8-MDMPROFILE-Q008",
+    "choiceText": "Unofficial stores enable BitLocker",
+    "append": " and BitLocker is full-volume encryption that protects an entire Windows disk while the machine is powered off"
+  },
+  {
+    "id": "C2-D2-O4-EDR-Q001",
+    "choiceText": "Correlation across email, identity, cloud, and endpoints as the defining scope",
+    "append": " which is aimed at tying mail, directory, and cloud logs into a single cross-domain incident"
+  },
+  {
+    "id": "C2-D2-O5-EVILTWIN-Q004",
+    "choiceText": "Evil twins cannot copy an SSID string if 802.1X exists anywhere on Earth",
+    "append": " and 802.1X is a port-based access control framework that passes EAP to an authentication server"
+  },
+  {
+    "id": "C2-D2-O5-XSS-Q003",
+    "choiceText": "They are two names for WPA2",
+    "append": " which is a Wi-Fi security version that commonly encrypts wireless frames with the AES-CCMP cipher"
+  },
+  {
+    "id": "C2-D2-O6-QUARANTINE-Q002",
+    "choiceText": "Enable System Restore to save the pop-up",
+    "append": " which would write a restore point while the scareware page is still open on the machine"
+  },
+  {
+    "id": "C2-D2-O11-SECUREDNS-Q005",
+    "choiceText": "Click through the cert and skip the hash",
+    "append": " which accepts an untrusted certificate chain and skips comparison of the file against its published digest"
+  },
+  {
+    "id": "C2-D2-O11-CERTWARN-Q003",
+    "choiceText": "Self-signed certs disable AutoRun",
+    "append": " which would connect a laboratory certificate warning with the Windows setting that auto-starts programs from removable media"
+  },
+  {
+    "id": "C2-D2-O4-RANSOM-Q006",
+    "choiceText": "Keep the PC on the NAS so the decryptor 'finds more files'",
+    "append": " which leaves the mapped share connected while encryption continues across the finance files"
+  },
+  {
+    "id": "C2-D2-O4-RANSOM-Q008",
+    "choiceText": "Is always fileless PowerShell",
+    "append": " and fileless malware lives in memory or in scripts such as PowerShell with no standalone payload file on disk"
+  },
+  {
+    "id": "C2-D2-O7-AUTORUN-Q002",
+    "choiceText": "Windows cannot boot without Telnet",
+    "append": " and Telnet is a legacy cleartext protocol that carries interactive remote command-line sessions on TCP port 23"
+  },
+  {
+    "id": "C2-D2-O5-BEC-Q003",
+    "choiceText": "A bollard failure",
+    "append": " which is a physical vehicle barrier that has failed to keep a car from reaching a doorway or building entrance"
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q011",
+    "choiceText": "Replace the battery; random reboots always mean a bad pack.",
+    "append": " A pack replacement targets swelling, a sudden health drop, or a cell unable to hold a charge."
+  },
+  {
+    "id": "C2-D3-O1-PROFILE-Q001",
+    "choiceText": "Reimage the PC because logon time is a Windows corruption.",
+    "append": " A reimage lays down a clean Windows image and removes every local profile stored on that shared PC."
+  },
+  {
+    "id": "C2-D3-O2-AUTOROTATE-Q005",
+    "choiceText": "Failed gyroscope requiring board replacement FIRST.",
+    "append": " A logic-board swap is the hardware path when the gyro reports no motion in every app."
+  },
+  {
+    "id": "C2-D3-O3-SPOOFAPP-Q007",
+    "choiceText": "Asking users to jailbreak so they can see package names.",
+    "append": " A jailbreak bypasses the vendor's code-signing checks so unofficial packages can run."
+  },
+  {
+    "id": "C2-D3-O2-AUTOROTATE-Q001",
+    "choiceText": "Replace the accelerometer.",
+    "append": " That sensor reports tilt to the OS, and replacing it is a board-level repair for a dead part."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q006",
+    "choiceText": "Failed CMOS battery in the phone.",
+    "append": " On a desktop that coin cell keeps the firmware clock and BIOS settings alive during a power loss."
+  },
+  {
+    "id": "C2-D3-O1-BSOD-Q001",
+    "choiceText": "Reimage Windows because kernel drivers cannot be rolled back.",
+    "append": " Reimaging wipes the volume and copies a full Windows image back onto the disk."
+  },
+  {
+    "id": "C2-D3-O1-BSOD-Q003",
+    "choiceText": "Replace CMOS battery because repair loops are time drift.",
+    "append": " Its job is keeping the real-time clock powered while mains power is absent."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q009",
+    "choiceText": "That Developer mode is required to launch Play apps.",
+    "append": " Developer mode is the switch that turns on USB debugging and the other developer options."
+  },
+  {
+    "id": "C2-D3-O1-TIMEDRIFT-Q006",
+    "choiceText": "bootrec /fixmbr and bcdedit",
+    "append": " , which rewrites the master boot record and edits the boot-configuration store."
+  },
+  {
+    "id": "C2-D3-O4-REDIRECT-Q001",
+    "choiceText": "Replace the CMOS battery FIRST.",
+    "append": " It powers the real-time clock on a desktop while the power cord is disconnected."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q003",
+    "choiceText": "Turn on Airplane mode so installs skip Wi-Fi checks.",
+    "append": " Airplane mode switches off the cellular and Wi-Fi radios, leaving the store with no download path."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q004",
+    "choiceText": "Enable unknown sources to install a 'booster.'",
+    "append": " Unknown sources allows an APK from outside the store, including one that can request device-admin."
+  },
+  {
+    "id": "C2-D3-O4-FAKEAV-Q007",
+    "choiceText": "Windows Update never fails for security reasons.",
+    "append": " That statement sorts update failures into catalog, disk-space, and servicing-stack errors."
+  },
+  {
+    "id": "C2-D3-O3-DATAUSAGE-Q008",
+    "choiceText": "Grant the app more permissions so it calms down.",
+    "append": " Extra rights can include device-admin and accessibility, which widen what that package can control."
+  },
+  {
+    "id": "C2-D3-O1-USBRES-Q005",
+    "choiceText": "Enable unsigned driver loading as FIRST.",
+    "append": " That change turns off kernel signature checks so any driver file can load."
+  },
+  {
+    "id": "C2-D3-O2-MOBILEUPDATE-Q002",
+    "choiceText": "A dead CMOS battery.",
+    "append": " That part is the desktop coin cell that maintains clock time while the PC is unplugged."
+  },
+  {
+    "id": "C2-D3-O3-JAILBREAK-Q001",
+    "choiceText": "A failed OS update due to 12% battery.",
+    "append": " Vendors pause a large OTA when the charge is too low to finish the write safely."
+  },
+  {
+    "id": "C2-D3-O1-PROFILE-Q006",
+    "choiceText": "Disable all USB controllers.",
+    "append": " That disables the host controllers, so keyboards, mice, and USB storage on those buses drop offline."
+  },
+  {
+    "id": "C2-D3-O2-MOBILEUPDATE-Q001",
+    "choiceText": "Reset all settings immediately without backup.",
+    "append": " Reset All Settings returns network, privacy, and display toggles to defaults and leaves the user data in place."
+  },
+  {
+    "id": "C2-D3-O2-MOBILEUPDATE-Q004",
+    "choiceText": "Enable unknown sources and download an unofficial OS zip.",
+    "append": " That path sideloads a system image that skips the vendor signature check."
+  },
+  {
+    "id": "C2-D3-O3-SPOOFAPP-Q003",
+    "choiceText": "NFC payments need Device Admin on every app.",
+    "append": " Device Admin can lock the handset and push a password policy onto the device."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q005",
+    "choiceText": "Install a sideloaded IPA from a forum.",
+    "append": " A forum IPA is installed outside App Store review, often under an enterprise or ad-hoc signature."
+  },
+  {
+    "id": "C2-D3-O3-JAILBREAK-Q003",
+    "choiceText": "A random APK blog the user found in an ad.",
+    "append": " That site hosts an APK that never went through the store's review process."
+  },
+  {
+    "id": "C2-D3-O3-JAILBREAK-Q006",
+    "choiceText": "Yes — any APK outside Play is malware by definition.",
+    "append": " That rule treats every sideloaded package as hostile and skips any publisher check."
+  },
+  {
+    "id": "C2-D3-O3-SPOOFAPP-Q002",
+    "choiceText": "Disable Play Protect so it installs cleanly.",
+    "append": " Play Protect is the on-device scan that flags unknown or harmful packages before they run."
+  },
+  {
+    "id": "C2-D3-O4-FAKEAV-Q004",
+    "choiceText": "Ignore and close the ticket as 'user error' with no scan.",
+    "append": " Closing it that way leaves the optimizer installed and writes the case off as a training miss."
+  },
+  {
+    "id": "C2-D3-O1-BSOD-Q002",
+    "choiceText": "Format the disk and perform a clean install immediately.",
+    "append": " A clean install deletes the partitions and writes a new operating system onto that disk."
+  },
+  {
+    "id": "C2-D3-O2-MOBILEUPDATE-Q003",
+    "choiceText": "Disable Play Protect as FIRST.",
+    "append": " That turns off the scanner that warns on harmful or unfamiliar packages."
+  },
+  {
+    "id": "C2-D3-O3-SPOOFAPP-Q008",
+    "choiceText": "A healthy Play Protect scan.",
+    "append": " Play Protect is Google's scanner that labels known-bad packages and leaves a warning in the store UI."
+  },
+  {
+    "id": "C2-D3-O4-CERTBROWSER-Q001",
+    "choiceText": "Click through on the bank site 'just once.'",
+    "append": " Accepting the warning continues the banking session over a certificate the PC currently rejects."
+  },
+  {
+    "id": "C2-D3-O4-FAKEAV-Q008",
+    "choiceText": "Hide the files with attrib so the fake AV looks correct.",
+    "append": " Attrib can set the hidden and system attributes, and Explorer's default view skips those folders."
+  },
+  {
+    "id": "C2-D3-O1-TIMEDRIFT-Q001",
+    "choiceText": "Kerberos ticket lifetime.",
+    "append": " A Kerberos TGT stays valid for its lifetime, commonly ten hours, and then the client must renew it."
+  },
+  {
+    "id": "C2-D3-O2-APPCRASH-Q001",
+    "choiceText": "Jailbreak so the camera HAL can load.",
+    "append": " A jailbreak bypasses the phone's code-signing checks so unsigned code can run."
+  },
+  {
+    "id": "C2-D3-O1-USBRES-Q003",
+    "choiceText": "Disable all print services in msconfig permanently.",
+    "append": " The Services tab in msconfig can mark those services disabled, so the spooler stays stopped across reboots."
+  },
+  {
+    "id": "C2-D4-O10-PRIVATEAI-Q010",
+    "choiceText": "Forbidden because all translation is plagiarism.",
+    "append": " A plagiarism claim is about presenting someone else's wording as your own."
+  },
+  {
+    "id": "C2-D4-O9-RDP-Q004",
+    "choiceText": "Classic unencrypted VNC on 5900/tcp public.",
+    "append": " Classic VNC carries the RFB screen stream in the clear on TCP 5900."
+  },
+  {
+    "id": "C2-D4-O3-FULL-Q001",
+    "choiceText": "Only files changed since yesterday, always.",
+    "append": " A changed-files job is scoped either to the last full or to the last backup of any type."
+  },
+  {
+    "id": "C2-D4-O2-CAB-Q006",
+    "choiceText": "Forbidden during any business hour even with SOP.",
+    "append": " A freeze calendar blocks named dates, and this option stretches that block across every business hour."
+  },
+  {
+    "id": "C2-D4-O8-PS1-Q006",
+    "choiceText": "A public gist with domain-admin creds.",
+    "append": " A public gist is world-readable, so a domain admin password in that paste is exposed to anyone."
+  },
+  {
+    "id": "C2-D4-O9-RMM-Q006",
+    "choiceText": "A one-time videoconference with no agent and no inventory.",
+    "append": " A video meeting shares one screen for the scheduled hour and keeps no software inventory."
+  },
+  {
+    "id": "C2-D4-O10-HALLUCINATION-Q007",
+    "choiceText": "Paste the firewall config into a public model to 'improve netsh.'",
+    "append": " That upload sends the live allow and deny rules to an external prompt."
+  },
+  {
+    "id": "C2-D4-O4-PPE-Q001",
+    "choiceText": "Jewelry dangling into fans for 'grounding.'",
+    "append": " A loose metal chain can strike a spinning fan blade or bridge contacts on the board."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q006",
+    "choiceText": "The DIMM notches with a metal screwdriver across them.",
+    "append": " A steel shaft across the notch can short the module pins and gouge the contacts."
+  },
+  {
+    "id": "C2-D4-O7-CONFIDENTIAL-Q002",
+    "choiceText": "Photograph the open HR folder for later.",
+    "append": " The picture stores employee records on a personal phone that leaves the building."
+  },
+  {
+    "id": "C2-D4-O4-PPE-Q006",
+    "choiceText": "Defeating ESD on purpose.",
+    "append": " Some gloves are insulators and can hold a charge against the board you are handling."
+  },
+  {
+    "id": "C2-D4-O10-PRIVATEAI-Q004",
+    "choiceText": "Run them blindly because legal reviewed the vendor.",
+    "append": " A contract review of the vendor is a different document from a test of this exact command."
+  },
+  {
+    "id": "C2-D4-O3-INCR-Q007",
+    "choiceText": "Always right because more is safer.",
+    "append": " Extra cartridges piled on the restore list are spare media beyond the sets the question asked for."
+  },
+  {
+    "id": "C2-D4-O8-PS1-Q004",
+    "choiceText": "A required GFS job.",
+    "append": " GFS is a rotation that keeps daily, weekly, and monthly media for different retention periods."
+  },
+  {
+    "id": "C2-D4-O2-CAB-Q003",
+    "choiceText": "Implementing in the freeze for fun.",
+    "append": " A freeze holds non-emergency changes, including an ACL change, during a peak calendar."
+  },
+  {
+    "id": "C2-D4-O7-LISTEN-Q012",
+    "choiceText": "Is always the scored BEST because facts beat people.",
+    "append": " That scoring rule treats tone as irrelevant once the technical steps are complete."
+  },
+  {
+    "id": "C2-D4-O9-RDP-Q007",
+    "choiceText": "SPICE from the hotel Wi-Fi straight to the company hypervisor console.",
+    "append": " SPICE is the QEMU guest-console protocol used to open a virtual machine display."
+  },
+  {
+    "id": "C2-D4-O9-WINRM-Q005",
+    "choiceText": "The public internet via 5985 forwarded.",
+    "append": " Port 5985 is the cleartext HTTP listener, and a WAN forward exposes it to any reachable host."
+  },
+  {
+    "id": "C2-D4-O2-CAB-Q007",
+    "choiceText": "CAB becomes unnecessary for high-risk work.",
+    "append": " A lab pass on an ACL sample would be treated as a waiver of board approval."
+  },
+  {
+    "id": "C2-D4-O5-MSDS-Q006",
+    "choiceText": "Used to suck lithium electrolyte as a first aid.",
+    "append": " Pulling vented cell fluid into a vacuum spreads corrosive liquid and vapor through the motor."
+  },
+  {
+    "id": "C2-D4-O6-VOLATILITY-Q005",
+    "choiceText": "Ignore policy because RFC 3227 is a higher law you personally enforce.",
+    "append": " RFC 3227 is the informational note that lists the order of volatility for collecting evidence."
+  },
+  {
+    "id": "C2-D4-O3-DIFF-Q003",
+    "choiceText": "Is impossible because Tuesday is missing.",
+    "append": " That view assumes each day's set contains only the changes since the prior job."
+  },
+  {
+    "id": "C2-D4-O4-GROUND-Q001",
+    "choiceText": "Remove the third prong; that is the official fix.",
+    "append": " Cutting off the ground pin leaves the chassis floating, so leakage current can pass through a person."
+  },
+  {
+    "id": "C2-D4-O4-PPE-Q003",
+    "choiceText": "Only a problem on Linux.",
+    "append": " Case fans on those hosts are powered from the board header and can pull in hair and a loose chain."
+  },
+  {
+    "id": "C2-D4-O3-INCR-Q004",
+    "choiceText": "Slower backups and simpler restores than fulls.",
+    "append": " That comparison expects a longer nightly copy and a restore that loads one set."
+  },
+  {
+    "id": "C2-D4-O8-PY-Q004",
+    "choiceText": "A random unsigned .vbs from a forum as SYSTEM.",
+    "append": " Windows Script Host can run that .vbs under the local SYSTEM account."
+  },
+  {
+    "id": "C2-D4-O1-TICKET-Q001",
+    "choiceText": "Open a change request instead of an incident because printers are boring.",
+    "append": " A change request is a planned RFC with risk and a back-out plan, filed before the work."
+  },
+  {
+    "id": "C2-D4-O3-DIFF-Q004",
+    "choiceText": "Always use less space than incrementals on Friday.",
+    "append": " That expectation treats the Friday copy as the small one after a week of separate deltas."
+  },
+  {
+    "id": "C2-D4-O3-GFS-Q001",
+    "choiceText": "Full / incremental / differential types.",
+    "append": " Those names are the full copy, the copy of changes since the last job of any type, and the copy that keeps growing with every change since the last full."
+  },
+  {
+    "id": "C2-D4-O4-GROUND-Q002",
+    "choiceText": "Compressed air into the flame.",
+    "append": " Canned or compressed air blows across the fire and can spread an energized electrical flame."
+  },
+  {
+    "id": "C2-D4-O9-WINRM-Q002",
+    "choiceText": "50 RDP sessions as the only design.",
+    "append": " Each session is a separate graphical desktop over Remote Desktop Protocol, one PC at a time."
+  },
+  {
+    "id": "C2-D4-O2-CAB-Q002",
+    "choiceText": "Emergency because you are bored on a Tuesday.",
+    "append": " The emergency path is reserved for an active outage or an exploit in progress."
+  },
+  {
+    "id": "C2-D4-O2-FREEZE-Q002",
+    "choiceText": "Whenever the tech feels inspired.",
+    "append": " The work starts when the technician feels like doing it, on a live system, with the schedule left unstated."
+  },
+  {
+    "id": "C2-D4-O2-ROLLBACK-Q004",
+    "choiceText": "Call it an emergency so documentation never happens.",
+    "append": " Labeling the schema edit as an emergency is used here to skip the written record entirely."
+  },
+  {
+    "id": "C2-D4-O1-CMDB-Q002",
+    "choiceText": "Ignore the CMDB because tickets are enough.",
+    "append": " Warranty, license keys, and the assigned owner sit on the configuration item, and this option leaves that record untouched."
+  },
+  {
+    "id": "C2-D4-O10-AIPOLICY-Q003",
+    "choiceText": "Paste customer PII into the same chat to 'improve the command.'",
+    "append": " Names and account numbers would go to the same external prompt as the recursive delete."
+  },
+  {
+    "id": "C2-D4-O10-HALLUCINATION-Q006",
+    "choiceText": "Internal models score 100% on CompTIA exams.",
+    "append": " A perfect score would mean every item matched the published key with no misses."
+  },
+  {
+    "id": "C2-D4-O7-LISTEN-Q005",
+    "choiceText": "Ignore them because executives should use the portal.",
+    "append": " The executive is left in the hallway and pointed at the portal form."
+  },
+  {
+    "id": "C2-D4-O8-BAT-Q002",
+    "choiceText": "A .py required by cmd.exe.",
+    "append": " That would launch python.exe from cmd before net use assigns the drive letter."
+  },
+  {
+    "id": "C2-D4-O10-AIPOLICY-Q007",
+    "choiceText": "Private by definition because it is inside your console.",
+    "append": " The console's own server would be treated as the place that stores and answers the prompt."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q004",
+    "choiceText": "How you discharge a PSU safely for internal repair.",
+    "append": " Internal supply work means opening the case and dealing with bulk capacitors that can remain charged."
+  },
+  {
+    "id": "C2-D4-O9-WINRM-Q003",
+    "choiceText": "Disabling all remoting forever even for admins with a need.",
+    "append": " That shutdown closes the HTTP listener on 5985 and the HTTPS listener on 5986 for every admin."
+  },
+  {
+    "id": "C2-D4-O10-AIPOLICY-Q004",
+    "choiceText": "A reason to paste the customer's SSN into the prompt.",
+    "append": " The prompt would then contain a Social Security number next to the public-doc summary."
+  },
+  {
+    "id": "C2-D4-O2-CAB-Q004",
+    "choiceText": "A CAB meeting after you already did it, for a non-emergency.",
+    "append": " The meeting records a non-emergency print change that is already in production."
+  },
+  {
+    "id": "C2-D4-O3-GFS-Q003",
+    "choiceText": "Event Viewer Kernel-Power.",
+    "append": " That log records unexpected shutdowns and power-loss events on the PC."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q007",
+    "choiceText": "Tying Ethernet into a power cable with metal.",
+    "append": " A metal tie around both jackets can pinch them and cut into the conductors."
+  },
+  {
+    "id": "C2-D4-O4-GROUND-Q003",
+    "choiceText": "Short the cells with a screwdriver toward your face.",
+    "append": " A metal tip driven into a lithium cell can puncture the pouch and vent electrolyte outward."
+  },
+  {
+    "id": "C2-D4-O7-CONFIDENTIAL-Q010",
+    "choiceText": "Use it to negotiate your own raise in the same room.",
+    "append": " The overheard salary figures would be quoted while those coworkers are still in the room."
+  },
+  {
+    "id": "C2-D4-O10-AIPOLICY-Q012",
+    "choiceText": "CompTIA forbids reading Microsoft Learn.",
+    "append": " That ban would block opening the vendor page a cited command points to."
+  },
+  {
+    "id": "C2-D4-O10-PRIVATEAI-Q006",
+    "choiceText": "Assuming the KB number is real because it looks like one.",
+    "append": " A KB1234567-style numeral can be accepted with no matching page on the vendor site."
+  },
+  {
+    "id": "C2-D4-O5-HUMIDITY-Q002",
+    "choiceText": "Improved ESD protection from water.",
+    "append": " Surface moisture would be treated as a discharge path for charge on the chassis."
+  },
+  {
+    "id": "C2-D4-O5-UPS-Q006",
+    "choiceText": "On carpet in a closed cabinet with no airflow.",
+    "append": " A closed cabinet on carpet holds the battery heat in a space with no exhaust path."
+  },
+  {
+    "id": "C2-D4-O7-DIFFICULT-Q012",
+    "choiceText": "Ask twelve unrelated questions in a row without listening.",
+    "append": " The list jumps across printers, VPN, and passwords before the user finishes a sentence."
+  },
+  {
+    "id": "C2-D4-O7-DIFFICULT-Q005",
+    "choiceText": "Invent a confident story so they leave.",
+    "append": " The story names a disk, a driver, or a server before any check has finished."
+  },
+  {
+    "id": "C2-D4-O1-CMDB-Q003",
+    "choiceText": "Standard change freeze.",
+    "append": " A freeze is a calendar block on non-emergency changes during a peak period."
+  },
+  {
+    "id": "C2-D4-O2-EMERGENCY-Q003",
+    "choiceText": "Must be written in a public AI with customer PII.",
+    "append": " The write-up would paste customer names and account numbers into an external chat log."
+  },
+  {
+    "id": "C2-D4-O3-GFS-Q005",
+    "choiceText": "Automatically satisfy 3-2-1 alone.",
+    "append": " That counting treats one onsite copy as three copies, on two kinds of media, with one kept offsite."
+  },
+  {
+    "id": "C2-D4-O5-MSDS-Q003",
+    "choiceText": "Shipped in checked airline luggage loose with keys.",
+    "append": " A loose lithium pack in checked baggage can shift so the keys bridge the terminals."
+  },
+  {
+    "id": "C2-D4-O7-LISTEN-Q010",
+    "choiceText": "Correcting their accent before troubleshooting.",
+    "append": " The call stops the outage work to critique pronunciation."
+  },
+  {
+    "id": "C2-D4-O9-RDP-Q001",
+    "choiceText": "Enable RDP and UPnP so the router maps it automatically.",
+    "append": " UPnP can publish TCP 3389 on the SOHO gateway so the desktop is reachable from the WAN."
+  },
+  {
+    "id": "C2-D4-O1-TICKET-Q007",
+    "choiceText": "You want to hide the resolution from auditors.",
+    "append": " The article would keep the fix out of the record a later audit reads."
+  },
+  {
+    "id": "C2-D4-O10-HALLUCINATION-Q010",
+    "choiceText": "Paste the tenant's threat log into the same public chat.",
+    "append": " Detections, host names, and alert text would upload to an external model."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q003",
+    "choiceText": "Aluminum foil tight on gold fingers.",
+    "append": " Foil is conductive and can scrape or short the edge connector it is wrapped around."
+  },
+  {
+    "id": "C2-D4-O10-AIPOLICY-Q011",
+    "choiceText": "Let the bot set severity on the related ticket without reading.",
+    "append": " The model would write the incident priority with no human review of the impact."
+  },
+  {
+    "id": "C2-D4-O3-INCR-Q001",
+    "choiceText": "Sunday full + Friday incremental only.",
+    "append": " That pair is the restore shape of a differential, which keeps every change since the full and grows until the next full."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q002",
+    "choiceText": "The orange prong you invented on a wooden table PSU.",
+    "append": " An unplugged supply on a wooden table sits on an insulating surface, so that prong has no path to earth."
+  },
+  {
+    "id": "C2-D4-O4-LIFT-Q005",
+    "choiceText": "ESD strap clipped to the load so it swings.",
+    "append": " The wrist cord stays hooked to the chassis, so the weight can pendulum as you walk."
+  },
+  {
+    "id": "C2-D4-O5-BROWNOUT-Q002",
+    "choiceText": "Voltage slightly high for a microsecond only.",
+    "append": " A microsecond above nominal is a brief overvoltage transient on the hot conductor."
+  },
+  {
+    "id": "C2-D4-O6-EULA-Q002",
+    "choiceText": "A license to ignore EULAs of paid software too.",
+    "append": " A permissive source grant covers that project's own terms, and this option stretches it over commercial EULAs."
+  },
+  {
+    "id": "C2-D4-O7-DIFFICULT-Q010",
+    "choiceText": "Joke about the user's password strength in front of the manager.",
+    "append": " The comment covers length and complexity while the manager is still standing there."
+  },
+  {
+    "id": "C2-D4-O7-LISTEN-Q004",
+    "choiceText": "Close their ticket as resolved so the clock looks good.",
+    "append": " The tool marks the incident fixed and stops the timer while the PC is still down."
+  },
+  {
+    "id": "C2-D4-O1-SOP-Q004",
+    "choiceText": "Automatic 3-2-1 backup.",
+    "append": " Three copies, on two kinds of media, with one copy stored offsite, is what that backup design means."
+  },
+  {
+    "id": "C2-D4-O4-PPE-Q005",
+    "choiceText": "Pry toward your face with a screwdriver.",
+    "append": " The metal tip levers into the swollen cell so any vented electrolyte sprays upward."
+  },
+  {
+    "id": "C2-D4-O6-AUP-Q003",
+    "choiceText": "Reimage immediately with no notes so it never happened.",
+    "append": " A reimage overwrites the volume and leaves the case file without a record of what was found."
+  },
+  {
+    "id": "C2-D4-O7-DIFFICULT-Q002",
+    "choiceText": "Publish their name on the team chat as 'problem user.'",
+    "append": " The post puts the person's name and the insult in the shared support channel."
+  },
+  {
+    "id": "C2-D4-O8-SCRIPTRISK-Q005",
+    "choiceText": "A successful offboarding of the script.",
+    "append": " That label treats the old install script as retired from the system."
+  },
+  {
+    "id": "C2-D4-O4-ESD-Q008",
+    "choiceText": "Open the PSU to 'make sure it's empty.'",
+    "append": " The bulk capacitors in a supply can remain charged after the cord is pulled."
+  },
+  {
+    "id": "C2-D4-O8-PS1-Q002",
+    "choiceText": "Pipe it to a public AI and run whatever it rewrites.",
+    "append": " The unread script is sent to an external model, and the text that comes back is executed."
+  }
+]

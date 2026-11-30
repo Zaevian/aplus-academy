@@ -7,7 +7,7 @@ import { LabStatus, useSolved } from "@/components/labs/lab-kit";
 import { AnswerChoice, bigCheckClass } from "@/components/quiz/answer-choice";
 import { MISS_LINE, choiceLetter, successLine } from "@/lib/answer-feedback";
 import { vibrateFail, vibrateSuccess } from "@/lib/haptics";
-import { shuffle } from "@/lib/questions";
+import { saltFromId, shuffle } from "@/lib/questions";
 
 type Ticket = {
   id: string;
@@ -316,7 +316,7 @@ export function TicketShiftLab({ lab, onSolved }: LabSimProps) {
   const core2 = lab.slug.includes("core2") || lab.id.includes("C2");
   const items = useMemo(() => {
     const pool = core2 ? CORE2 : CORE1;
-    return shuffle(pool, lab.id.length / 50).slice(0, 8);
+    return shuffle(pool, saltFromId(lab.id)).slice(0, 8);
   }, [core2, lab.id]);
   const [i, setI] = useState(0);
   const [closed, setClosed] = useState(0);
