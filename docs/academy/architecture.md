@@ -24,7 +24,7 @@ type AcademyDefinition = {
 };
 ```
 
-Phase 1 registers both academies. `available` is true only for `a-plus`. Electrical is described on the landing card and does not get a route until Phase 2 publishes Level 1. An unavailable card has no `<a href>`. That is a registry fact, not a placeholder page.
+Phase 1 registers both academies. `available` is true only for `a-plus`. The Electrical card is visible on the landing page and marked "In development" until Level 1 is published. It has no link while that status holds. When Level 1 is real, the card links to `/electrical`. The card is a registry fact, not a placeholder lesson page.
 
 `AcademyContent` is the seam:
 
@@ -153,7 +153,7 @@ The landing page at `/` is new. It renders one card per registry entry:
 
 - name and description
 - difficulty range
-- curriculum size: counts of **published** lessons, labs, and levels or domains. Unpublished Electrical contributes a description and a difficulty range, and the size reads as not yet published rather than as a fake catalog count
+- curriculum size: counts of **published** lessons, labs, and levels or domains. The Electrical card is visible and marked "In development" until Level 1 is published. Its size reads as not yet published rather than as a fake catalog count, and it has no link until then.
 - this learner's progress for that academy: completed lessons over published lessons, plus due review count from mastery rows with that `academyId`
 
 Progress for A+ uses the migrated snapshot. The card links to the academy home (`/a-plus`, which is today's `/start` behavior: resume or begin). The card does not replace the A+ opening hero.
@@ -193,7 +193,7 @@ Implement the move as `src/app/a-plus/**` matching today's `src/app/**` pages, m
 
 Put these in `next.config.ts`. Next.js preserves the query string. The fragment is not sent to the server; stored progress already strips fragments in `normalizePath`, so resume does not depend on them.
 
-Use temporary redirects (`permanent: false`, HTTP 307) for the first release that ships the move, so a bad map can be changed without browsers caching a 308. Switch to permanent after one production release with the e2e redirect tests green. Zae can choose to skip the temporary release; that choice is in `roadmap.md`.
+Redirects start as temporary (`permanent: false`, HTTP 307). A later pull request switches them to permanent (308) only after production has been verified. Do not ship 308 in the Phase 1 pull request.
 
 Specific rules come before wildcards. The retired overview is a one-hop redirect to the new lesson 1 URL, and the prefixed path also redirects, so both old and new bookmarks land on lesson 1.
 
@@ -347,7 +347,7 @@ Phase 2 adds a numeric vector test for each new simulation: given inputs, the en
 - `/course/foundation/what-a-plus-is` and the prefixed retired URL both end at lesson 1.
 - `/course/foundation/how-the-academy-works` still reaches that Foundation lesson, at the prefixed path.
 - Nav links inside the A+ shell all start with `/a-plus`.
-- The Electrical registry entry is not a link.
+- The Electrical card is visible, marked "In development", and is not a link.
 
 Update `e2e/onboarding.spec.ts` and `e2e/opening-hero.spec.ts` to the prefixed URLs and the same IndexedDB name. Keep the assertion that onboarding lands on real Core 1 lesson 1.
 

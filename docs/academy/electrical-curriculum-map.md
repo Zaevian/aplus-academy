@@ -364,17 +364,17 @@ CETa categories 5 (soldering), 7 (cabling), 16 (audio and video), 18 (RF, beyond
 | 4 Measurement | 5 | 11 |
 | 5 Generation | 5 | 14 |
 | 6 Transformers and machines | 6 | 15 |
-| 7 Transmission and distribution | 6 | 16 |
+| 7 Transmission and distribution | 6 | 15 |
 | 8 Batteries and storage | 6 | 15 |
 | 9 Power electronics | 6 | 15 |
 | 10 Building electrical | 6 | 16 |
 | 11 Electric vehicles | 5 | 11 |
 | 12 Advanced power systems | 6 | 16 |
-| 13 Advanced EE | 9 | 20 |
+| 13 Advanced EE | 9 | 23 |
 | 14 Judgment | 5 | 10 |
-| **Total** | **83** | **211** |
+| **Total** | **83** | **213** |
 
-211 is the reserved map, not a Phase 2 commitment. Phase 2 publishes the 15 lessons of Level 1 only.
+213 is the reserved map, not a Phase 2 commitment. Phase 2 publishes the 15 lessons of Level 1 only. The count is the lesson rows in the tables above.
 
 ## 5. Labs
 
@@ -433,22 +433,22 @@ The capstone lesson asks the learner to change one input, say what moved, and na
 
 Mastery reuses the existing scheduler: concept ids, the interval ladder, assisted attempts not counted as unassisted success. A lesson is complete only when part 17 is passed unassisted. A level capstone is complete only when its graded check is passed and the level's published labs, if any, are solved.
 
-Ten ranks. The names are metaphors, not occupations. The UI sentence next to every rank is: "Academy rank. Not a job title, license, or certification."
+Ten internal achievement ranks. Zae set the names. Several of them use words that also appear in job titles and licenses. The UI sentence next to every rank is: "Internal achievement rank. Not a job title, license, or certification."
 
 | Rank | Name | Evidence, not a timer |
 |---|---|---|
-| 1 | Charge | Level 1 capstone. |
-| 2 | Circuit | Level 2 capstone. |
-| 3 | Quantity | Level 3 capstone. |
-| 4 | Instrument | Level 4 capstone. |
-| 5 | Source | Level 5 capstone. |
-| 6 | Machine | Level 6 capstone. |
-| 7 | Network | Level 7 capstone. |
-| 8 | Storage | Level 8 capstone and the Level 9 capstone. |
-| 9 | System | Level 12 capstone. Levels 10, 11, and 13 must be complete as well. |
-| 10 | Judgment | Level 14 capstone, including the sandbox defense. |
+| 1 | Electrical Novice | Level 1 capstone. |
+| 2 | Electrical Fundamentals Student | Level 2 capstone. |
+| 3 | Electronics Technician | Level 3 capstone. |
+| 4 | Electrical Systems Technician | Level 4 capstone. |
+| 5 | Power Systems Specialist | Level 5 capstone. |
+| 6 | Electrical Engineering Student | Level 6 capstone. |
+| 7 | Advanced Engineering Learner | Level 7 capstone. |
+| 8 | Power Systems Engineering Specialist | Level 8 capstone and the Level 9 capstone. |
+| 9 | Senior Engineering Knowledge | Level 12 capstone. Levels 10, 11, and 13 must be complete as well. |
+| 10 | Electrical Systems Mastery | Level 14 capstone, including the sandbox defense. Certification prep does not gate this rank. |
 
-Rank 8 waiting on both storage and power electronics is deliberate: a battery chapter without a converter is not that rank. Rank 9 waiting on buildings, vehicles, and the generalist Level 13 is deliberate: "system" here means the learner has left the single-discipline path. Zae can rename ranks. The evidence gates should stay tied to capstones rather than to pages viewed.
+Rank 8 waiting on both storage and power electronics is deliberate: a battery chapter without a converter is not that rank. Rank 9 waiting on buildings, vehicles, and the generalist Level 13 is deliberate: the learner has left the single-discipline path. The evidence gates stay tied to capstones rather than to pages viewed.
 
 Spaced retrieval is part 20 of each lesson plus the existing review queue. There is no separate "cram rank."
 
