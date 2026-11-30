@@ -136,9 +136,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 13 advanced power
 
-- **Shipped in this branch, pending merge and production check:** All 16 Level 12 lessons and lab `EL-LAB-FAULT`. A bolted fault of 1.0 pu on 0.2 pu is 5 pu, about 20.9 kA on a 100 MVA, 13.8 kV base. The infinite bus and the bolted fault are named assumptions. Overcurrent, differential, and distance compare different quantities. The capstone stores the assumption in the graded answer and does not award Rank 9, because Level 13 is still unpublished. It is not a relay-technician credential. Level 13 has no route. Coverage for Level 12 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/fault`, confirm a Level 13 slug returns 404, confirm A+ is unchanged, then mark these topics live. Phase 14 awards Rank 9 only when Level 13 is complete as well.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked until Level 13 ships.
+- **Shipped:** All 16 Level 12 lessons and lab `EL-LAB-FAULT`. A bolted fault of 1.0 pu on 0.2 pu is 5 pu, about 20.9 kA on a 100 MVA, 13.8 kV base. The infinite bus and the bolted fault are named assumptions. Overcurrent, differential, and distance compare different quantities. The capstone does not award Rank 9 by itself and is not a relay-technician credential. Coverage for Level 12, its six modules, 16 lessons, and the fault lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/56
+- **Merge commit:** `320dd6d8d6fb3d5e7656a643fe7f176edfac1f95`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30, checked before the Level 13 deploy. `/electrical` names Level 12 and says the capstone is not a relay-technician credential. `/electrical/labs/fault` returns 200 and names 0.2 pu, 100 MVA, 13.8 kV, a bolted fault, an infinite bus, and says the lab does not apply a fault. `/electrical/lessons/bolted-three-phase-fault` returns 200. `/electrical/lessons/sampling-nyquist` returned 404 at that check. `/electrical/labs/ev` still returns 200. A+ lesson 1 returns 200. The old lesson URL returns 307. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 14, Level 13 and Rank 9, which is the following log entry.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 waits on the Level 13 capstone together with the earlier gates.
 
 ### 2026-11-30 — Phase 14 generalist breadth and Rank 9
 

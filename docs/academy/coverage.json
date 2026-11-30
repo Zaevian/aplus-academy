@@ -91,7 +91,7 @@
       "id": "EL-L12",
       "kind": "level",
       "title": "Advanced power systems",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L13",
@@ -615,7 +615,7 @@
       "title": "Symmetrical components",
       "level": "EL-L12",
       "prerequisitesNote": "`EL-L07-M06-L01` and `EL-L03-M03-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M02",
@@ -623,7 +623,7 @@
       "title": "Faults",
       "level": "EL-L12",
       "prerequisitesNote": "`EL-L12-M01-L03` and `EL-L07-M02-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M03",
@@ -631,7 +631,7 @@
       "title": "Flow and stability",
       "level": "EL-L12",
       "prerequisitesNote": "`EL-L05-M04-L02` and `EL-L07-M01-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M04",
@@ -639,7 +639,7 @@
       "title": "Protection",
       "level": "EL-L12",
       "prerequisitesNote": "`EL-L12-M02-L01` and `EL-L10-M03-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M05",
@@ -647,7 +647,7 @@
       "title": "Power quality, second pass",
       "level": "EL-L12",
       "prerequisitesNote": "`EL-L07-M05-L01` and `EL-L09-M03-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M06",
@@ -655,7 +655,7 @@
       "title": "Capstone",
       "level": "EL-L12",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L13-M01",
@@ -2087,7 +2087,7 @@
       "title": "Unbalance and why a single phasor is not enough",
       "module": "EL-L12-M01",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M01-L02",
@@ -2095,7 +2095,7 @@
       "title": "Positive, negative, and zero sequence",
       "module": "EL-L12-M01",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M01-L03",
@@ -2103,7 +2103,7 @@
       "title": "Sequence networks for a simple fault",
       "module": "EL-L12-M01",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M02-L01",
@@ -2111,7 +2111,7 @@
       "title": "Three-phase fault current",
       "module": "EL-L12-M02",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M02-L02",
@@ -2119,7 +2119,7 @@
       "title": "Single-line-to-ground, using the sequence network",
       "module": "EL-L12-M02",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M02-L03",
@@ -2127,7 +2127,7 @@
       "title": "What the infinite bus and the bolted fault each assume",
       "module": "EL-L12-M02",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M03-L01",
@@ -2135,7 +2135,7 @@
       "title": "The power-angle equation",
       "module": "EL-L12-M03",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M03-L02",
@@ -2143,7 +2143,7 @@
       "title": "A DC power-flow idea: angles and real power",
       "module": "EL-L12-M03",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M03-L03",
@@ -2151,7 +2151,7 @@
       "title": "Equal-area as a picture of transient stability, with the picture's limits",
       "module": "EL-L12-M03",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M04-L01",
@@ -2159,7 +2159,7 @@
       "title": "Overcurrent coordination on a radial feeder",
       "module": "EL-L12-M04",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M04-L02",
@@ -2167,7 +2167,7 @@
       "title": "Differential protection",
       "module": "EL-L12-M04",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M04-L03",
@@ -2175,7 +2175,7 @@
       "title": "Distance protection",
       "module": "EL-L12-M04",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M04-L04",
@@ -2183,7 +2183,7 @@
       "title": "Fuses, breakers, reclosers: what each one is allowed to do",
       "module": "EL-L12-M04",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M05-L01",
@@ -2191,7 +2191,7 @@
       "title": "Harmonics from converters",
       "module": "EL-L12-M05",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M05-L02",
@@ -2199,7 +2199,7 @@
       "title": "Voltage flicker and unbalance as quantities",
       "module": "EL-L12-M05",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L12-M06-L01",
@@ -2207,7 +2207,7 @@
       "title": "For a small radial system, compute a bolted fault, pick the coordinating device in principle, and write down the assumption that would most change the answer",
       "module": "EL-L12-M06",
       "level": "EL-L12",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L13-M01-L01",
@@ -2591,7 +2591,7 @@
       "title": "EL-LAB-FAULT",
       "serves": "12",
       "model": "Bolted three-phase fault in per-unit, I = V / Z_th, converted back to amperes.",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-BATTERY",
