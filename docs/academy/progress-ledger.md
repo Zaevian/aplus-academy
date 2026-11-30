@@ -37,6 +37,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** Phase 2. Author all 15 Level 1 lessons to the 20-part standard, plus `EL-LAB-OHM`, `EL-LAB-SERIES-PARALLEL`, and `EL-LAB-KCL`. Do not publish empty later levels. Do not switch redirects to 308 in that pull request.
 - **Open issues:** 308 redirects wait for a later pull request. Internal rank names are documented and not shown until Electrical mastery ships. Cloud sync stays unimplemented on purpose. Progress still exists only in IndexedDB on this origin.
 
+### 2026-11-30 — Phase 2 Electrical Level 1
+
+- **Shipped in this branch, pending merge and production check:** `/electrical` with all 15 Level 1 lessons in the 20-part structure, conceptual and graded checks, and labs `EL-LAB-OHM`, `EL-LAB-SERIES-PARALLEL`, and `EL-LAB-KCL`. Lab numbers come from `src/lib/electrical/circuits.ts`, which has unit tests. Electrical progress is a separate Dexie row `electrical`, so A+ restart does not clear it. The landing card links to `/electrical`. Coverage for these topics is `reviewed` until production is checked, then `live`.
+- **Next:** merge on green CI, verify production, then Phase 3 (DC circuits, Level 2 modules M01–M03). Do not publish AC lessons in that phase.
+- **Open issues:** 308 redirects still wait. Ranks other than Electrical Novice are not implemented. Cloud sync is still absent.
+
 ## How to resume
 
 1. Read the newest log entry.

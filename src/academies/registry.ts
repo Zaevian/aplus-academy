@@ -26,10 +26,10 @@ export const ACADEMIES: readonly AcademyDefinition[] = [
     id: "electrical",
     name: "Electrical Academy",
     description:
-      "From no knowledge of electricity through advanced, multidisciplinary electrical engineering: circuits, machines, power systems, and the judgment to know which model applies. Level 1 is not published yet.",
-    difficulty: "No prior study through senior-level theory",
-    href: null,
-    status: "in-development",
+      "Level 1 is published: charge, current, voltage, Ohm's law, series-parallel networks, and a safety floor that does not license you to do electrical work. Later levels are not published yet.",
+    difficulty: "No prior study. Level 1, electricity basics.",
+    href: "/electrical",
+    status: "open",
   },
 ];
 

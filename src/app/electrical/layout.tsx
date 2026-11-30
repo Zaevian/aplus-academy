@@ -1,0 +1,25 @@
+"use client";
+
+import type { ReactNode } from "react";
+import Link from "next/link";
+import { useEffect } from "react";
+import { ensureElectricalProgress } from "@/lib/electrical-progress";
+
+export default function ElectricalLayout({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    void ensureElectricalProgress();
+  }, []);
+  return (
+    <div data-academy="electrical" className="min-h-svh">
+      <header className="flex items-center gap-4 border-b px-4 py-3 text-sm">
+        <Link href="/" className="text-muted-foreground underline">
+          Academy
+        </Link>
+        <Link href="/electrical" className="font-medium">
+          Electrical Academy
+        </Link>
+      </header>
+      {children}
+    </div>
+  );
+}
