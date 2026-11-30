@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-02T14:33:19.670Z",
+  "generated": "2026-11-30T14:34:19.615Z",
   "summary": {
     "Missing": 0,
     "Taught": 0,
@@ -6394,7 +6394,7 @@
       "evidence": {
         "hasLessons": true,
         "hasPracticeInteractions": true,
-        "assessedDepth": 20,
+        "assessedDepth": 21,
         "hasDisjointHoldout": true,
         "hasScoredPbq": true,
         "scoredPbqIds": [
@@ -6424,7 +6424,7 @@
           "conceptId": "C2-D4-O1-SLA",
           "label": "SLA",
           "state": "Exam Ready",
-          "questionCount": 6,
+          "questionCount": 7,
           "inPbq": true
         },
         {
@@ -6968,7 +6968,7 @@
       "evidence": {
         "hasLessons": true,
         "hasPracticeInteractions": true,
-        "assessedDepth": 29,
+        "assessedDepth": 30,
         "hasDisjointHoldout": true,
         "hasScoredPbq": true,
         "scoredPbqIds": [
@@ -6991,7 +6991,7 @@
           "conceptId": "C2-D4-O7-DIFFICULT",
           "label": "DIFFICULT",
           "state": "Exam Ready",
-          "questionCount": 12,
+          "questionCount": 13,
           "inPbq": true
         },
         {
@@ -7053,7 +7053,7 @@
       "evidence": {
         "hasLessons": true,
         "hasPracticeInteractions": true,
-        "assessedDepth": 20,
+        "assessedDepth": 22,
         "hasDisjointHoldout": true,
         "hasScoredPbq": true,
         "scoredPbqIds": [
@@ -7069,14 +7069,14 @@
           "conceptId": "C2-D4-O8-PS1",
           "label": "PS1",
           "state": "Exam Ready",
-          "questionCount": 7,
+          "questionCount": 8,
           "inPbq": true
         },
         {
           "conceptId": "C2-D4-O8-BAT",
           "label": "BAT",
           "state": "Exam Ready",
-          "questionCount": 6,
+          "questionCount": 7,
           "inPbq": true
         },
         {
@@ -7149,7 +7149,7 @@
       "evidence": {
         "hasLessons": true,
         "hasPracticeInteractions": true,
-        "assessedDepth": 20,
+        "assessedDepth": 22,
         "hasDisjointHoldout": true,
         "hasScoredPbq": true,
         "scoredPbqIds": [
@@ -7165,7 +7165,7 @@
           "conceptId": "C2-D4-O9-RDP",
           "label": "RDP",
           "state": "Exam Ready",
-          "questionCount": 6,
+          "questionCount": 7,
           "inPbq": true
         },
         {
@@ -7179,7 +7179,7 @@
           "conceptId": "C2-D4-O9-RMM",
           "label": "RMM",
           "state": "Exam Ready",
-          "questionCount": 5,
+          "questionCount": 6,
           "inPbq": true
         },
         {
@@ -7248,7 +7248,7 @@
       "evidence": {
         "hasLessons": true,
         "hasPracticeInteractions": true,
-        "assessedDepth": 29,
+        "assessedDepth": 30,
         "hasDisjointHoldout": true,
         "hasScoredPbq": true,
         "scoredPbqIds": [
@@ -7271,7 +7271,7 @@
           "conceptId": "C2-D4-O10-AIPOLICY",
           "label": "AIPOLICY",
           "state": "Retained",
-          "questionCount": 12,
+          "questionCount": 13,
           "inPbq": false
         },
         {

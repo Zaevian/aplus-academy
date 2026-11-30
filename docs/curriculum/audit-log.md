@@ -6,6 +6,55 @@ Live site: https://aplus-academy-gules.vercel.app/
 Work path (2026-09-28 onward): **local clone** at `/tmp/aplus-academy` (Cloud Agents path dropped; Diablo authorized local-clone PRs). `gh` authenticated as Zaevian.
 
 ---
+
+## 2026-11-30 — C2-D4 Operational Procedures (220-1202 obj 4.1–4.10)
+
+**Auditor/Implementer:** Miyuki
+**Branch:** `miyuki/audit-2026-11-30-c2d4-operational-procedures` from `miyuki/audit-2026-11-23-c2d3-software-troubleshooting` @ 682e9b3 (draft PR #29). Draft. Includes the unmerged C2-D1 (#24), C2-D2 (#27), and C2-D3 (#29) audits and must merge after #29. Does not rebalance answer keys or shuffle the practice/mock display (both held).
+**Official:** CompTIA A+ 220-1202 Exam Objectives Document Version 4.0, re-downloaded 2026-11-30 from the `c2-obj-3.0` URL (PDF creation date 2025-08-20, still Version 4.0). Domain 4 is 21%. Bullets re-read for 4.1–4.10. No dumps.
+
+### Learner pass
+Walked 14 lessons, the 283-item bank, the nine Domain 4 labs (ticket, change, backup, safety, environment, privacy, voice, scripting, remote), the glossary rows, and the two SEE clips (`esd-strap`, `ups-brick`). Both clips are unverified and absent as mp4s; the lesson falls back to the HTML diagram. `BackupChainDiagram` and `AiPolicyDiagram` are registered. No wrong-Core tags (every item is `c2-obj-3.0` and the id matches the objective). Holdout was already disjoint; it was left on the same ids.
+
+### Findings
+- **Short rationales:** 938 choice rationales were under 25 characters. 382 were 8 characters or fewer (`False.`, `No.`, `Yes.`, `Wrong.`).
+- **Factual:** An unplugged chassis was treated as a ground point. MSDS was called only an older name, while objective 4.5 still prints MSDS and the acronym list prints SDS. Quick Assist was listed as a third-party tool. A bias item cited a numbered 3.1 repair ladder, which V4.0 does not publish. Five academy AI stories were described as the exam's list. The 3-2-1 item called official `Frequency` the backup-job cadence; on the outline it sits under Backup testing. A multi-select said encryption and a restore test "complete" the 3-2-1 count. A retail-key rationale said "perpetual vs personal" for a personal-vs-corporate miss. RAID 1 plus a same-desk USB was "two copies-ish."
+- **Giveaways:** An NDA distractor ended "actually still no" and its rationale said "pick a." A WinRM option said "wait, that's a different OS."
+- **Wrong source:** The privacy lesson cited `cisa-phishing`, which that lesson does not use.
+- **Keyed gaps:** internal vs third-party SLA; formal and business casual; positive attitude / do not dismiss / open-ended question / follow-up; remapping network drives; inadvertently changing system settings; videoconferencing software; desktop management software; application integration and data source. MSRA and GDPR are not V4.0 bullets. V4.0 remote-access tools are RDP, VPN, VNC, SSH, RMM, SPICE, and WinRM.
+- **Key-letter bias (measured, not changed):** see below.
+
+### Fixes shipped
+- Expanded all 938 rationales that were under 25 characters. Each distractor names the rejected option and the item's existing fact. Each short key uses that item's explanation. No existing correct letter moved.
+- Lesson, diagram, and clip transcript: strap to a grounded mat, or to unpainted chassis metal only when the PC is plugged into a grounded outlet and switched off.
+- Lesson and glossary: objective 4.5 still says MSDS; the acronym list says SDS; same document. VNC note: the acronym list prints "Virtual Network Computer."
+- Lesson: Quick Assist is first-party. V4.0 does not list MSRA. Third-party tools are screen share, videoconferencing, file transfer, and desktop management.
+- Bias rationale no longer claims a 3.1 ladder. AI lesson and `HALLUCINATION-Q012` call the five stories practice patterns, not a published list.
+- `321-Q005` separates backup cadence from test frequency. `321-Q004` no longer calls encryption part of the 3-2-1 count. `321-Q002` counts RAID as one logical copy.
+- `EULA-Q001` rationale is personal-use vs corporate-use. `PII-Q005` and `WINRM-Q003` no longer give the answer away. Privacy lesson drops `cisa-phishing`.
+- **+7 practice-pool items** (283 → 290). Prior holdout ids stay holdout. SSH and VPN glossary rows now include `C2-D4-O9`.
+- Lesson `lastVerified` set to 2026-11-30. Regression test `src/lib/__tests__/c2-d4-audit.test.ts`. Coverage files regenerated. Exam Ready count unchanged (63/67).
+
+### Bank and key bias
+Bank **283 → 290**. New single-answer keys are b, c, or d. Existing single-answer keys were left on **a** (242/242).
+
+Single-answer source keys after: a/b/c/d = **98.0 / 0.8 / 0.4 / 0.8** (242/2/1/2 of 247).
+
+Displayed positions, shuffle code unchanged. Practice salt (`saltFromId`): single-answer a/b/c/d = **25.9 / 23.9 / 23.1 / 27.1%**. Mock salt (`id.length / 100`): single-answer a/b/c/d = **34.0 / 40.5 / 24.7 / 0.8%** (D almost never). Longest choice is the key on **90.7%** of single-answer items (224/247).
+
+### Open risks
+- Source keys remain 98% "a". The mock salt almost never displays D. Both are held.
+- The longest option is still the key about 91% of the time, and many distractors are still cross-domain fillers. Rationales now name the trap.
+- Misconception tags cover 18 of 290 items. Every item is still difficulty `core`.
+- `esd-strap` and `ups-brick` mp4s are still unverified and not in the repo. The HTML fallback is what learners see.
+- The remote-access lab scores RDP, VNC, RMM, and WinRM. VPN, SSH, and videoconferencing are in the bank, not in that lab. Objective 4.10 still has no dedicated PBQ (shared shift lab).
+- Progress notes are named in the 4.1 lesson. No item's key uses that phrase; ticket items test the contents of the note.
+- Vendor rows in `sources.ts` are still stamped 2026-09-01. Left unchanged. The 220-1202 PDF was re-checked today.
+- No per-objective delayed-retention content hook (same academy-wide blocker).
+
+**Next rotation:** C1 Domain 1 Mobile Devices, unless a held rebalance is unblocked first.
+
+---
 ## 2026-11-02 — C2 Domain 1 Operating Systems second-pass learner audit
 
 **Auditor/Implementer:** Miyuki (weekly rotation)

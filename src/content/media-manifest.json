@@ -208,7 +208,7 @@
       "fallback": "EsdStrapDiagram",
       "verified": false,
       "alt": "ESD wrist strap clipped to unpainted chassis",
-      "transcript": "An ESD wrist strap connects you to ground through a resistor. Clip it to unpainted chassis metal or a grounded mat. Painted metal is not a ground. Self-grounding is a weak substitute.",
+      "transcript": "An ESD wrist strap connects you to ground through a resistor, typically 1 megohm. Clip it to a grounded mat, or to unpainted chassis metal only when the PC is plugged into a grounded outlet and switched off. An unplugged chassis on a wood bench is not earth ground. Painted metal is not a ground. Self-grounding is a weak substitute.",
       "overlayLabels": ["Unpainted chassis metal"]
     },
     {
