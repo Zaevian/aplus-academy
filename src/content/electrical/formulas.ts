@@ -309,4 +309,18 @@ export const FORMULAS: readonly FormulaEntry[] = [
     units: "volt, hertz",
     lessonId: "EL-L09-M04-L01",
   },
+  {
+    id: "feeder-current",
+    expression: "I = P / V",
+    symbols: "resistive load, V the voltage the load sees",
+    units: "ampere, watt, volt",
+    lessonId: "EL-L10-M01-L03",
+  },
+  {
+    id: "resistive-drop",
+    expression: "Vdrop = I R",
+    symbols: "resistive feeder or branch, reactance omitted",
+    units: "volt, ampere, ohm",
+    lessonId: "EL-L10-M03-L03",
+  },
 ];

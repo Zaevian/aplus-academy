@@ -116,6 +116,12 @@ Recorded 2026-11-30 from Zae:
 - **Next:** merge on green CI, verify `/electrical/labs/battery`, `/electrical/labs/buck`, `/electrical/labs/inverter`, `/electrical/labs/pv`, and `/electrical/prep`, confirm a Level 10 slug returns 404, confirm A+ is unchanged, then mark these topics live.
 - **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Building electrical is the next unpublished level.
 
+### 2026-11-30 — Phase 11 building electrical
+
+- **Shipped in this branch, pending merge and production check:** All 16 Level 10 lessons and lab `EL-LAB-FEEDER`. The resistive example is 2400 W at 240 V, which is 10 A, and 10 A through 0.2 Ω, which is 2 V. Lessons name NFPA 70, NFPA 70E, NFPA 497, and NFPA 499 as documents to open. The PE specification's NFPA 70-2020 edition is named, and the lessons say an adopted edition can differ. No ampacity table, boundary distance, or hazardous-location classification is given. The capstone does not award Rank 9 and does not qualify the learner to install or to classify a hazardous location. Levels 11 and later have no routes. Coverage for Level 10 is `reviewed`.
+- **Next:** merge on green CI, verify `/electrical/labs/feeder` and `/electrical/lessons/building-capstone`, confirm a Level 11 slug returns 404, confirm A+ is unchanged, then mark these topics live.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Rank 9 stays locked. Electric vehicles are the next unpublished level.
+
 ## How to resume
 
 1. Read the newest log entry.

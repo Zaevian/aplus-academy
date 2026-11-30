@@ -28,7 +28,9 @@ export default function ElectricalHome() {
           Level 2 capstone. Level 3 is the published mathematics. Level 4 teaches meters and waveforms. Level 5 teaches generation.           Level 6 teaches machines. Level 7 teaches short lines, per-unit, and utility
           arrangement. The NESC lesson is not a lineworker or operator qualification. Level 8
           teaches cells and storage jobs. Level 9 teaches rectifiers, converters, inverters, and
-          a photovoltaic curve. Rank 8 waits on both capstones. The prep center does not gate it.{" "}
+          a photovoltaic curve. Rank 8 waits on both capstones. The prep center does not gate it.
+          Level 10 teaches building electrical as code literacy. Its capstone does not award Rank 9
+          and does not qualify the learner to install or to classify a hazardous location.{" "}
           {ELECTRICAL_LESSONS.length} lessons and {ELECTRICAL_LABS.length} labs are published.
         </p>
         {electricalNovice(done) ? (

@@ -31,7 +31,7 @@ test("Electrical Level 1 is reachable and A+ lesson 1 still renders", async ({ p
   ).toBeVisible();
 });
 
-test("Storage labs and prep are published and Level 10 is not", async ({ page }) => {
+test("Storage labs, the feeder lab, and prep are published", async ({ page }) => {
   await page.goto("/electrical/prep");
   await expect(page.getByRole("heading", { name: "Certification prep" })).toBeVisible();
   await expect(page.getByText("not licenses to install", { exact: false })).toBeVisible();
@@ -55,6 +55,11 @@ test("Storage labs and prep are published and Level 10 is not", async ({ page })
   await page.getByLabel("Current at 0 V, in amperes").fill("0.8");
   await page.getByRole("button", { name: "Check" }).click();
   await expect(page.locator("main")).toContainText("0.8 A");
-  const missing = await page.goto("/electrical/lessons/service-feeder-branch");
+  await page.goto("/electrical/labs/feeder");
+  await page.getByLabel("Current in amperes").fill("10");
+  await page.getByLabel("Drop in volts").fill("2");
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.locator("main")).toContainText("10 A and 2 V");
+  const missing = await page.goto("/electrical/lessons/tractive-force");
   expect(missing?.status()).toBe(404);
 });
