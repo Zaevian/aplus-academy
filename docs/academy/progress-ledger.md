@@ -85,9 +85,12 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-11-30 — Phase 7 generation
 
-- **Shipped in this branch, pending merge and production check:** All 14 Level 5 lessons and lab `EL-LAB-GENERATOR`. Rank 5, Power Systems Specialist, only after a clean pass of `EL-L05-M05-L01`. The power-angle curve is a steady sine, not a transient-stability simulator. PV is a current source with a voltage limit, not a NABCEP design. Droop is a sharing rule, not a dispatch license. Coverage for Level 5 is `reviewed`.
-- **Next:** merge on green CI, verify `/electrical/labs/generator`, confirm A+ is unchanged, then Phase 8 only if this slice is live.
-- **Open issues:** 308 redirects still wait. Cloud sync is still absent. Instrument transformers stay unpublished.
+- **Shipped:** All 14 Level 5 lessons and lab `EL-LAB-GENERATOR`. Rank 5, Power Systems Specialist, only after a clean pass of `EL-L05-M05-L01`. The power-angle curve is a steady sine, not a transient-stability simulator. PV is a current source with a voltage limit, not a NABCEP design. Droop is a sharing rule, not a dispatch license. Coverage for Level 5, its five modules, 14 lessons, and the generator lab is `live`.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/45
+- **Merge commit:** `5c4da34fb561c64cc1bc9f56aa50fc65c9ef53ee`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical`, `/electrical/lessons/mechanical-power`, and `/electrical/labs/generator` return 200. The generator lab names 1800 rpm and says the curve is not a transient-stability simulator. `/electrical/labs/meter` still returns 200. A+ lesson 1, `/a-plus/practice`, and `/a-plus/exam` return 200. The old lesson 1 URL returns 307 to `/a-plus`. `POST /api/tts` with a JSON null body returns 400.
+- **Next:** Phase 8, machines: all 15 Level 6 lessons, `EL-L04-M04`, labs `EL-LAB-TRANSFORMER` and `EL-LAB-MOTOR`, Rank 6 on the Level 6 capstone. Rank 4 still does not require the instrument-transformer module.
+- **Open issues:** 308 redirects still wait. Cloud sync is still absent.
 
 ## How to resume
 
