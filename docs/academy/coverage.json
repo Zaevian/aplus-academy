@@ -103,7 +103,7 @@
       "id": "EL-L14",
       "kind": "level",
       "title": "Senior engineering judgment",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M01",
@@ -735,7 +735,7 @@
       "title": "Ethics and practice",
       "level": "EL-L14",
       "prerequisitesNote": "`EL-L01-M04-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M02",
@@ -743,7 +743,7 @@
       "title": "Economics",
       "level": "EL-L14",
       "prerequisitesNote": "`EL-L03-M01-L01` and `EL-L08-M04-L02`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M03",
@@ -751,7 +751,7 @@
       "title": "Model limits",
       "level": "EL-L14",
       "prerequisitesNote": "`EL-L12-M06-L01`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M04",
@@ -759,7 +759,7 @@
       "title": "Choosing a standard",
       "level": "EL-L14",
       "prerequisitesNote": "`EL-L10-M05-L01` and `EL-L07-M04-L03`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M05",
@@ -767,7 +767,7 @@
       "title": "Capstone",
       "level": "EL-L14",
       "prerequisitesNote": "`EL-L14-M01-L02`, `EL-L14-M02-L02`, `EL-L14-M03-L02`, `EL-L14-M04-L02`, `EL-L12-M06-L01`, `EL-L11-M05-L01`",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L01-M01-L01",
@@ -2399,7 +2399,7 @@
       "title": "What a code of ethics asks when the calculation and the client disagree",
       "module": "EL-L14-M01",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M01-L02",
@@ -2407,7 +2407,7 @@
       "title": "Intellectual property, safety, and the difference between this academy and a board",
       "module": "EL-L14-M01",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M02-L01",
@@ -2415,7 +2415,7 @@
       "title": "Present worth and annual worth",
       "module": "EL-L14-M02",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M02-L02",
@@ -2423,7 +2423,7 @@
       "title": "Comparing two designs when the cheaper one fails sooner",
       "module": "EL-L14-M02",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M03-L01",
@@ -2431,7 +2431,7 @@
       "title": "A review checklist: assumptions, units, data, and the result that would change your mind",
       "module": "EL-L14-M03",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M03-L02",
@@ -2439,7 +2439,7 @@
       "title": "Writing the uncertainty next to the number",
       "module": "EL-L14-M03",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M04-L01",
@@ -2447,7 +2447,7 @@
       "title": "NEC versus NESC versus 70E: different jobs",
       "module": "EL-L14-M04",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M04-L02",
@@ -2455,7 +2455,7 @@
       "title": "IEEE and UL documents as the thing you cite only after you have opened them",
       "module": "EL-L14-M04",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M05-L01",
@@ -2463,7 +2463,7 @@
       "title": "Build a first-cut supply plan for a city of 200,000 in the sandbox",
       "module": "EL-L14-M05",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-L14-M05-L02",
@@ -2471,7 +2471,7 @@
       "title": "Defend it: what you would measure, which standard you would open, and which recommendation you will not make because you are not the engineer of record",
       "module": "EL-L14-M05",
       "level": "EL-L14",
-      "status": "reviewed"
+      "status": "live"
     },
     {
       "id": "EL-LAB-COULOMB",
@@ -2647,7 +2647,7 @@
       "title": "EL-LAB-CITY",
       "serves": "14",
       "model": "Sandbox. See below.",
-      "status": "reviewed"
+      "status": "live"
     }
   ]
 }
