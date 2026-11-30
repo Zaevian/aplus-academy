@@ -67,13 +67,13 @@
       "id": "EL-L08",
       "kind": "level",
       "title": "Batteries and storage",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09",
       "kind": "level",
       "title": "Power electronics",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L10",
@@ -431,7 +431,7 @@
       "title": "The cell",
       "level": "EL-L08",
       "prerequisitesNote": "`EL-L01-M02-L03` and `EL-L03-M04-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M02",
@@ -439,7 +439,7 @@
       "title": "Circuit model",
       "level": "EL-L08",
       "prerequisitesNote": "`EL-L08-M01-L02` and `EL-L02-M02-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M03",
@@ -447,7 +447,7 @@
       "title": "Chemistries",
       "level": "EL-L08",
       "prerequisitesNote": "`EL-L08-M01-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M04",
@@ -455,7 +455,7 @@
       "title": "Uses",
       "level": "EL-L08",
       "prerequisitesNote": "`EL-L08-M02-L02` and `EL-L05-M04-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M05",
@@ -463,7 +463,7 @@
       "title": "Limits",
       "level": "EL-L08",
       "prerequisitesNote": "`EL-L08-M03-L02` and `EL-L01-M04-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M06",
@@ -471,7 +471,7 @@
       "title": "Capstone",
       "level": "EL-L08",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M01",
@@ -479,7 +479,7 @@
       "title": "Diodes and rectifiers",
       "level": "EL-L09",
       "prerequisitesNote": "`EL-L02-M04-L01` and `EL-L08-M02-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M02",
@@ -487,7 +487,7 @@
       "title": "DC-DC",
       "level": "EL-L09",
       "prerequisitesNote": "`EL-L09-M01-L01` and `EL-L02-M03-L04`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M03",
@@ -495,7 +495,7 @@
       "title": "Inverters",
       "level": "EL-L09",
       "prerequisitesNote": "`EL-L09-M02-L01` and `EL-L02-M04-L03`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M04",
@@ -503,7 +503,7 @@
       "title": "Drives",
       "level": "EL-L09",
       "prerequisitesNote": "`EL-L09-M03-L02` and `EL-L06-M02-L02`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M05",
@@ -511,7 +511,7 @@
       "title": "PV electronics",
       "level": "EL-L09",
       "prerequisitesNote": "`EL-L09-M02-L02` and `EL-L05-M03-L01`",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M06",
@@ -519,7 +519,7 @@
       "title": "Capstone",
       "level": "EL-L09",
       "prerequisitesNote": "last lesson of M01\u2013M05",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L10-M01",
@@ -1631,7 +1631,7 @@
       "title": "Electrochemical potential, at the level of a cell voltage",
       "module": "EL-L08-M01",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M01-L02",
@@ -1639,7 +1639,7 @@
       "title": "Capacity, C-rate, and why the two are not the same number",
       "module": "EL-L08-M01",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M01-L03",
@@ -1647,7 +1647,7 @@
       "title": "Temperature and the failure modes you calculate versus the ones you only respect",
       "module": "EL-L08-M01",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M02-L01",
@@ -1655,7 +1655,7 @@
       "title": "Open-circuit voltage and series resistance",
       "module": "EL-L08-M02",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M02-L02",
@@ -1663,7 +1663,7 @@
       "title": "Coulomb counting as a state-of-charge estimate",
       "module": "EL-L08-M02",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M02-L03",
@@ -1671,7 +1671,7 @@
       "title": "What the estimate drifts, and why a voltage lookup is not a full state of health",
       "module": "EL-L08-M02",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M03-L01",
@@ -1679,7 +1679,7 @@
       "title": "Lead-acid",
       "module": "EL-L08-M03",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M03-L02",
@@ -1687,7 +1687,7 @@
       "title": "Lithium-ion families, differences that change voltage and energy",
       "module": "EL-L08-M03",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M03-L03",
@@ -1695,7 +1695,7 @@
       "title": "A comparison that refuses a single \"best battery.\"",
       "module": "EL-L08-M03",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M04-L01",
@@ -1703,7 +1703,7 @@
       "title": "Backup and ride-through",
       "module": "EL-L08-M04",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M04-L02",
@@ -1711,7 +1711,7 @@
       "title": "Peak shaving and time-of-use shift, as energy arithmetic",
       "module": "EL-L08-M04",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M04-L03",
@@ -1719,7 +1719,7 @@
       "title": "Frequency response and black start, as jobs a battery can be asked to do, with the control left to Level 12",
       "module": "EL-L08-M04",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M05-L01",
@@ -1727,7 +1727,7 @@
       "title": "Thermal runaway as a mechanism",
       "module": "EL-L08-M05",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M05-L02",
@@ -1735,7 +1735,7 @@
       "title": "What a BMS measures. No pack is opened in this course",
       "module": "EL-L08-M05",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L08-M06-L01",
@@ -1743,7 +1743,7 @@
       "title": "Size a battery for a stated energy and a stated power, and list the limits the arithmetic ignored",
       "module": "EL-L08-M06",
       "level": "EL-L08",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M01-L01",
@@ -1751,7 +1751,7 @@
       "title": "The diode as a one-way element with a drop",
       "module": "EL-L09-M01",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M01-L02",
@@ -1759,7 +1759,7 @@
       "title": "Single-phase rectifier and ripple",
       "module": "EL-L09-M01",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M01-L03",
@@ -1767,7 +1767,7 @@
       "title": "Three-phase rectifier, average and harmonics",
       "module": "EL-L09-M01",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M02-L01",
@@ -1775,7 +1775,7 @@
       "title": "The buck converter, volt-second balance",
       "module": "EL-L09-M02",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M02-L02",
@@ -1783,7 +1783,7 @@
       "title": "The boost converter",
       "module": "EL-L09-M02",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M02-L03",
@@ -1791,7 +1791,7 @@
       "title": "What the ideal converter model hides: resistance, discontinuous mode, and control",
       "module": "EL-L09-M02",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M03-L01",
@@ -1799,7 +1799,7 @@
       "title": "Half-bridge and full-bridge",
       "module": "EL-L09-M03",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M03-L02",
@@ -1807,7 +1807,7 @@
       "title": "PWM and the average model",
       "module": "EL-L09-M03",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M03-L03",
@@ -1815,7 +1815,7 @@
       "title": "Real and reactive power from an inverter",
       "module": "EL-L09-M03",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M04-L01",
@@ -1823,7 +1823,7 @@
       "title": "V/Hz as a teaching model",
       "module": "EL-L09-M04",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M04-L02",
@@ -1831,7 +1831,7 @@
       "title": "What a vector drive claims, and which claims this course does not derive",
       "module": "EL-L09-M04",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M05-L01",
@@ -1839,7 +1839,7 @@
       "title": "The I-V and P-V curves",
       "module": "EL-L09-M05",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M05-L02",
@@ -1847,7 +1847,7 @@
       "title": "Maximum-power tracking as a search, not as a brand",
       "module": "EL-L09-M05",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M05-L03",
@@ -1855,7 +1855,7 @@
       "title": "String, micro, and central inverters as topologies. Rapid shutdown is named as a code topic for the prep center",
       "module": "EL-L09-M05",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L09-M06-L01",
@@ -1863,7 +1863,7 @@
       "title": "Compute a buck or boost operating point and the rectifier average, and say which loss you left out",
       "module": "EL-L09-M06",
       "level": "EL-L09",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-L10-M01-L01",
@@ -2599,7 +2599,7 @@
       "title": "EL-LAB-BATTERY",
       "serves": "8",
       "model": "Series-resistance cell plus coulomb counting. State of charge after a stated current and time, clamped to the model's limits.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-BUCK",
@@ -2607,7 +2607,7 @@
       "title": "EL-LAB-BUCK",
       "serves": "9",
       "model": "Ideal buck, Vout = D\u00b7Vin, and inductor current ripple \u0394i = (Vin \u2212 Vout)\u00b7D\u00b7T/L.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-INVERTER",
@@ -2615,7 +2615,7 @@
       "title": "EL-LAB-INVERTER",
       "serves": "9",
       "model": "Single-phase average model: fundamental voltage versus modulation index. The test uses the formula the lesson derives, not a device datasheet.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-PV",
@@ -2623,7 +2623,7 @@
       "title": "EL-LAB-PV",
       "serves": "9",
       "model": "Single-diode I-V curve at two irradiances. Maximum power is the maximum of the computed VI samples, checked against a known parameter set.",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "EL-LAB-FEEDER",
