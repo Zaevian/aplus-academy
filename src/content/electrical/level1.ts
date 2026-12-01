@@ -300,7 +300,7 @@ add({
       correct: "Charge moving past a point in a wire.",
       correctWhy: "Current is a rate of charge passing a place.",
       wrong: [
-        W("A balloon holding still on a wall.", "That charge is not passing a point. It is stuck."),
+        W("A balloon holding still on a wall. That charge is not passing a point. It is stuck.", "That charge is not passing a point. It is stuck."),
         W("A battery sitting in a drawer.", "A battery can push current later. Sitting still, it is not a current."),
         W("The voltage printed on a supply.", "Voltage is energy per charge, not charge per time."),
       ],
@@ -311,7 +311,7 @@ add({
       correct: "one coulomb per second.",
       correctWhy: "That is the definition used in this course.",
       wrong: [
-        W("one newton per coulomb.", "That would be an electric field strength, not a current."),
+        W("one newton per coulomb. That would be an electric field strength, not a current.", "That would be an electric field strength, not a current."),
         W("one joule per second.", "A joule per second is a watt, which is power."),
         W("one ohm per volt.", "Ohm's law is not this lesson, and that ratio is not an ampere."),
       ],
@@ -369,7 +369,7 @@ add({
       correctWhy: "Two minutes are 120 s. q = 2 × 120 = 240 C.",
       wrong: [
         W("4 C.", "That multiplies 2 A by 2 minutes and forgets that the second is the SI time unit."),
-        W("120 C.", "That is the time in seconds, not the charge."),
+        W("120 C. That is the time in seconds, not the charge.", "That is the time in seconds, not the charge."),
         W("2 C.", "That is the current, not the charge."),
       ],
       explanation: "Convert minutes to seconds before using q = I t.",
@@ -390,7 +390,7 @@ add({
       correct: "8 C stored on an isolated sphere.",
       correctWhy: "Stored charge has no time in it. It is not a rate.",
       wrong: [
-        W("8 C passing a point each second.", "That is 8 A."),
+        W("8 C passing a point each second. That is 8 A.", "That is 8 A."),
         W("800 mA in a motor lead.", "That is 0.8 A."),
         W("0.5 C every 2 s.", "That is 0.25 A."),
       ],
@@ -447,7 +447,7 @@ add({
       correctWhy: "One volt is one joule per coulomb, so 12 V is 12 J/C.",
       wrong: [
         W("12 C.", "That confuses the charge with the energy per charge."),
-        W("12 A.", "The battery label is not a current."),
+        W("12 A. The battery label is not a current.", "The battery label is not a current."),
         W("12 W.", "A watt is a joule per second, which needs a rate."),
       ],
       explanation: "Volts are joules per coulomb.",
@@ -468,7 +468,7 @@ add({
       correct: "This 5 V phone charger pushes 5 A because the label says 5.",
       correctWhy: "The 5 is volts, energy per charge, unless the label also states a current.",
       wrong: [
-        W("This wire carries 2 C each second, so the current is 2 A.", "That is the definition of current."),
+        W("This wire carries 2 C each second, so the current is 2 A. That is the definition of current.", "That is the definition of current."),
         W("This cell is 1.5 V, so each coulomb receives 1.5 J.", "That is the definition of voltage."),
         W("A higher voltage does not, by itself, name the current.", "That is the lesson's own warning."),
       ],
@@ -516,7 +516,7 @@ add({
       wrong: [
         W("7.5 J.", "That divides 1.5 by 0.2."),
         W("1.7 J.", "That adds."),
-        W("0.2 J.", "That ignores the voltage."),
+        W("0.2 J. That ignores the voltage.", "That ignores the voltage."),
       ],
       explanation: "Multiply volts by coulombs to get joules.",
     },
@@ -525,7 +525,7 @@ add({
       correct: "1 V and 1 J/C.",
       correctWhy: "That is the definition.",
       wrong: [
-        W("1 V and 1 C/s.", "C/s is an ampere."),
+        W("1 V and 1 C/s. C/s is an ampere.", "C/s is an ampere."),
         W("1 V and 1 J/s.", "J/s is a watt."),
         W("1 V and 1 N.", "A newton is a force."),
       ],

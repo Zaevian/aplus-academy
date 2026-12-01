@@ -61,15 +61,27 @@ describe("Electrical displayed choice order", () => {
     },
   );
 
-  it("the key is strictly the longest choice on at most 45% of questions", () => {
-    let strict = 0;
+  it("the key is the longest choice on about a quarter of questions", () => {
+    let longest = 0;
     for (const question of ELECTRICAL_QUESTIONS) {
       const key = question.choices.find((choice) => choice.id === question.correct[0]);
       const others = question.choices.filter((choice) => choice.id !== question.correct[0]);
       const maxOther = Math.max(...others.map((choice) => choice.text.length));
-      if ((key?.text.length ?? 0) > maxOther) strict += 1;
+      if ((key?.text.length ?? 0) >= maxOther) longest += 1;
     }
-    const pct = strict / total;
-    expect(pct, `${strict}/${total}`).toBeLessThanOrEqual(0.45);
+    const pct = longest / total;
+    expect(pct, `${longest}/${total}`).toBeGreaterThanOrEqual(0.22);
+    expect(pct, `${longest}/${total}`).toBeLessThanOrEqual(0.28);
+  });
+
+  it("the first displayed option is not the key on every item", () => {
+    let first = 0;
+    for (const question of ELECTRICAL_QUESTIONS) {
+      const shown = displayedChoices(question.id, question.choices);
+      if (shown[0]?.id === question.correct[0]) first += 1;
+    }
+    expect(first).toBeGreaterThan(0);
+    expect(first).toBeLessThan(total);
+    expect(first / total).toBeLessThan(0.35);
   });
 });
