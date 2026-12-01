@@ -212,13 +212,18 @@ Recorded 2026-11-30 from Zae:
 
 ### 2026-12-01 — Longest-choice bias
 
-- **Shipped in this branch:** One distractor was lengthened on 477 items where the keyed text was the longest or tied for longest. Keyed strings were not edited. The share is 543/2172 (25.0%). The display shuffle is unchanged. Coverage ids are unchanged.
-- **Next:** Level 12 protection distractors that still read as filler.
+- **Shipped:** One distractor was lengthened on 477 items where the keyed text was the longest or tied for longest. Keyed strings were not edited. The share is 543/2172 (25.0%). The display shuffle is unchanged. Coverage ids are unchanged.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/70
+- **Merge commit:** `117e4bf26cb1833cdeb6291943b969ac8024c552`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-12-01. `/electrical/exam` returns 200. Level 1 Q001 still shows `10 A.` first, not the key `80/44 A.`, and a distractor reads "That is not the quantity this stem asks for." A+ lesson 1 returns 200. The old lesson URL returns 308.
 
 ### 2026-12-01 — Level 12 protection choices
 
-- **Shipped in this branch:** The four protection lessons, including fuse, breaker, and recloser, no longer use filler choices such as "is the lab", "set Rank 9", or "is 10 Ω". The near-duplicate "not specified" stems now ask different questions. The fuse lesson's worked example walks a temporary fault without assigning a shot count. Keyed facts are unchanged. Coverage ids are unchanged.
-- **Next:** Production check of `/electrical/lessons/fuse-breaker-recloser` and the exam shuffle.
+- **Shipped:** The four protection lessons, including fuse, breaker, and recloser, no longer use filler choices such as "is the lab", "set Rank 9", or "is 10 Ω". The near-duplicate "not specified" stems now ask different questions. The fuse lesson's worked example walks a temporary fault without assigning a shot count. Keyed facts are unchanged. Coverage ids are unchanged.
+- **Pull request:** https://github.com/Zaevian/aplus-academy/pull/71
+- **Merge commit:** `8aefb396cfcff9466243dd85f5f609b7e0559f98`
+- **Production:** https://aplus-academy-gules.vercel.app on 2026-12-01. `/electrical/lessons/fuse-breaker-recloser` returns 200 and the worked example begins "No shot count. On a temporary fault". `/electrical/exam` still shows `10 A.` first on Level 1 Q001. A+ lesson 1 returns 200. The old lesson URL returns 308.
+- **Next:** Cloud sync stays out of scope. Stay within two or three pull requests a day.
 
 ## How to resume
 
