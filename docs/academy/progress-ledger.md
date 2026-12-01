@@ -215,6 +215,11 @@ Recorded 2026-11-30 from Zae:
 - **Shipped in this branch:** One distractor was lengthened on 477 items where the keyed text was the longest or tied for longest. Keyed strings were not edited. The share is 543/2172 (25.0%). The display shuffle is unchanged. Coverage ids are unchanged.
 - **Next:** Level 12 protection distractors that still read as filler.
 
+### 2026-12-01 — Level 12 protection choices
+
+- **Shipped in this branch:** The four protection lessons, including fuse, breaker, and recloser, no longer use filler choices such as "is the lab", "set Rank 9", or "is 10 Ω". The near-duplicate "not specified" stems now ask different questions. The fuse lesson's worked example walks a temporary fault without assigning a shot count. Keyed facts are unchanged. Coverage ids are unchanged.
+- **Next:** Production check of `/electrical/lessons/fuse-breaker-recloser` and the exam shuffle.
+
 ## How to resume
 
 1. Read the newest log entry.

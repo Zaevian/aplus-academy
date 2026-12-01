@@ -39,6 +39,18 @@ describe("Advanced power", () => {
         [ELECTRICAL_FEEDER_LAB, ELECTRICAL_VEHICLE_LAB, ELECTRICAL_FAULT_LAB],
       ),
     ).toBe(false);
+    const protection = ELECTRICAL_QUESTIONS.filter((question) => question.lessonId.startsWith("EL-L12-M04"));
+    const filler = ["is the lab.", "set Rank 9.", "is 10 Ω.", "awards Rank 9."];
+    for (const question of protection) {
+      for (const choice of question.choices) {
+        expect(filler.includes(choice.text), `${question.id} ${choice.text}`).toBe(false);
+      }
+    }
+    const fuse = protection.filter((question) => question.lessonId === "EL-L12-M04-L04");
+    const stems = fuse.map((question) => question.stem);
+    expect(new Set(stems).size).toBe(stems.length);
+    expect(stems.some((stem) => /how many times/i.test(stem))).toBe(true);
+    expect(stems.some((stem) => /before the recloser's last shot/i.test(stem))).toBe(true);
     const questions = ELECTRICAL_QUESTIONS.filter((question) => question.lessonId.startsWith("EL-L12"));
     for (const question of questions) {
       expect(question.stem.trim().length).toBeGreaterThan(8);
