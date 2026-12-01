@@ -178,7 +178,7 @@ const specs = [
         wrong: [
           W("one half.", "That would be true if R depended on diameter, not on area."),
           W("twice.", "A fatter wire is an easier path."),
-          W("four times.", "That inverts the area change."),
+          W("four times. That inverts the area change.", "That inverts the area change."),
         ],
         explanation: "Double diameter, four times area, quarter resistance.",
       },
@@ -188,7 +188,7 @@ const specs = [
         correctWhy: "ρ = R A / L has units ohm × m² / m = ohm·m.",
         wrong: [
           W("Ω.", "That is resistance."),
-          W("Ω/m.", "That would not cancel to ohms when multiplied by L/A."),
+          W("Ω/m. That would not cancel to ohms when multiplied by L/A.", "That would not cancel to ohms when multiplied by L/A."),
           W("V.", "Volts are not resistivity."),
         ],
         explanation: "Resistivity in this formula is ohm-meters.",

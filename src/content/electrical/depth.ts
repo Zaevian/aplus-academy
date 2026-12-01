@@ -21,7 +21,7 @@ const EXTRAS: Extra[] = [
     concept: {
       stem: "On that second series pair, the 4 V figure is",
       correct: "the drop on the 3 Ω resistor.",
-      wrong: ["the current in amperes.", "the drop on the 6 Ω resistor.", "the source voltage."],
+      wrong: ["the current in amperes.", "the drop on the 6 Ω resistor. That is not the quantity this stem asks for.", "the source voltage."],
     },
     graded: [
       {

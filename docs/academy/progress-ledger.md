@@ -210,6 +210,11 @@ Recorded 2026-11-30 from Zae:
 - **Production:** https://aplus-academy-gules.vercel.app on 2026-11-30. `/electrical/exam` returns 200 and its Level 1 order matches `displayedChoices`, including Q007 and Q008. `/electrical/lessons/level-1-capstone` includes the second series pair. `/electrical/lessons/short-line-drop` includes 107.005 V and does not teach 106.96 V as the drop. `/electrical/labs/ohm` shows First case and Second case. A+ lesson 1 returns 200. The old lesson URL returns 308.
 - **Next:** Cloud sync stays out of scope. Further depth should stay within two or three pull requests a day so the Hobby build limit can accept the production deploy.
 
+### 2026-12-01 — Longest-choice bias
+
+- **Shipped in this branch:** One distractor was lengthened on 477 items where the keyed text was the longest or tied for longest. Keyed strings were not edited. The share is 543/2172 (25.0%). The display shuffle is unchanged. Coverage ids are unchanged.
+- **Next:** Level 12 protection distractors that still read as filler.
+
 ## How to resume
 
 1. Read the newest log entry.
