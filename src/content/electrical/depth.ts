@@ -21,7 +21,7 @@ const EXTRAS: Extra[] = [
     concept: {
       stem: "On that second series pair, the 4 V figure is",
       correct: "the drop on the 3 Ω resistor.",
-      wrong: ["the current in amperes.", "the drop on the 6 Ω resistor. That is not the quantity this stem asks for.", "the source voltage."],
+      wrong: ["the current in amperes.", "the drop across both resistors together.", "the source voltage."],
     },
     graded: [
       {
@@ -67,7 +67,7 @@ const EXTRAS: Extra[] = [
     concept: {
       stem: "2000 Ω times 500 µF is a time constant because",
       correct: "ohms times farads are seconds.",
-      wrong: ["the numbers were copied from a license.", "microfarads are ignored.", "the product is a voltage."],
+      wrong: ["the numbers were copied from a datasheet.", "microfarads are ignored.", "the product is a voltage."],
     },
     graded: [
       {
